@@ -1,0 +1,527 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c3a0e83f-b047-41a1-9b49-d2ab14006ce2")
+	(paper "A4")
+	(title_block
+		(title "Power Management Board v2.5/3 initial design")
+		(date "2026-12-04")
+		(rev "A")
+		(company "ARES Rocketry - The University of Melbourne")
+		(comment 1 "Comms: CAN, USB, RPI-SWDIO")
+	)
+	(lib_symbols)
+	(text_box "One 5V output driven from the 5V redundant rail. This is ONLY for a flight computer that can be powered from 5V and not draw over 250mA. Switch current limits at 250mA to ensure 5V draw in fault condition does not cause loss of CAN capability or overheating"
+		(exclude_from_sim no)
+		(at 129.794 49.3538 0)
+		(size 91.186 10.0822)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b2b9f608-2fa5-4886-b6a7-8cfbc165677d")
+	)
+	(text_box "2x 2.1A current limited 5V highside switches. Applications intended for pwr down of non-critical systems if the rocket is sitting on the pad for extended periods. Helps fulfill 6Hr battery life requirement"
+		(exclude_from_sim no)
+		(at 188.468 84.3679 0)
+		(size 32.766 16.2161)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c0357865-d9e5-42c1-b8e9-afec595fd078")
+	)
+	(junction
+		(at 124.46 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f12c548a-1570-486c-a37e-bb211f1e3f41")
+	)
+	(wire
+		(pts
+			(xy 172.72 80.01) (xy 166.37 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004899ac-ac06-404a-b002-a012555a7d24")
+	)
+	(wire
+		(pts
+			(xy 124.46 96.52) (xy 130.81 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "060571b1-45e8-4489-bc46-db20d8c8db20")
+	)
+	(wire
+		(pts
+			(xy 172.72 85.09) (xy 166.37 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a125baa-d729-4c5a-9eae-5173a5d08ae7")
+	)
+	(wire
+		(pts
+			(xy 124.46 88.9) (xy 124.46 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b2433d2-ccc8-4987-b94b-f0e539a08050")
+	)
+	(wire
+		(pts
+			(xy 125.73 67.31) (xy 130.81 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61450b41-7c6c-40ce-9064-0f2d795ace14")
+	)
+	(wire
+		(pts
+			(xy 173.99 99.06) (xy 166.37 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63de27bc-96b9-46bc-825a-f7cbd298f04f")
+	)
+	(wire
+		(pts
+			(xy 173.99 96.52) (xy 166.37 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d3cde6d-00fc-4c1f-ad5f-b09a09b57e70")
+	)
+	(wire
+		(pts
+			(xy 173.99 93.98) (xy 166.37 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adecafae-30dd-4d73-a2e8-b5132adf0a9e")
+	)
+	(wire
+		(pts
+			(xy 124.46 82.55) (xy 130.81 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1a8112-f94b-4992-b9cc-372af9d9ba2b")
+	)
+	(wire
+		(pts
+			(xy 166.37 67.31) (xy 172.72 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c663737b-63f0-4090-82bf-a9d981a4cd76")
+	)
+	(wire
+		(pts
+			(xy 124.46 82.55) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d165d47d-1a66-4a90-ac05-baddbdf1b998")
+	)
+	(wire
+		(pts
+			(xy 115.57 88.9) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eede39af-274c-48c2-8acf-4bc1d44d7195")
+	)
+	(wire
+		(pts
+			(xy 172.72 82.55) (xy 166.37 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c61605-3784-411e-9a18-ccae4f562f2d")
+	)
+	(hierarchical_label "5V-Output1"
+		(shape input)
+		(at 172.72 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25b52573-1910-4e0d-9938-734aebd912bd")
+	)
+	(hierarchical_label "5V-Enable1"
+		(shape input)
+		(at 172.72 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85993b10-d63a-40c8-9161-b76a193269b3")
+	)
+	(hierarchical_label "5V-BUS"
+		(shape input)
+		(at 115.57 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89064b13-9573-44a1-900a-4cbe2b8ec460")
+	)
+	(hierarchical_label "5V-Redundant"
+		(shape input)
+		(at 125.73 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8cecb500-99b3-4d93-8506-08fc701fbc00")
+	)
+	(hierarchical_label "5V-Fault1"
+		(shape input)
+		(at 172.72 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6b36e2e-4a4d-44ea-b210-6a20ada06377")
+	)
+	(hierarchical_label "5V-FCONLY"
+		(shape input)
+		(at 172.72 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb0d661b-8044-444b-90e1-83fe2bf7e1da")
+	)
+	(hierarchical_label "5V-Enable2"
+		(shape input)
+		(at 173.99 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcd67545-d5e6-4ec4-beef-0cc9071dc5f5")
+	)
+	(hierarchical_label "5V-Output2"
+		(shape input)
+		(at 173.99 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f947cc8a-439a-47d4-a09f-fd8665be5833")
+	)
+	(hierarchical_label "5V-Fault2"
+		(shape input)
+		(at 173.99 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f984555a-ef1a-4de1-a8ca-4166ecf4dcf0")
+	)
+	(sheet
+		(at 130.81 62.23)
+		(size 35.56 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1f14b70a-50bc-401f-abcb-7c06319a2373")
+		(property "Sheetname" "5V-FC-CurrentSW"
+			(at 130.81 61.5184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5VFCILIM.kicad_sch"
+			(at 130.81 73.406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-FCONLY" input
+			(at 166.37 67.31 0)
+			(uuid "753d880a-e251-4839-80be-bb5c1c453478")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Redundant" input
+			(at 130.81 67.31 180)
+			(uuid "9d515c07-968a-40c9-b43d-1988a2583027")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 78.74)
+		(size 35.56 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "24b5cd9c-2e92-4a7d-a9c5-89b4b270d928")
+		(property "Sheetname" "5V-Output-Switch"
+			(at 130.81 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5V-Switch.kicad_sch"
+			(at 130.81 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-Enable" input
+			(at 166.37 82.55 0)
+			(uuid "6bb36ecc-dc50-488e-982a-ab90fba84ac4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault" input
+			(at 166.37 85.09 0)
+			(uuid "1afaaf51-52df-45e8-97a6-395ba618f06c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Output" input
+			(at 166.37 80.01 0)
+			(uuid "4d6a1317-c8db-4c56-b0fd-71e6efb3899d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Switches-Input" input
+			(at 130.81 82.55 180)
+			(uuid "6b4014b6-a30a-4204-879e-7384ad20769d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130.81 92.71)
+		(size 35.56 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "373cb704-7d8c-47c7-bbbb-e25ce10c6d5d")
+		(property "Sheetname" "5V-Output-Switch1"
+			(at 130.81 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5V-Switch.kicad_sch"
+			(at 130.81 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-Enable" input
+			(at 166.37 96.52 0)
+			(uuid "4bc546f4-f167-4f6f-b5b8-290760feca72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault" input
+			(at 166.37 99.06 0)
+			(uuid "27f2e0d0-1d38-4fb4-a934-717d2311fbc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Output" input
+			(at 166.37 93.98 0)
+			(uuid "cb9700f6-3a4c-4405-b0a8-68ca1114295d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Switches-Input" input
+			(at 130.81 96.52 180)
+			(uuid "198df47b-6b05-48fc-976c-df731819b2b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
+					(page "9")
+				)
+			)
+		)
+	)
+)

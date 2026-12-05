@@ -1,0 +1,779 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cd6c0fcf-084a-40c9-add1-c14398abf0eb")
+	(paper "User" 190.5 127)
+	(title_block
+		(title "Power Management Board v1.5")
+		(date "2026-09-10")
+		(rev "A")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 91.44 60.96) (xy 96.52 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0649d79d-c94a-4429-b7b1-a660c4f65c41")
+	)
+	(wire
+		(pts
+			(xy 91.44 72.39) (xy 96.52 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1039a4eb-ede1-4a8a-be4f-b9bcfd672441")
+	)
+	(wire
+		(pts
+			(xy 91.44 49.53) (xy 96.52 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1241d206-b7d2-452e-80c4-1cf4af966a60")
+	)
+	(wire
+		(pts
+			(xy 91.44 67.31) (xy 96.52 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8c5378-063f-4153-9613-49bb069d8908")
+	)
+	(wire
+		(pts
+			(xy 91.44 77.47) (xy 96.52 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "240eb2ce-ea53-4471-b450-29c2cbecc5e4")
+	)
+	(wire
+		(pts
+			(xy 91.44 31.75) (xy 96.52 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9e0761-712d-4b03-80e8-b4f1a4cf05b0")
+	)
+	(wire
+		(pts
+			(xy 91.44 80.01) (xy 96.52 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "304e792c-0ed3-4921-a535-10cbad6b8d49")
+	)
+	(wire
+		(pts
+			(xy 91.44 27.94) (xy 96.52 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b3ee73-6d17-489d-8bd8-31dc90283bd9")
+	)
+	(wire
+		(pts
+			(xy 91.44 36.83) (xy 96.52 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a63a031-e2b9-4cd1-9f32-1590f0ebc6fd")
+	)
+	(wire
+		(pts
+			(xy 91.44 20.32) (xy 96.52 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41f6aea4-41b9-430c-8fee-f279b149ff1f")
+	)
+	(wire
+		(pts
+			(xy 91.44 25.4) (xy 96.52 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46f46b85-e067-42f3-8bc4-f56c87e252b6")
+	)
+	(wire
+		(pts
+			(xy 91.44 39.37) (xy 96.52 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56bb66f8-5190-4325-b50b-9f78c3a20fc9")
+	)
+	(wire
+		(pts
+			(xy 91.44 44.45) (xy 96.52 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6468b9ea-156e-4bd1-9e11-089cf084b827")
+	)
+	(wire
+		(pts
+			(xy 91.44 58.42) (xy 96.52 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71d5f831-530c-42ff-9ce9-b86a7c595e22")
+	)
+	(wire
+		(pts
+			(xy 91.44 52.07) (xy 96.52 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81a89cee-b6b6-40b3-bb05-03077f965842")
+	)
+	(wire
+		(pts
+			(xy 91.44 34.29) (xy 96.52 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee4df39-32cb-4bb5-894b-5eee46e49c71")
+	)
+	(wire
+		(pts
+			(xy 91.44 74.93) (xy 96.52 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d35099-d60a-4aae-a4bd-4cf864e6c561")
+	)
+	(wire
+		(pts
+			(xy 91.44 22.86) (xy 96.52 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24689ac-4bb8-4a15-9ade-f4943760a2a9")
+	)
+	(wire
+		(pts
+			(xy 91.44 64.77) (xy 96.52 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbffb4bb-69d3-4925-b511-d95ca147b469")
+	)
+	(wire
+		(pts
+			(xy 91.44 46.99) (xy 96.52 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c45caa5f-45a6-4acb-93d3-eb8dc3d520c8")
+	)
+	(wire
+		(pts
+			(xy 91.44 69.85) (xy 96.52 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4091d39-342d-4c84-980a-9d784565c542")
+	)
+	(wire
+		(pts
+			(xy 91.44 54.61) (xy 96.52 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6850a45-39bc-4bf1-8087-62db8e5436ce")
+	)
+	(hierarchical_label "MISO_SoC"
+		(shape input)
+		(at 96.52 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07302a4e-6c1a-496f-a148-c73b8839872f")
+	)
+	(hierarchical_label "3V3_State"
+		(shape input)
+		(at 96.52 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "112e4096-b41c-4207-9ac7-a82e6f09f60f")
+	)
+	(hierarchical_label "MOSI_SoC"
+		(shape input)
+		(at 96.52 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "272ac3d2-d99e-4abc-95c9-fa802782dbc9")
+	)
+	(hierarchical_label "Mux_State"
+		(shape input)
+		(at 96.52 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "515723b5-307b-428d-9cc2-6ee391a96890")
+	)
+	(hierarchical_label "SCK_SoC"
+		(shape input)
+		(at 96.52 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65c6e30f-7496-430f-af53-edbf6c21b43c")
+	)
+	(hierarchical_label "Mux_Select"
+		(shape input)
+		(at 96.52 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b27df5c-b0fc-43fe-9cf3-6f20c384e3aa")
+	)
+	(hierarchical_label "5V_Switch2"
+		(shape input)
+		(at 96.52 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "991a1716-927f-4ddc-910e-2fed6fb358db")
+	)
+	(hierarchical_label "5V_SCL"
+		(shape input)
+		(at 96.52 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a00f3d12-af69-42fa-9150-5cae53d6c7e5")
+	)
+	(hierarchical_label "5V_Switch3"
+		(shape input)
+		(at 96.52 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b8b36c4d-b701-493e-9746-d40634c4eb94")
+	)
+	(hierarchical_label "CSn_SoC"
+		(shape input)
+		(at 96.52 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bac62a08-7c43-4a20-b6b5-a36de0d82651")
+	)
+	(hierarchical_label "MUX_input"
+		(shape input)
+		(at 96.52 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcdf5ae3-a6b2-4466-9bc5-e13f7916d242")
+	)
+	(hierarchical_label "ALERT_SoC"
+		(shape input)
+		(at 96.52 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c0baad84-ee0c-4afc-90aa-42b606990203")
+	)
+	(hierarchical_label "5V_Switch1"
+		(shape input)
+		(at 96.52 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eed22ef4-972f-45c8-a0d6-c83f77b282b0")
+	)
+	(hierarchical_label "5V_SDA"
+		(shape input)
+		(at 96.52 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff6d1e30-d6c1-4233-b781-494ceb2ba044")
+	)
+	(sheet
+		(at 43.18 17.78)
+		(size 48.26 64.516)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "af5780d1-84e5-4058-ab46-4487c86579cb")
+		(property "Sheetname" "RP2354A"
+			(at 43.18 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 43.18 82.8806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "*INT1_CAN" input
+			(at 91.44 20.32 0)
+			(uuid "ec140115-cb26-45ad-a7d2-4278ba478b64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SCL" input
+			(at 91.44 64.77 0)
+			(uuid "3fbf56e8-5d58-44a9-8400-5db3db08ba4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SDA" input
+			(at 91.44 67.31 0)
+			(uuid "2314a1ad-3cf3-4e24-8278-323ce8dcf057")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CSn_CAN" input
+			(at 91.44 31.75 0)
+			(uuid "8ff4591c-4c6f-42f4-815e-718458200539")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CSn_SoC" input
+			(at 91.44 46.99 0)
+			(uuid "45b3bc71-449b-4544-9225-e620a9857cf0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MISO_CAN" input
+			(at 91.44 34.29 0)
+			(uuid "9ba25196-69b4-4cb3-92c3-5cf1552a71da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MISO_SoC" input
+			(at 91.44 49.53 0)
+			(uuid "a4b8c62f-25b7-4392-b7db-b8260fc29996")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOSI_CAN" input
+			(at 91.44 36.83 0)
+			(uuid "0be07ea9-c7fb-4886-b424-d49081d352d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOSI_SoC" input
+			(at 91.44 52.07 0)
+			(uuid "bcbabb9c-425d-464c-aa13-78dd826f29cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Mux_Select" input
+			(at 91.44 58.42 0)
+			(uuid "808be2ae-dc68-4c71-8dbd-167e4b384626")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Mux_State" input
+			(at 91.44 60.96 0)
+			(uuid "7d97b448-0e52-4609-a91d-103466926271")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCK_CAN" input
+			(at 91.44 39.37 0)
+			(uuid "76e6484f-e463-4e9e-970c-69c02e21aa25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCK_SoC" input
+			(at 91.44 44.45 0)
+			(uuid "a13fa74e-c660-4630-9d8b-90d45ffe403c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "XSTB_CAN" input
+			(at 91.44 25.4 0)
+			(uuid "c9eade7f-5be4-4acc-bb00-caa33c66f10e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*INT_CAN" input
+			(at 91.44 22.86 0)
+			(uuid "9dd7e55d-be52-4a25-994f-b0c0843a68ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TCAN_STB" input
+			(at 91.44 27.94 0)
+			(uuid "eaab4233-65cb-4744-b266-a5c1c5b23d90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ALERT_SoC" input
+			(at 91.44 54.61 0)
+			(uuid "1276c18b-3a8f-437a-9a22-50ce260e5ceb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3_State" input
+			(at 91.44 69.85 0)
+			(uuid "40761043-e890-4c3b-837e-ac25df992047")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch1" input
+			(at 91.44 72.39 0)
+			(uuid "b00a29b5-c0de-407f-9972-bfd3f30f05fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch2" input
+			(at 91.44 74.93 0)
+			(uuid "4f7ff22d-910e-4ad5-874e-38dea50337a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch3" input
+			(at 91.44 77.47 0)
+			(uuid "2d32bb6d-940d-4463-9952-53d0c22205a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_input" input
+			(at 91.44 80.01 0)
+			(uuid "4b8688b3-aeba-4cba-a8ab-e0f887238f80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/f73c4aa4-fc0c-4756-a763-c695e20220eb"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 17.78)
+		(size 36.322 23.114)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f7928062-91f6-4bf0-add2-5bedcf606ec3")
+		(property "Sheetname" "CAN protocol"
+			(at 96.52 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN_ICs.kicad_sch"
+			(at 96.52 41.4786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "*INT1_CAN" input
+			(at 96.52 20.32 180)
+			(uuid "416087e5-0dae-4ce3-a66e-99fd36dcf122")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*INT_CAN" input
+			(at 96.52 22.86 180)
+			(uuid "6d4e9e1d-fad8-4a2c-aecf-c6c51db6fda6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CSn_CAN" input
+			(at 96.52 31.75 180)
+			(uuid "d5892718-a215-460f-b39f-166c40d8ad17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO_CAN" input
+			(at 96.52 34.29 180)
+			(uuid "32df1712-27d1-427e-9642-f7575a933c26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI_CAN" input
+			(at 96.52 36.83 180)
+			(uuid "1a7f736b-8a4c-4f7c-a9ce-0d7056d77d8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK_CAN" input
+			(at 96.52 39.37 180)
+			(uuid "403d0497-0cb4-472d-a356-b0c458190ca8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "XSTB_CAN" input
+			(at 96.52 25.4 180)
+			(uuid "9b0293fe-511d-42f7-bdf1-777412ceebc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TCAN_STB" input
+			(at 96.52 27.94 180)
+			(uuid "c46072d2-e17f-42c5-a0fd-6e0347b613ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/f73c4aa4-fc0c-4756-a763-c695e20220eb"
+					(page "8")
+				)
+			)
+		)
+	)
+)

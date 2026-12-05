@@ -1,0 +1,13 @@
+(version 1)
+
+(rule "Analog away from switch nodes"
+  (condition "A.NetClass == 'ADC-Analog' && B.NetClass == 'PWR-SWITCHING'")
+  (constraint clearance (min 1.0mm)))
+
+(rule "High-current minimum width"
+  (condition "A.NetClass == 'PWR-HIGH-CURRENT'")
+  (constraint track_width (min 1.0mm)))
+
+(rule "High-current vias"
+  (condition "A.Type == 'Via' && A.NetClass == 'PWR-HIGH-CURRENT'")
+  (constraint hole_size (min 0.4mm)))

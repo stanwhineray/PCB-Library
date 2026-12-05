@@ -1,0 +1,535 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "68d45205-144d-4fd2-aa08-40ed5fc80a75")
+	(paper "A5")
+	(title_block
+		(title "Power Management Board v1.5")
+		(date "2026-09-10")
+		(rev "A")
+		(company "ARES Rocketry - The University of Melbourne")
+		(comment 1 "Comms: CAN, UART (USB-C), RPI-SWDIO")
+		(comment 2 "Outputs: CAN, Raw Battery, Switchable 5V x4, Switchable 3v3 x1")
+		(comment 3 "I/O: Two inputs - Battery + Groundstation.")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 104.14 52.07) (xy 111.76 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9a2401-63d5-4a96-a130-7494f292344e")
+	)
+	(wire
+		(pts
+			(xy 104.14 31.75) (xy 111.76 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e388b97-6a9d-4630-b2b7-6ae9d25bb57a")
+	)
+	(wire
+		(pts
+			(xy 104.14 67.31) (xy 111.76 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f3f8a71-1c6a-4bb8-a0f6-969b2a65b5fb")
+	)
+	(wire
+		(pts
+			(xy 104.14 21.59) (xy 111.76 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "396028b2-6429-42b7-81ab-094c0920ef16")
+	)
+	(wire
+		(pts
+			(xy 104.14 26.67) (xy 111.76 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482f7bdd-b035-4ff9-a956-ca0c6eb6ba32")
+	)
+	(wire
+		(pts
+			(xy 104.14 40.64) (xy 111.76 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5efeb19e-a6a6-4403-9c4f-e4106afe446e")
+	)
+	(wire
+		(pts
+			(xy 104.14 24.13) (xy 111.76 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96f17c08-6c69-4750-a061-1b97dafebfe8")
+	)
+	(wire
+		(pts
+			(xy 104.14 34.29) (xy 111.76 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9700d7c8-0289-4722-a36d-71872728cc89")
+	)
+	(wire
+		(pts
+			(xy 104.14 74.93) (xy 111.76 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a49c2022-db6e-4eb2-80d6-ae77331211a2")
+	)
+	(wire
+		(pts
+			(xy 104.14 54.61) (xy 111.76 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba17438-c98d-4fb3-a0e5-028eed1dc7ca")
+	)
+	(wire
+		(pts
+			(xy 104.14 69.85) (xy 111.76 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c32c3977-5906-45e8-8957-62474a8d82f1")
+	)
+	(wire
+		(pts
+			(xy 104.14 72.39) (xy 111.76 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c337f6d2-915b-4911-8414-e7c931273811")
+	)
+	(wire
+		(pts
+			(xy 104.14 49.53) (xy 111.76 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db335efc-b2f3-4d49-a1cb-10665db18671")
+	)
+	(wire
+		(pts
+			(xy 104.14 77.47) (xy 111.76 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e65b413e-c843-4b10-a46e-c619cea7ab79")
+	)
+	(sheet
+		(at 24.13 17.78)
+		(size 80.01 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f385309-11dc-4dd9-8780-fbc86a7e794f")
+		(property "Sheetname" "Power Management and Monitoring"
+			(at 24.13 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PMM.kicad_sch"
+			(at 24.13 95.0726 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3_State" input
+			(at 104.14 40.64 0)
+			(uuid "14c0f914-8d96-4b73-9306-de759e195c0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SCL" input
+			(at 104.14 31.75 0)
+			(uuid "9e5494a3-5840-4381-90dc-5ff7ed86a25c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_SDA" input
+			(at 104.14 34.29 0)
+			(uuid "b1a5aca1-62d2-4c04-9a9c-2837deb773be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Mux_Select" input
+			(at 104.14 49.53 0)
+			(uuid "b2f37545-60eb-4098-a62d-63fb868b64d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Mux_State" input
+			(at 104.14 52.07 0)
+			(uuid "3e77cc0b-c773-4b4e-93bd-e8bbe0423cb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ALERT_SoC" input
+			(at 104.14 77.47 0)
+			(uuid "1698af56-eae1-4b5c-97e7-db18c04bdb26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CSn_SoC" input
+			(at 104.14 69.85 0)
+			(uuid "7ac5d2a9-3e5e-46f2-acd9-30853443762f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MISO_SoC" input
+			(at 104.14 72.39 0)
+			(uuid "5280eac0-afa9-451d-b702-154f60a31a50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOSI_SoC" input
+			(at 104.14 74.93 0)
+			(uuid "6fdc4bd8-f257-4d8b-9a19-e76b48853cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCK_SoC" input
+			(at 104.14 67.31 0)
+			(uuid "85401d83-f184-4be8-b261-c66904413f73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch1" input
+			(at 104.14 21.59 0)
+			(uuid "27bf0ff7-b2b5-4efe-a30c-ae24f3c9d2dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch2" input
+			(at 104.14 24.13 0)
+			(uuid "0762f8c4-5945-417c-aa4a-fc65c995e7bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V_Switch3" input
+			(at 104.14 26.67 0)
+			(uuid "aebeb602-f37d-4b27-9968-c318f6f27254")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUX_input" input
+			(at 104.14 54.61 0)
+			(uuid "6e0deab2-7e46-4692-b5c0-d098dee40693")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 17.78)
+		(size 77.47 77.47)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f73c4aa4-fc0c-4756-a763-c695e20220eb")
+		(property "Sheetname" "Compute and Communication"
+			(at 111.76 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CC.kicad_sch"
+			(at 111.76 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_SCL" input
+			(at 111.76 31.75 180)
+			(uuid "0f635e36-06cc-474a-9f7c-49d76a9d6bd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_SDA" input
+			(at 111.76 34.29 180)
+			(uuid "173e47e1-9387-46bc-a6a3-d6d4f331f68f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CSn_SoC" input
+			(at 111.76 69.85 180)
+			(uuid "fe37ef1d-a7f0-4333-9d72-5afb29b09c66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO_SoC" input
+			(at 111.76 72.39 180)
+			(uuid "96504151-928e-477a-8f2c-3e3d9b1d8970")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI_SoC" input
+			(at 111.76 74.93 180)
+			(uuid "9ae1cd6d-53cf-4c23-ab9b-93e353453d73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Mux_Select" input
+			(at 111.76 49.53 180)
+			(uuid "ab046379-476b-4426-ace7-d6180a3573b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Mux_State" input
+			(at 111.76 52.07 180)
+			(uuid "acf88bb9-715c-4e80-a8ac-e2f655b7c70f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK_SoC" input
+			(at 111.76 67.31 180)
+			(uuid "3a00e33a-4256-4bc5-84e6-6839d85d9159")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ALERT_SoC" input
+			(at 111.76 77.47 180)
+			(uuid "300b042b-7ae7-4891-a147-54ac0de6f484")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3_State" input
+			(at 111.76 40.64 180)
+			(uuid "ffd5c766-0b9b-496e-9219-deb6a639b445")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_Switch1" input
+			(at 111.76 21.59 180)
+			(uuid "15a1cf88-b32b-4b76-b045-1e34ed7f91c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_Switch2" input
+			(at 111.76 24.13 180)
+			(uuid "53bc9da7-eb47-498e-943a-a4377beac19d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_Switch3" input
+			(at 111.76 26.67 180)
+			(uuid "bd9acb1b-f2a4-462f-95ba-41cca34cfb82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MUX_input" input
+			(at 111.76 54.61 180)
+			(uuid "84fe112e-e6fb-4a5b-b5d9-4ef5ae38acd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
