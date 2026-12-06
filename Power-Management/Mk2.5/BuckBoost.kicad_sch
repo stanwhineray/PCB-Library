@@ -1651,6 +1651,26 @@
 		)
 		(uuid "1e08375e-10be-45f1-b463-d9194c2c2be5")
 	)
+	(text "EMZR350ARA151MF80G"
+		(exclude_from_sim no)
+		(at 24.384 93.726 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "41d7f36c-9653-46fc-be10-bbee37047480")
+	)
+	(text "A765EB127M1ALAE018"
+		(exclude_from_sim no)
+		(at 271.272 119.126 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5b8631bf-db74-43dd-9df9-2d1a8de3c42b")
+	)
 	(text "Ceramic at least 25V DC rated "
 		(exclude_from_sim no)
 		(at 223.52 138.43 0)
@@ -6862,7 +6882,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "60u"
+		(property "Value" "150u"
 			(at 30.48 90.5509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +6893,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.3"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
 			(at 35.2552 93.98 0)
 			(hide yes)
 			(show_name no)

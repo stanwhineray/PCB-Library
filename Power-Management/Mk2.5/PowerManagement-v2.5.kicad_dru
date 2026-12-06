@@ -11,3 +11,11 @@
 (rule "High-current vias"
   (condition "A.Type == 'Via' && A.NetClass == 'PWR-HIGH-CURRENT'")
   (constraint hole_size (min 0.4mm)))
+
+(rule "MCU fanout clearance"
+  (condition "A.intersectsArea('MCU_FANOUT') || B.intersectsArea('MCU_FANOUT')")
+  (constraint clearance (min 0.1mm)))
+
+(rule "MCU fanout width"
+  (condition "A.intersectsArea('MCU_FANOUT')")
+  (constraint track_width (min 0.127mm) (opt 0.15mm) (max 0.5mm)))

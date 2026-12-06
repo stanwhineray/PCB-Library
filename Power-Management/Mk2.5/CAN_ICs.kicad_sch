@@ -1744,6 +1744,12 @@
 		(uuid "21f69150-9c7a-480b-acae-000b7d7c54be")
 	)
 	(junction
+		(at 77.47 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3585ea06-1327-40a2-9510-50203451c81d")
+	)
+	(junction
 		(at 58.42 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1799,7 +1805,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 82.55) (xy 80.01 82.55)
+			(xy 71.12 82.55) (xy 77.47 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1859,6 +1865,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 82.55) (xy 80.01 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aab2af3-76b1-41a3-be26-473169856e83")
+	)
+	(wire
+		(pts
 			(xy 175.26 48.26) (xy 180.34 48.26)
 		)
 		(stroke
@@ -1879,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 67.31) (xy 88.9 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32806e75-0268-4371-b6c3-eb191ecf1339")
+	)
+	(wire
+		(pts
 			(xy 54.61 73.66) (xy 58.42 73.66)
 		)
 		(stroke
@@ -1889,7 +1915,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 82.55) (xy 77.47 81.28)
+			(xy 71.12 82.55) (xy 71.12 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1916,6 +1942,16 @@
 			(type default)
 		)
 		(uuid "49941235-cb5f-4c5d-9c83-1ca1adac5e3e")
+	)
+	(wire
+		(pts
+			(xy 88.9 67.31) (xy 88.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ab55a53-7b4a-46c8-b276-73a076f9ce2d")
 	)
 	(wire
 		(pts
@@ -1976,6 +2012,26 @@
 			(type default)
 		)
 		(uuid "703204d3-a45d-4d7a-aa5b-d071e7269b5f")
+	)
+	(wire
+		(pts
+			(xy 77.47 76.2) (xy 77.47 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7194a2f1-019e-4781-9faa-97c86397b4cb")
+	)
+	(wire
+		(pts
+			(xy 77.47 68.58) (xy 77.47 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cfe947e-3623-48fa-9987-3442ea3aa8e7")
 	)
 	(wire
 		(pts
@@ -2732,6 +2788,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 88.9 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ccc5c0d-15bb-40b1-b538-50236af7b173")
+		(property "Reference" "#PWR054"
+			(at 88.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de09a748-5a1b-4b52-a9cb-73d14c0e82f9")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/9957e148-d6bb-4570-8c2b-7cedf8d7d7f5"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 58.42 92.71 0)
 		(unit 1)
@@ -2808,6 +2942,88 @@
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/9957e148-d6bb-4570-8c2b-7cedf8d7d7f5"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 77.47 72.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21585649-fe8a-41bf-ae49-a32d6b4f486b")
+		(property "Reference" "C10"
+			(at 81.28 71.1199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 81.28 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 76.5048 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 77.47 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9492db60-d117-4ff7-b5e3-4425fe957ef6")
+		)
+		(pin "2"
+			(uuid "9e3a3f91-12a5-43a1-badd-0ed51266587a")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/9957e148-d6bb-4570-8c2b-7cedf8d7d7f5"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -2893,7 +3109,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 77.47 81.28 0)
+		(at 71.12 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2904,7 +3120,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ffb1ae6-7ec1-4cd4-ad28-dce001f79e42")
 		(property "Reference" "#PWR0114"
-			(at 77.47 85.09 0)
+			(at 71.12 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2915,7 +3131,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 77.47 76.2 0)
+			(at 71.12 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2925,7 +3141,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 81.28 0)
+			(at 71.12 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2936,7 +3152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 81.28 0)
+			(at 71.12 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2947,7 +3163,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 77.47 81.28 0)
+			(at 71.12 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
