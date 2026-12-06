@@ -1396,6 +1396,26 @@
 		)
 		(uuid "e8c44d32-7f96-490b-a560-5e16f043da58")
 	)
+	(text "EEE-FN1V680UP"
+		(exclude_from_sim no)
+		(at 47.244 104.648 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1bd7165b-1f19-43fb-bf2c-b8b0384a2e8b")
+	)
+	(text "EEE-FN1V680UP"
+		(exclude_from_sim no)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3f1a9671-c671-4608-a8c8-cf79cf6196e1")
+	)
 	(text "2 input Power Multiplexer with Auto & Manual Switching"
 		(exclude_from_sim no)
 		(at 149.606 44.704 0)
@@ -1408,26 +1428,6 @@
 			)
 		)
 		(uuid "9684fe24-f468-47f3-9253-8894e48ccdb6")
-	)
-	(text "865080545011"
-		(exclude_from_sim no)
-		(at 52.07 77.724 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a02a135c-d0ff-4f24-89a0-77ceabd35342")
-	)
-	(text "865080545011"
-		(exclude_from_sim no)
-		(at 51.054 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d7812a7b-4fc2-453d-91f2-c03319d84c5d")
 	)
 	(text_box "Operation:\nMCU Drives CP2 high: IN2 selected\nMCU Drives CP2 low: IN1 selected.\nInput 1 <= 3.3V: IN2 selected\nInput 1 > 3.3V: IN1 Selected\nIf only one input is valid, that input is selected\nMux Preferences IN1 with automatic switching on IN1 voltage, with allowance for actively driven MCU based switching"
 		(exclude_from_sim no)
@@ -1590,6 +1590,12 @@
 		(uuid "7ce7a3a7-91d6-46f8-9dcc-b418da07d250")
 	)
 	(junction
+		(at 100.33 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a93a724-acc7-49fc-a601-27c5ef9955c8")
+	)
+	(junction
 		(at 180.34 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1626,6 +1632,12 @@
 		(uuid "c041463c-dea9-4836-bcb7-8bb8a83bceb9")
 	)
 	(junction
+		(at 100.33 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d870205e-0406-4d5a-bcfe-b173f5431285")
+	)
+	(junction
 		(at 125.73 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1646,6 +1658,16 @@
 			(type default)
 		)
 		(uuid "004b845e-620d-4855-9199-7806ef13a904")
+	)
+	(wire
+		(pts
+			(xy 100.33 92.71) (xy 100.33 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04cfe87a-242c-4e24-b08b-2eab5b20964a")
 	)
 	(wire
 		(pts
@@ -1706,6 +1728,16 @@
 			(type default)
 		)
 		(uuid "195fc7fb-7a1d-4c59-9acd-ef6b86346df2")
+	)
+	(wire
+		(pts
+			(xy 100.33 100.33) (xy 100.33 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d848679-1615-49d3-9d20-da1b46b63546")
 	)
 	(wire
 		(pts
@@ -1826,6 +1858,16 @@
 			(type default)
 		)
 		(uuid "485b7a74-89bc-4052-9524-4810ea79acda")
+	)
+	(wire
+		(pts
+			(xy 100.33 91.44) (xy 133.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4914af8b-39f2-4614-8740-a7fa909eb46e")
 	)
 	(wire
 		(pts
@@ -2119,7 +2161,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 104.14) (xy 133.35 104.14)
+			(xy 129.54 104.14) (xy 133.35 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2139,7 +2181,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 91.44) (xy 133.35 91.44)
+			(xy 95.25 91.44) (xy 100.33 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2249,6 +2291,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 102.87) (xy 100.33 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1529e3e-0cd1-4c1c-8dd1-2c0d5a847634")
+	)
+	(wire
+		(pts
 			(xy 57.15 91.44) (xy 69.85 91.44)
 		)
 		(stroke
@@ -2256,6 +2308,26 @@
 			(type default)
 		)
 		(uuid "f8c447a6-fadb-4e5d-84df-a10f3ac662d6")
+	)
+	(wire
+		(pts
+			(xy 102.87 102.87) (xy 100.33 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd1b0cf2-8205-4013-9e52-de1548d91b92")
+	)
+	(label "OV2"
+		(at 102.87 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f36c4b9-87eb-438a-b326-9585e17ab9e9")
 	)
 	(label "OV1"
 		(at 172.72 76.2 180)
@@ -2266,6 +2338,16 @@
 			(justify right bottom)
 		)
 		(uuid "a012ab88-4678-4691-8dbb-9d3524cb1968")
+	)
+	(label "OV2"
+		(at 129.54 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf1309a5-0dfe-4579-ac92-38b26e7fc124")
 	)
 	(label "OV1"
 		(at 97.79 74.93 0)
@@ -2681,6 +2763,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 100.33 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1542809f-3d35-4258-b802-5c3f9b027a2d")
+		(property "Reference" "#PWR097"
+			(at 100.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.726 112.776 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 100.33 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "957a12f9-8a79-4d00-8730-d73e5b09e67a")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 182.88 100.33 180)
 		(unit 1)
@@ -2997,84 +3157,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 132.08 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b206b0a-59ee-4f4a-be92-a38a34a52b4c")
-		(property "Reference" "#PWR045"
-			(at 132.08 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.08 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33557a43-6538-42d3-a28b-207a892f605a")
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
-					(reference "#PWR045")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 95.25 68.58 0)
 		(unit 1)
@@ -3156,6 +3238,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 100.33 107.95 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42b35481-71ca-4a9d-ad07-977cd48aeeba")
+		(property "Reference" "R52"
+			(at 102.87 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5k"
+			(at 102.87 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 102.108 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33fffdb8-dfb7-404b-a8bd-b95f1bb8291f")
+		)
+		(pin "2"
+			(uuid "1759a5d4-3f8b-40a5-8de0-946a2d334039")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 193.04 71.12 0)
 		(unit 1)
@@ -3227,6 +3391,87 @@
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
 					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 100.33 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b31fed9-f7ec-4fd9-aa8b-aaadd0d8804e")
+		(property "Reference" "R48"
+			(at 102.616 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 103.124 96.266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 98.552 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c2d82f8e-6d3d-4938-86cf-ae1cc5d4993c")
+		)
+		(pin "1"
+			(uuid "c2fc9ddd-0529-4703-8e13-71332b2052bf")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
+					(reference "R48")
 					(unit 1)
 				)
 			)

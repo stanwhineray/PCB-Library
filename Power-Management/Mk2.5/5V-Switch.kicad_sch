@@ -1715,7 +1715,7 @@
 	)
 	(rectangle
 		(start 67.31 62.23)
-		(end 222.25 129.54)
+		(end 230.632 129.54)
 		(stroke
 			(width 0)
 			(type default)
@@ -1758,10 +1758,30 @@
 		)
 		(uuid "1a0d2349-2859-4d0e-85c9-9aa3f524b585")
 	)
+	(text_box "turns on from voltage supervisor allowing 2A current limit on output when output of multiplexer is > 6V meaning the buck boost converter is able to source high current given its power envelope"
+		(exclude_from_sim no)
+		(at 208.534 101.854 0)
+		(size 20.828 26.416)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3f7ebf48-be4b-46f1-92ef-c5acda7f68d1")
+	)
 	(text_box "Enable on 5V ensures that if MCU dies and shorts 3V3 to gnd then 5V output doesnt get disabled from the enable pin being on that shorted net"
 		(exclude_from_sim no)
-		(at 156.21 108.4748 0)
-		(size 22.86 16.4932)
+		(at 155.702 102.582 0)
+		(size 18.542 22.894)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1835,6 +1855,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c963ecd-a447-4b34-9fe6-47b0fff0e4b5")
+	)
+	(junction
+		(at 193.04 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "970c2097-af09-43b8-945f-0368a70ca961")
 	)
 	(junction
 		(at 76.2 76.2)
@@ -1938,16 +1964,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 86.36) (xy 163.83 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26f69be4-8b04-4150-a0a7-23f0acf3c047")
-	)
-	(wire
-		(pts
 			(xy 204.47 93.98) (xy 204.47 96.52)
 		)
 		(stroke
@@ -1955,6 +1971,16 @@
 			(type default)
 		)
 		(uuid "30764e25-764c-4d43-ae86-1ad3722c5b08")
+	)
+	(wire
+		(pts
+			(xy 198.12 120.65) (xy 198.12 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b6a895c-2660-4491-bea8-01a991a8ee6f")
 	)
 	(wire
 		(pts
@@ -1998,7 +2024,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 86.36) (xy 163.83 86.36)
+			(xy 156.21 86.36) (xy 161.29 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2058,6 +2084,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 96.52) (xy 193.04 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dfa61c1-42b4-4012-86d6-386acaf9272a")
+	)
+	(wire
+		(pts
 			(xy 85.09 76.2) (xy 101.6 76.2)
 		)
 		(stroke
@@ -2075,6 +2111,16 @@
 			(type default)
 		)
 		(uuid "652fd753-a600-4137-b6ee-9d5789ddea5a")
+	)
+	(wire
+		(pts
+			(xy 193.04 120.65) (xy 193.04 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677db856-0331-4d3e-aed3-90cbcd08229f")
 	)
 	(wire
 		(pts
@@ -2135,6 +2181,26 @@
 			(type default)
 		)
 		(uuid "801f18e5-1223-44e1-9655-e86b8a8f5175")
+	)
+	(wire
+		(pts
+			(xy 187.96 96.52) (xy 193.04 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81839893-73ae-4558-b201-85813c71d7c4")
+	)
+	(wire
+		(pts
+			(xy 198.12 113.03) (xy 198.12 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "893aa1e0-3778-4b42-af47-8f76d6191de5")
 	)
 	(wire
 		(pts
@@ -2238,6 +2304,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 115.57) (xy 185.42 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bddb5cc7-5b9e-4e7d-b738-b2c3e2764540")
+	)
+	(wire
+		(pts
 			(xy 101.6 76.2) (xy 123.19 76.2)
 		)
 		(stroke
@@ -2278,13 +2354,13 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 97.79) (xy 163.83 95.25)
+			(xy 193.04 107.95) (xy 193.04 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea6df8a8-d873-47b3-91b6-88f45a9c6c1b")
+		(uuid "d5aadb45-16ca-4900-8623-eaa82a68f92c")
 	)
 	(wire
 		(pts
@@ -2346,6 +2422,36 @@
 		)
 		(uuid "fd7b9e19-7e1b-4b2c-8e46-6034ca4099d0")
 	)
+	(wire
+		(pts
+			(xy 198.12 96.52) (xy 193.04 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffcdbae8-d309-4ff0-ab98-c098b413a399")
+	)
+	(label "ILIM"
+		(at 187.96 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "282d3402-2253-4a85-9bc6-9f9d2fde5866")
+	)
+	(label "ILIM"
+		(at 161.29 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2fc7b047-d31d-4401-a3a8-39deb455fa50")
+	)
 	(label "EN"
 		(at 111.76 80.01 0)
 		(effects
@@ -2365,6 +2471,17 @@
 			(justify right bottom)
 		)
 		(uuid "da696a0c-c264-41a0-ad31-9dcc87d91e58")
+	)
+	(hierarchical_label "FET_EN"
+		(shape input)
+		(at 182.88 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "587e534e-ad74-45a2-b0b6-9972dbc3bc93")
 	)
 	(hierarchical_label "5V-Switches-Input"
 		(shape input)
@@ -2848,6 +2965,88 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 198.12 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "325d4ebf-ba1c-4147-bebc-7adb7d64297d")
+		(property "Reference" "#PWR0105"
+			(at 198.12 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef4d2aa7-3288-43ad-b933-f9c576256679")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:BSS138")
 		(at 140.97 107.95 0)
 		(unit 1)
@@ -2941,7 +3140,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 163.83 91.44 0)
+		(at 198.12 116.84 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2949,31 +3149,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "51892cc1-bed0-4f73-8dde-4bbaf9655ccd")
-		(property "Reference" "R11"
-			(at 166.624 97.028 0)
+		(uuid "56c201c7-9019-4444-ba7d-01c7c0ec698d")
+		(property "Reference" "R73"
+			(at 204.343 115.6969 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "12k"
-			(at 166.624 99.568 0)
+		(property "Value" "100k"
+			(at 204.343 118.2369 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
-			(at 162.052 91.44 90)
+			(at 196.342 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2984,7 +3184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 91.44 0)
+			(at 198.12 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2995,7 +3195,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 163.83 91.44 0)
+			(at 198.12 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,103 +3204,21 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "73a19873-2d69-486d-9f58-096d0961fd55")
 		)
 		(pin "2"
-			(uuid "68929305-50bb-465c-9444-d5c5e1993236")
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
-					(reference "R11")
-					(unit 1)
-				)
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 163.83 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "544e040d-ba73-41fb-b49b-8dc20f757b6a")
-		(property "Reference" "#PWR0125"
-			(at 163.83 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(uuid "f19f1d09-92da-49f5-979d-42cabf0369fb")
 		)
 		(pin "1"
-			(uuid "08eb3586-7d3d-427c-a725-88110c0bdd3a")
+			(uuid "b9d0d854-0c5b-4601-8e70-637fd24b32e1")
 		)
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
-					(reference "#PWR0125")
+					(reference "R73")
 					(unit 1)
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
-					(reference "#PWR0131")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -3347,6 +3465,179 @@
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
 					(reference "#PWR0193")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 190.5 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a8c0278-7cb0-499a-9cbd-02e62fc4678c")
+		(property "Reference" "Q4"
+			(at 178.054 110.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 178.054 112.776 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 195.58 117.475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 195.58 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 190.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9bc4e874-1428-497c-96a9-c04b9bdc7950")
+		)
+		(pin "1"
+			(uuid "d1ac3183-6da5-4d8b-8907-0955ccb85ec6")
+		)
+		(pin "3"
+			(uuid "22a8dcf5-04cd-49f0-b685-67913506dae7")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
+					(reference "Q4")
+					(unit 1)
+				)
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e204f8a-4d53-4f58-b63d-40b07d56bd3c")
+		(property "Reference" "#PWR098"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49f910ad-331b-41dd-aaf5-06f46ab49712")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
+					(reference "#PWR098")
+					(unit 1)
+				)
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -4104,6 +4395,91 @@
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
 					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 193.04 104.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b00cae88-da48-4bf7-82e8-ad1fcd1c9363")
+		(property "Reference" "R8"
+			(at 186.817 102.9969 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "13k6"
+			(at 186.817 105.5369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 194.818 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 193.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6264e836-e767-45b1-b4a5-06e0b98451d7")
+		)
+		(pin "1"
+			(uuid "85d7d5f5-f64d-461d-a00a-1e145ef4ead6")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/24b5cd9c-2e92-4a7d-a9c5-89b4b270d928"
+					(reference "R8")
+					(unit 1)
+				)
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab/373cb704-7d8c-47c7-bbbb-e25ce10c6d5d"
+					(reference "R72")
 					(unit 1)
 				)
 			)
