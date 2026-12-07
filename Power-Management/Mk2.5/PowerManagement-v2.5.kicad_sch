@@ -45,6 +45,12 @@
 		(uuid "193e0653-2876-41d2-8755-c02374b1ea6d")
 	)
 	(junction
+		(at 209.55 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d4af705-c800-4cda-ae52-7cb2b32b2e56")
+	)
+	(junction
 		(at 209.55 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -114,7 +120,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 92.71) (xy 227.33 92.71)
+			(xy 214.63 92.71) (xy 228.6 92.71)
 		)
 		(stroke
 			(width 0)
@@ -124,7 +130,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 115.57) (xy 207.01 87.63)
+			(xy 209.55 115.57) (xy 209.55 87.63)
 		)
 		(stroke
 			(width 0)
@@ -234,7 +240,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 102.87) (xy 222.25 102.87)
+			(xy 228.6 102.87) (xy 224.79 102.87)
 		)
 		(stroke
 			(width 0)
@@ -264,7 +270,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 85.09) (xy 227.33 85.09)
+			(xy 209.55 85.09) (xy 228.6 85.09)
 		)
 		(stroke
 			(width 0)
@@ -354,7 +360,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 115.57) (xy 217.17 97.79)
+			(xy 219.71 115.57) (xy 219.71 97.79)
 		)
 		(stroke
 			(width 0)
@@ -374,7 +380,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 105.41) (xy 224.79 105.41)
+			(xy 228.6 105.41) (xy 227.33 105.41)
 		)
 		(stroke
 			(width 0)
@@ -424,7 +430,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 96.52) (xy 246.38 96.52)
+			(xy 255.27 96.52) (xy 247.65 96.52)
 		)
 		(stroke
 			(width 0)
@@ -444,7 +450,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 115.57) (xy 214.63 95.25)
+			(xy 217.17 115.57) (xy 217.17 95.25)
 		)
 		(stroke
 			(width 0)
@@ -534,7 +540,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 95.25) (xy 227.33 95.25)
+			(xy 217.17 95.25) (xy 228.6 95.25)
 		)
 		(stroke
 			(width 0)
@@ -544,7 +550,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 97.79) (xy 227.33 97.79)
+			(xy 219.71 97.79) (xy 228.6 97.79)
 		)
 		(stroke
 			(width 0)
@@ -554,7 +560,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 115.57) (xy 219.71 100.33)
+			(xy 222.25 115.57) (xy 222.25 100.33)
 		)
 		(stroke
 			(width 0)
@@ -674,7 +680,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 102.87) (xy 222.25 115.57)
+			(xy 224.79 102.87) (xy 224.79 115.57)
 		)
 		(stroke
 			(width 0)
@@ -691,6 +697,16 @@
 			(type default)
 		)
 		(uuid "98a28c3d-c583-4498-98b4-45ad11cf6d7c")
+	)
+	(wire
+		(pts
+			(xy 207.01 115.57) (xy 207.01 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "993bcb73-c4ce-4ff5-a79a-9028c239056c")
 	)
 	(wire
 		(pts
@@ -714,7 +730,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 87.63) (xy 227.33 87.63)
+			(xy 209.55 87.63) (xy 228.6 87.63)
 		)
 		(stroke
 			(width 0)
@@ -794,7 +810,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 90.17) (xy 209.55 90.17)
+			(xy 228.6 90.17) (xy 212.09 90.17)
 		)
 		(stroke
 			(width 0)
@@ -874,7 +890,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 105.41) (xy 224.79 115.57)
+			(xy 227.33 105.41) (xy 227.33 115.57)
 		)
 		(stroke
 			(width 0)
@@ -934,7 +950,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 90.17) (xy 209.55 115.57)
+			(xy 212.09 90.17) (xy 212.09 115.57)
 		)
 		(stroke
 			(width 0)
@@ -994,7 +1010,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 115.57) (xy 212.09 92.71)
+			(xy 214.63 115.57) (xy 214.63 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1044,13 +1060,23 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 93.98) (xy 248.92 93.98)
+			(xy 247.65 93.98) (xy 248.92 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eaa82419-c671-4f97-b532-48e542975901")
+	)
+	(wire
+		(pts
+			(xy 207.01 85.09) (xy 209.55 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecf2b853-2a90-4491-b665-82e19cb997d6")
 	)
 	(wire
 		(pts
@@ -1154,7 +1180,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 100.33) (xy 227.33 100.33)
+			(xy 222.25 100.33) (xy 228.6 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2320,7 +2346,7 @@
 		)
 	)
 	(sheet
-		(at 227.33 83.82)
+		(at 228.6 83.82)
 		(size 19.05 23.114)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2336,7 +2362,7 @@
 		)
 		(uuid "9957e148-d6bb-4570-8c2b-7cedf8d7d7f5")
 		(property "Sheetname" "CAN protocol"
-			(at 227.33 83.1084 0)
+			(at 228.6 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2347,7 +2373,7 @@
 			)
 		)
 		(property "Sheetfile" "CAN_ICs.kicad_sch"
-			(at 227.33 107.5186 0)
+			(at 228.6 107.5186 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2358,7 +2384,7 @@
 			)
 		)
 		(pin "*INT1_CAN" input
-			(at 227.33 87.63 180)
+			(at 228.6 87.63 180)
 			(uuid "91bde80a-0bbe-4391-9958-79d114f82431")
 			(effects
 				(font
@@ -2368,7 +2394,7 @@
 			)
 		)
 		(pin "*INT_CAN" input
-			(at 227.33 90.17 180)
+			(at 228.6 90.17 180)
 			(uuid "0837aeb3-6ec1-4d13-8973-0317b6879412")
 			(effects
 				(font
@@ -2378,7 +2404,7 @@
 			)
 		)
 		(pin "CSn_CAN" input
-			(at 227.33 97.79 180)
+			(at 228.6 97.79 180)
 			(uuid "426029c0-7550-4d91-b17e-cfa46c41fd61")
 			(effects
 				(font
@@ -2388,7 +2414,7 @@
 			)
 		)
 		(pin "MISO_CAN" input
-			(at 227.33 100.33 180)
+			(at 228.6 100.33 180)
 			(uuid "fdfeabbf-51ce-4f2b-bcaa-a72f3316b9a9")
 			(effects
 				(font
@@ -2398,7 +2424,7 @@
 			)
 		)
 		(pin "MOSI_CAN" input
-			(at 227.33 102.87 180)
+			(at 228.6 102.87 180)
 			(uuid "1f49f332-1098-47e0-8a71-bbd2eac58f4b")
 			(effects
 				(font
@@ -2408,7 +2434,7 @@
 			)
 		)
 		(pin "SCK_CAN" input
-			(at 227.33 105.41 180)
+			(at 228.6 105.41 180)
 			(uuid "6e86c158-1c57-4023-8b1e-62554d7eb2ca")
 			(effects
 				(font
@@ -2418,7 +2444,7 @@
 			)
 		)
 		(pin "XSTB_CAN" input
-			(at 227.33 92.71 180)
+			(at 228.6 92.71 180)
 			(uuid "876100ab-6b98-4816-a77c-0d5e9ee704e4")
 			(effects
 				(font
@@ -2428,7 +2454,7 @@
 			)
 		)
 		(pin "TCAN_STB" input
-			(at 227.33 95.25 180)
+			(at 228.6 95.25 180)
 			(uuid "d944add3-cd38-4b1c-84ff-fbe71166da49")
 			(effects
 				(font
@@ -2438,7 +2464,7 @@
 			)
 		)
 		(pin "5V_Redundant" input
-			(at 227.33 85.09 180)
+			(at 228.6 85.09 180)
 			(uuid "ad79bb08-0340-467d-bf04-1425515aea8a")
 			(effects
 				(font
@@ -2448,7 +2474,7 @@
 			)
 		)
 		(pin "CANH" input
-			(at 246.38 93.98 0)
+			(at 247.65 93.98 0)
 			(uuid "802534c6-9b6f-4c2a-a88b-de4788b3758b")
 			(effects
 				(font
@@ -2458,7 +2484,7 @@
 			)
 		)
 		(pin "CANL" input
-			(at 246.38 96.52 0)
+			(at 247.65 96.52 0)
 			(uuid "164a6541-fb17-4d49-b41a-fd9e8e64bf6d")
 			(effects
 				(font
@@ -2598,7 +2624,7 @@
 			)
 		)
 		(pin "*INT1_CAN" input
-			(at 207.01 115.57 90)
+			(at 209.55 115.57 90)
 			(uuid "e599dcf1-df9f-4b03-b527-d5b414bbdca7")
 			(effects
 				(font
@@ -2628,7 +2654,7 @@
 			)
 		)
 		(pin "CSn_CAN" input
-			(at 217.17 115.57 90)
+			(at 219.71 115.57 90)
 			(uuid "3a0bcffc-35d3-4310-a833-af78703052a9")
 			(effects
 				(font
@@ -2638,7 +2664,7 @@
 			)
 		)
 		(pin "MISO_CAN" input
-			(at 219.71 115.57 90)
+			(at 222.25 115.57 90)
 			(uuid "3b4f56bb-c796-4718-9c5d-d197b817420b")
 			(effects
 				(font
@@ -2648,7 +2674,7 @@
 			)
 		)
 		(pin "MOSI_CAN" input
-			(at 222.25 115.57 90)
+			(at 224.79 115.57 90)
 			(uuid "10e7e875-fe46-4e93-b5b1-45cb977420c2")
 			(effects
 				(font
@@ -2678,7 +2704,7 @@
 			)
 		)
 		(pin "SCK_CAN" input
-			(at 224.79 115.57 90)
+			(at 227.33 115.57 90)
 			(uuid "e9b8abb0-74a3-4a09-b6e3-d25eafc25c73")
 			(effects
 				(font
@@ -2688,7 +2714,7 @@
 			)
 		)
 		(pin "XSTB_CAN" input
-			(at 212.09 115.57 90)
+			(at 214.63 115.57 90)
 			(uuid "889dd221-c969-4ea2-8c89-007feae70015")
 			(effects
 				(font
@@ -2698,7 +2724,7 @@
 			)
 		)
 		(pin "*INT_CAN" input
-			(at 209.55 115.57 90)
+			(at 212.09 115.57 90)
 			(uuid "6bd29849-6903-48f4-a5d3-f1d933e1944d")
 			(effects
 				(font
@@ -2708,7 +2734,7 @@
 			)
 		)
 		(pin "TCAN_STB" input
-			(at 214.63 115.57 90)
+			(at 217.17 115.57 90)
 			(uuid "f278da30-546f-4c6d-a2d7-63b8b97dab86")
 			(effects
 				(font
@@ -2900,6 +2926,16 @@
 		(pin "VBUS-Sense" input
 			(at 40.64 115.57 90)
 			(uuid "13a2979a-2b3a-4dae-a282-f4fa9edd7b17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Redundant" input
+			(at 207.01 115.57 90)
+			(uuid "eded2664-d413-489c-b2c8-73889e8c8bc2")
 			(effects
 				(font
 					(size 1.27 1.27)

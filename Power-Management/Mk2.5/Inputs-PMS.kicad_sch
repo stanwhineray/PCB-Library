@@ -2702,9 +2702,9 @@
 		)
 		(uuid "bdd38925-49fe-4a09-9a23-e58a75172bbe")
 	)
-	(text "IN1 Connector (Batteries)"
+	(text "IN1 Connector (Batteries or Ground Supply)"
 		(exclude_from_sim no)
-		(at 51.816 60.706 0)
+		(at 68.58 60.198 0)
 		(effects
 			(font
 				(face "Consolas")

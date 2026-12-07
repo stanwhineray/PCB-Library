@@ -135,6 +135,365 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Kicad-Components:S03B-PASK-2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -6.35 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "S03B-PASK-2"
+				(at -6.35 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "S03B-PASK-2:S03B-PASK-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.079 (2.00mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "JST Sales America Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "S03B-PASK-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "S03B-PASK-2_0_0"
+				(rectangle
+					(start -6.35 -5.08)
+					(end 1.27 5.08)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive inverted
+					(at -2.54 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "S02B-PASK-2:S02B-PASK-2"
 			(body_styles demorgan)
 			(pin_names
@@ -1298,8 +1657,8 @@
 		)
 	)
 	(rectangle
-		(start 199.136 59.69)
-		(end 241.046 91.186)
+		(start 201.422 58.928)
+		(end 254.508 105.918)
 		(stroke
 			(width 0)
 			(type default)
@@ -1393,7 +1752,7 @@
 	)
 	(text "CAN connector (I/O)"
 		(exclude_from_sim no)
-		(at 220.726 64.262 0)
+		(at 232.156 101.346 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -1501,6 +1860,26 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 64.77) (xy 233.68 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "110238e7-17e3-4d6a-bee9-ec8194546018")
+	)
+	(wire
+		(pts
+			(xy 218.44 69.85) (xy 233.68 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d922a42-573c-45d4-8c79-7214f4bbbd52")
+	)
+	(wire
+		(pts
 			(xy 60.96 74.93) (xy 96.52 74.93)
 		)
 		(stroke
@@ -1591,6 +1970,26 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 91.44) (xy 210.82 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c1e3756-ec1b-49e4-8561-ff7ed77c254f")
+	)
+	(wire
+		(pts
+			(xy 227.33 67.31) (xy 233.68 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e771a57-529f-457c-a431-309f09c5707d")
+	)
+	(wire
+		(pts
 			(xy 99.06 105.41) (xy 91.44 105.41)
 		)
 		(stroke
@@ -1598,6 +1997,16 @@
 			(type default)
 		)
 		(uuid "67018640-7444-4ecf-94fe-af424aa3df7f")
+	)
+	(wire
+		(pts
+			(xy 227.33 86.36) (xy 233.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a0162dc-f03b-49d7-9501-4398db97d35f")
 	)
 	(wire
 		(pts
@@ -1681,6 +2090,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 91.44) (xy 233.68 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a66f48e4-01fa-45e3-9f69-afc17a66470e")
+	)
+	(wire
+		(pts
 			(xy 156.21 88.9) (xy 156.21 91.44)
 		)
 		(stroke
@@ -1688,6 +2107,16 @@
 			(type default)
 		)
 		(uuid "a7102a6f-914f-41a5-8918-4c0a76c78b1c")
+	)
+	(wire
+		(pts
+			(xy 227.33 88.9) (xy 233.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af76f2f5-e3c9-4c7b-97e7-ffb2eeec4d56")
 	)
 	(wire
 		(pts
@@ -1741,16 +2170,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 72.39) (xy 217.17 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd73e6a4-daa6-4955-98bf-ff35ab1a7dae")
-	)
-	(wire
-		(pts
 			(xy 156.21 96.52) (xy 161.29 96.52)
 		)
 		(stroke
@@ -1791,6 +2210,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 97.79) (xy 208.28 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd6bee4a-75c5-45e6-87e9-11e614759da5")
+	)
+	(wire
+		(pts
 			(xy 156.21 124.46) (xy 160.02 124.46)
 		)
 		(stroke
@@ -1801,6 +2230,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 69.85) (xy 210.82 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4e2c6d-d449-4791-9c76-396959fa45c6")
+	)
+	(wire
+		(pts
 			(xy 152.4 124.46) (xy 156.21 124.46)
 		)
 		(stroke
@@ -1808,6 +2247,16 @@
 			(type default)
 		)
 		(uuid "e8b05dbe-6a3e-4749-b88c-5d9e63b7b75a")
+	)
+	(wire
+		(pts
+			(xy 208.28 76.2) (xy 208.28 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edd49902-0553-40fc-a4fd-4cca44204421")
 	)
 	(wire
 		(pts
@@ -1829,15 +2278,16 @@
 		)
 		(uuid "f8df93b5-8103-4963-b599-57bedf1ed703")
 	)
-	(wire
-		(pts
-			(xy 208.28 74.93) (xy 217.17 74.93)
+	(hierarchical_label "CANL"
+		(shape input)
+		(at 227.33 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "facddbfd-7e9b-43de-b9d7-1e4b2a3ba066")
+		(uuid "02930bda-723f-45d6-b886-97e852751d72")
 	)
 	(hierarchical_label "5V-Output2"
 		(shape input)
@@ -1863,25 +2313,25 @@
 	)
 	(hierarchical_label "CANL"
 		(shape input)
-		(at 208.28 72.39 180)
+		(at 227.33 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "32e7d1aa-3236-4cba-9f4f-e21d56ba5993")
+		(uuid "318a9967-b340-427c-98af-a869aed788d1")
 	)
 	(hierarchical_label "CANH"
 		(shape input)
-		(at 208.28 74.93 180)
+		(at 227.33 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "55424cae-ed63-47d9-9635-46052b31cd34")
+		(uuid "642fde75-2b27-4bb0-af06-53db69499628")
 	)
 	(hierarchical_label "5V-Output1"
 		(shape input)
@@ -1915,6 +2365,17 @@
 			(justify right)
 		)
 		(uuid "c1d564ac-c04f-433a-98c8-e24b27781d36")
+	)
+	(hierarchical_label "CANH"
+		(shape input)
+		(at 227.33 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebbe7424-c3ae-40bf-b174-6556a1e2b21a")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -1996,6 +2457,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 214.63 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15bb1d46-08de-4996-8b09-e59c66ef53cd")
+		(property "Reference" "R63"
+			(at 214.63 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 214.63 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 214.63 71.628 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 214.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91a5881b-8d0a-4fcc-8fd2-42b9b337c9ed")
+		)
+		(pin "2"
+			(uuid "5eb6f2f3-4db2-4c96-a1df-8174c4f8ea2d")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 91.44 107.95 0)
 		(unit 1)
@@ -2069,6 +2610,177 @@
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kicad-Components:S03B-PASK-2")
+		(at 236.22 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b99da8d-59d0-418e-bcbf-936c0569b422")
+		(property "Reference" "JP2"
+			(at 238.76 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "S03B-PASK-2"
+			(at 238.76 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ARES_footprints:S03B-PASK-2"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.079 (2.00mm)"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales America Inc."
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=snap"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "S03B-PASK-2"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=eda"
+			(at 236.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "d4d2caa6-448a-4cd6-b2c3-1ac1cc3dd6cf")
+		)
+		(pin "1"
+			(uuid "d4a4ec27-b67a-4d68-90e6-d835b7c635dd")
+		)
+		(pin "3"
+			(uuid "41ad0f0c-7f88-4018-9fdd-e26d71297333")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -2888,6 +3600,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 208.28 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0e63ac8-f25d-4031-a8b3-6863c24a86eb")
+		(property "Reference" "#PWR032"
+			(at 208.28 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "435e14e4-1677-49db-af26-bcc746279161")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 91.44 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -3042,8 +3832,8 @@
 		)
 	)
 	(symbol
-		(lib_id "S02B-PASK-2:S02B-PASK-2")
-		(at 217.17 72.39 0)
+		(lib_id "Kicad-Components:S03B-PASK-2")
+		(at 236.22 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3051,55 +3841,67 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ed5e3639-15da-42c6-bce1-98c465d9abcd")
-		(property "Reference" "JST-CAN2"
-			(at 218.186 81.534 0)
+		(fields_autoplaced yes)
+		(uuid "e03ca646-6a4f-4d37-a910-a94f32e4020a")
+		(property "Reference" "JP1"
+			(at 238.76 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Value" "S02B-PASK-2"
-			(at 215.138 84.582 0)
+		(property "Value" "S03B-PASK-2"
+			(at 238.76 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:CONN2_S02B-PASK-2_JST"
-			(at 217.17 72.39 0)
+		(property "Footprint" "ARES_footprints:S03B-PASK-2"
+			(at 236.22 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "S02B-PASK-2"
-			(at 217.17 72.39 0)
+		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.079 (2.00mm)"
+			(at 236.22 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" ""
-			(at 217.17 72.39 0)
+		(property "MF" "JST Sales America Inc."
+			(at 236.22 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3107,18 +3909,174 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=snap"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "S03B-PASK-2"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/S03B-PASK-2/JST/view-part/?ref=eda"
+			(at 236.22 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(pin "2"
-			(uuid "f73f76b9-431a-441a-9dfd-2aff7a6a98bd")
+			(uuid "7c546c10-0ec4-44e9-89c5-44c73e7d7da7")
 		)
 		(pin "1"
-			(uuid "adc56ce1-58d8-4930-ae60-02ea52d42c80")
+			(uuid "78ea4ab4-fc1f-4c60-a449-f6e7a5becf57")
+		)
+		(pin "3"
+			(uuid "bed93323-2594-43dd-832a-7770ec465a1b")
 		)
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "JST-CAN2")
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 214.63 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ece10709-2f61-4e18-aa94-126c496cd056")
+		(property "Reference" "R82"
+			(at 214.63 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 214.63 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 214.63 93.218 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 214.63 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5432778-93fb-4fb8-8d1c-331d9ab5385a")
+		)
+		(pin "2"
+			(uuid "bfe3b760-001a-48d9-b04a-45d6562e77b3")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -3208,6 +4166,84 @@
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
 					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff0024a3-ca41-49da-8fd9-822c0d9a2226")
+		(property "Reference" "#PWR013"
+			(at 208.28 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f1509e8-00c8-419c-baae-5ce12f1bf2bc")
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)

@@ -1009,6 +1009,12 @@
 		(uuid "892af332-add6-45ad-8397-cfb898aa51a7")
 	)
 	(junction
+		(at 110.49 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f8e4845-d29f-4cd2-bf90-027f1a6780e8")
+	)
+	(junction
 		(at 189.23 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1027,10 +1033,20 @@
 		(uuid "df3b2ea8-a824-4518-ace0-b26b32b80075")
 	)
 	(junction
+		(at 110.49 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3bc8b03-b11b-4518-9475-6e8f525172d9")
+	)
+	(junction
 		(at 186.69 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb1b98d4-c23b-430a-ad1d-ef1292c894d6")
+	)
+	(no_connect
+		(at 182.88 68.58)
+		(uuid "5e22348f-a76b-4506-994e-d7d4d5b18792")
 	)
 	(wire
 		(pts
@@ -1044,16 +1060,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 68.58) (xy 194.31 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02eee5e7-2acf-4848-806a-6b1909d06a19")
-	)
-	(wire
-		(pts
 			(xy 189.23 44.45) (xy 189.23 53.34)
 		)
 		(stroke
@@ -1064,27 +1070,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 86.36) (xy 194.31 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0309de1d-3717-4804-89be-e1d7292e570c")
-	)
-	(wire
-		(pts
-			(xy 194.31 78.74) (xy 194.31 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0393bb1c-aaf4-4570-b6f3-0d914a93d7b4")
-	)
-	(wire
-		(pts
-			(xy 102.87 143.51) (xy 116.84 143.51)
+			(xy 102.87 143.51) (xy 110.49 143.51)
 		)
 		(stroke
 			(width 0)
@@ -1111,6 +1097,16 @@
 			(type default)
 		)
 		(uuid "10e09350-a4a4-4b6a-9f45-add0e5d27720")
+	)
+	(wire
+		(pts
+			(xy 110.49 127) (xy 110.49 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "132d14ab-a3d3-448d-b6f7-85f364c720df")
 	)
 	(wire
 		(pts
@@ -1164,6 +1160,26 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 127) (xy 110.49 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b890790-7192-49f8-b2c5-6d29e2342647")
+	)
+	(wire
+		(pts
+			(xy 110.49 129.54) (xy 116.84 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de166dd-0550-47b6-be15-b7a10fc5c494")
+	)
+	(wire
+		(pts
 			(xy 186.69 63.5) (xy 186.69 83.82)
 		)
 		(stroke
@@ -1201,6 +1217,16 @@
 			(type default)
 		)
 		(uuid "4816ec39-41d5-4bdf-824a-c52eee7d1fcb")
+	)
+	(wire
+		(pts
+			(xy 110.49 143.51) (xy 116.84 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "492c38cd-380c-4fad-8947-71967dc271cd")
 	)
 	(wire
 		(pts
@@ -1354,13 +1380,13 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 69.85) (xy 194.31 68.58)
+			(xy 116.84 140.97) (xy 110.49 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ca947a4-e6ca-450f-9a13-f1f5d3061647")
+		(uuid "95e57468-46aa-46e9-8c5a-5b8ed076dd0a")
 	)
 	(wire
 		(pts
@@ -1434,13 +1460,23 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 129.54) (xy 116.84 129.54)
+			(xy 102.87 129.54) (xy 110.49 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba1a8112-f94b-4992-b9cc-372af9d9ba2b")
+	)
+	(wire
+		(pts
+			(xy 110.49 140.97) (xy 110.49 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba89f0e6-d5e7-41b5-9565-fa175166fb24")
 	)
 	(wire
 		(pts
@@ -1722,87 +1758,6 @@
 			(justify left)
 		)
 		(uuid "f984555a-ef1a-4de1-a8ca-4166ecf4dcf0")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 194.31 82.55 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0c36edc1-dcfd-4442-ab07-2faebfe679b4")
-		(property "Reference" "R15"
-			(at 199.39 83.8201 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 199.39 81.2801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
-			(at 196.088 82.55 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 194.31 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb75b297-762e-4b65-bf7e-ba34e1f2d334")
-		)
-		(pin "2"
-			(uuid "93a0bf2f-eb61-48f0-99a8-a38a755fc83e")
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2729,98 +2684,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 194.31 73.66 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bf3ea139-1b91-48c3-8aec-0f4eea80091d")
-		(property "Reference" "D8"
-			(at 200.152 73.914 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 200.152 71.374 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 194.31 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 194.31 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 194.31 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70e3e468-d262-459e-abb6-cd4f31f8f8d7")
-		)
-		(pin "2"
-			(uuid "034fad1a-66dc-491b-a9e8-e05e85271d59")
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 137.16 77.47 0)
 		(unit 1)
@@ -3222,84 +3085,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 194.31 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f878440f-904c-4997-afc3-3817a3015a4c")
-		(property "Reference" "#PWR0125"
-			(at 194.31 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 194.31 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "072277cc-f177-4070-8064-b8c3c4eee3f3")
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(reference "#PWR0125")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(sheet
 		(at 116.84 109.22)
 		(size 35.56 10.16)
@@ -3453,6 +3238,16 @@
 				(justify left)
 			)
 		)
+		(pin "5V-BUS" input
+			(at 116.84 127 180)
+			(uuid "0fed06f4-4307-4015-8477-fcb69f76b069")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
@@ -3542,6 +3337,16 @@
 		(pin "FET_EN" input
 			(at 116.84 146.05 180)
 			(uuid "9104fb3c-676a-44bb-9163-6ab17dffcd55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-BUS" input
+			(at 116.84 140.97 180)
+			(uuid "e4e4c498-2cde-4e66-9239-e0139fa1b300")
 			(effects
 				(font
 					(size 1.27 1.27)

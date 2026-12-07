@@ -1173,7 +1173,7 @@
         "uuid": "68d45205-144d-4fd2-aa08-40ed5fc80a75"
       }
     ],
-    "used_designators": "R_UART_LOAD\\-1-2,C1-97,#PWR1-196,Z1,RSoC_Alert1,JST\\-CAN1-2,#FLG1-13,R1-84,IC1-8,J1-15,U1-19,L1-4,RShunt1,X1,5V\\-Out1,Y1,R_SHUNT1,Cldo1,Ue1,RSoC_Shunt1,Rfbt1,R_I2C_SCL_Pull\\-Up1,R_I2C_SDA_Pull\\-Up1,SW1,RUN\\-Reset_Switch1,Battery\\-Input1-2,Battery\\-Output1,C_VCC1,TP1-17,Cff1,CSS1,GPIO\\-Extra1,R_ILM1,Cout_3V3\\-1-2,Rfbb1,MK1,#SYM1,R_ALR1,Rt1,D1-20,Q1-7,RN1,Rd1",
+    "used_designators": "R_UART_LOAD\\-1-2,C1-97,#PWR1-202,Z1,RSoC_Alert1,JST\\-CAN1-2,#FLG1-13,R1-84,IC1-8,J1-15,U1-19,L1-4,RShunt1,X1,5V\\-Out1,Y1,R_SHUNT1,Cldo1,Ue1,RSoC_Shunt1,Rfbt1,R_I2C_SCL_Pull\\-Up1,JP1-2,R_I2C_SDA_Pull\\-Up1,SW1,RUN\\-Reset_Switch1,Battery\\-Input1-2,Battery\\-Output1,C_VCC1,TP1-17,Cff1,CSS1,GPIO\\-Extra1,R_ILM1,Cout_3V3\\-1-2,Rfbb1,MK1,#SYM1,R_ALR1,Rt1,D1-20,Q1-7,RN1,Rd1,PS1",
     "variants": []
   },
   "sheets": [
@@ -1236,6 +1236,10 @@
     [
       "1f14b70a-50bc-401f-abcb-7c06319a2373",
       "5V-FC-CurrentSW"
+    ],
+    [
+      "f46bc853-1d56-4897-aa78-0ae9da2a2dd1",
+      "5V-BKP"
     ]
   ],
   "text_variables": {},
