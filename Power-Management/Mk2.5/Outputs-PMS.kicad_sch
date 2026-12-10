@@ -2488,7 +2488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 214.63 71.628 90)
 			(hide yes)
 			(show_name no)
@@ -3191,8 +3191,7 @@
 	)
 	(symbol
 		(lib_id "S04B-PASK-2:S04B-PASK-2")
-		(at 161.29 132.08 0)
-		(mirror x)
+		(at 161.29 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3202,7 +3201,7 @@
 		(dnp no)
 		(uuid "807558e9-088d-4994-8712-a798499ed291")
 		(property "Reference" "J12"
-			(at 178.562 129.794 90)
+			(at 178.562 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3213,7 +3212,7 @@
 			)
 		)
 		(property "Value" "S04B-PASK-2"
-			(at 175.768 136.906 90)
+			(at 175.768 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3224,7 +3223,7 @@
 			)
 		)
 		(property "Footprint" "ARES_footprints:CONN4_S04B-PASK_JST"
-			(at 161.29 132.08 0)
+			(at 161.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +3235,7 @@
 			)
 		)
 		(property "Datasheet" "S04B-PASK-2"
-			(at 161.29 132.08 0)
+			(at 161.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3248,7 +3247,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 161.29 132.08 0)
+			(at 161.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4034,7 +4033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 214.63 93.218 90)
 			(hide yes)
 			(show_name no)

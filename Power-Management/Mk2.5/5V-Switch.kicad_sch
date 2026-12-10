@@ -1575,7 +1575,7 @@
 		)
 	)
 	(rectangle
-		(start 67.31 62.23)
+		(start 63.5 62.23)
 		(end 230.632 129.54)
 		(stroke
 			(width 0)
@@ -2323,17 +2323,6 @@
 		)
 		(uuid "da696a0c-c264-41a0-ad31-9dcc87d91e58")
 	)
-	(hierarchical_label "5V-BUS"
-		(shape input)
-		(at 128.27 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4a080cc6-d88d-491f-93d7-32f94772e358")
-	)
 	(hierarchical_label "FET_EN"
 		(shape input)
 		(at 182.88 115.57 180)
@@ -2345,7 +2334,7 @@
 		)
 		(uuid "587e534e-ad74-45a2-b0b6-9972dbc3bc93")
 	)
-	(hierarchical_label "5V-Switches-Input"
+	(hierarchical_label "5V_BUS"
 		(shape input)
 		(at 74.93 76.2 180)
 		(effects
@@ -2366,6 +2355,17 @@
 			(justify right)
 		)
 		(uuid "78d0c4d6-5db1-479a-9ce1-08fb8eefca91")
+	)
+	(hierarchical_label "5V_BUS"
+		(shape input)
+		(at 128.27 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c68d2ee1-d16b-4f08-aa6d-fe9bad3e1eb0")
 	)
 	(hierarchical_label "5V-Fault"
 		(shape input)
@@ -3961,7 +3961,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 102.5652 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4047,7 +4047,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 169.2148 86.36 0)
 			(hide yes)
 			(show_name no)

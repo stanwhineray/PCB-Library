@@ -4172,7 +4172,7 @@
 	)
 	(text "RP2354 Debug Pins"
 		(exclude_from_sim no)
-		(at 175.006 104.648 0)
+		(at 175.26 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4182,7 +4182,7 @@
 	)
 	(text "Test points for useful signals"
 		(exclude_from_sim no)
-		(at 204.724 142.494 0)
+		(at 204.47 142.24 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -4193,7 +4193,7 @@
 	)
 	(text "Solder on to disable"
 		(exclude_from_sim no)
-		(at 223.012 131.826 0)
+		(at 223.52 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4203,7 +4203,7 @@
 	)
 	(text "RP2354A IOVDD Decoupling / Bypass Capacitors"
 		(exclude_from_sim no)
-		(at 86.106 124.206 0)
+		(at 86.36 124.46 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -4216,7 +4216,7 @@
 	)
 	(text "Size I2C Caps based\non bus capacitance"
 		(exclude_from_sim no)
-		(at 38.862 75.692 0)
+		(at 39.37 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4226,7 +4226,7 @@
 	)
 	(text "RP2354A has internal 2MB flash memory. No Data Logging on this board is required so external storage not required.\nFuture designs may be good to implement logging of battery or external flash for redundancy "
 		(exclude_from_sim no)
-		(at 78.74 18.288 0)
+		(at 78.74 17.78 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -4239,7 +4239,7 @@
 	)
 	(text "1V1 Regulator supporting circuitry"
 		(exclude_from_sim no)
-		(at 236.728 18.034 0)
+		(at 236.22 17.78 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -4252,7 +4252,7 @@
 	)
 	(text "crystal oscillator for MCU\nclock speed reference\n\n"
 		(exclude_from_sim no)
-		(at 176.022 21.082 0)
+		(at 176.53 21.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8495,7 +8495,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 36.5252 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -8734,7 +8734,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 215.392 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -8815,7 +8815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 56.8452 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -9063,7 +9063,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 58.1152 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9454,7 +9454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 31.4452 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -10007,7 +10007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 79.7052 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10242,7 +10242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 79.7052 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10771,7 +10771,7 @@
 		(dnp no)
 		(uuid "7df924a6-75ff-4628-ab90-8fa5e984e276")
 		(property "Reference" "U17"
-			(at 216.408 154.686 90)
+			(at 225.552 154.178 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10781,7 +10781,7 @@
 			)
 		)
 		(property "Value" "LM4040CIM3-3.0/NOPB"
-			(at 218.694 156.21 90)
+			(at 215.9 156.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11428,7 +11428,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 36.5252 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -12685,7 +12685,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 252.4252 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13081,7 +13081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 230.8352 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -13239,7 +13239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 100.0252 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -14046,7 +14046,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 181.9148 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -14127,7 +14127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 100.0252 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -15321,7 +15321,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 254.9652 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15719,7 +15719,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 166.6748 67.31 0)
 			(hide yes)
 			(show_name no)

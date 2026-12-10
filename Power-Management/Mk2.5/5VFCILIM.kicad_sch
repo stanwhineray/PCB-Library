@@ -1983,7 +1983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 112.0648 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2996,7 +2996,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 174.2948 88.9 0)
 			(hide yes)
 			(show_name no)
