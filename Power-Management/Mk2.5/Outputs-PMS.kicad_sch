@@ -1962,7 +1962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1276ea2b-ca83-414b-86ce-68d3e8f3b06f")
-		(property "Reference" "TP17"
+		(property "Reference" "TP1405"
 			(at 158.496 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,7 +1984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 154.94 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2023,7 +2023,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "TP17")
+					(reference "TP1405")
 					(unit 1)
 				)
 			)
@@ -2041,7 +2041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15bb1d46-08de-4996-8b09-e59c66ef53cd")
-		(property "Reference" "R63"
+		(property "Reference" "R1401"
 			(at 214.63 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2103,7 +2103,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "R63")
+					(reference "R1401")
 					(unit 1)
 				)
 			)
@@ -2121,7 +2121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d6f5a23-daa9-4702-9b41-303ca1869e46")
-		(property "Reference" "J8"
+		(property "Reference" "J1403"
 			(at 113.03 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2248,7 +2248,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J8")
+					(reference "J1403")
 					(unit 1)
 				)
 			)
@@ -2266,7 +2266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1eb4ce06-42ae-4443-9e90-397c38b541fd")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR01403"
 			(at 91.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2327,7 +2327,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR058")
+					(reference "#PWR01403")
 					(unit 1)
 				)
 			)
@@ -2345,7 +2345,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49a02d00-0546-48f9-9321-6b135901c56a")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR01405"
 			(at 156.21 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -2405,7 +2405,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR047")
+					(reference "#PWR01405")
 					(unit 1)
 				)
 			)
@@ -2423,7 +2423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "699524bc-5040-4f7b-92a0-898756488afa")
-		(property "Reference" "J12"
+		(property "Reference" "J1406"
 			(at 247.65 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J12")
+					(reference "J1406")
 					(unit 1)
 				)
 			)
@@ -2571,7 +2571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "725a04f3-d756-4c5f-a21e-3b0a4630e7e8")
-		(property "Reference" "J6"
+		(property "Reference" "J1401"
 			(at 111.76 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2698,7 +2698,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J6")
+					(reference "J1401")
 					(unit 1)
 				)
 			)
@@ -2716,7 +2716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73201e84-431e-4078-bfc1-9a1d2aa27493")
-		(property "Reference" "J11"
+		(property "Reference" "J1407"
 			(at 247.65 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2846,7 +2846,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J11")
+					(reference "J1407")
 					(unit 1)
 				)
 			)
@@ -2864,7 +2864,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "750853b3-c3ad-4cd9-aa78-e806b7cb2a63")
-		(property "Reference" "TP16"
+		(property "Reference" "TP1404"
 			(at 157.226 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +2886,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2925,7 +2925,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "TP16")
+					(reference "TP1404")
 					(unit 1)
 				)
 			)
@@ -2942,7 +2942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76662fcc-52e1-4e4b-8a0a-43e513eb1d2c")
-		(property "Reference" "TP7"
+		(property "Reference" "TP1402"
 			(at 98.298 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2964,7 +2964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 101.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3003,7 +3003,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "TP7")
+					(reference "TP1402")
 					(unit 1)
 				)
 			)
@@ -3021,7 +3021,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a64ba3c-d2b3-4fb4-b9f8-0176493df44b")
-		(property "Reference" "J9"
+		(property "Reference" "J1402"
 			(at 113.03 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3148,7 +3148,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J9")
+					(reference "J1402")
 					(unit 1)
 				)
 			)
@@ -3165,7 +3165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c8de09c-0767-4182-9d34-71113813b1a7")
-		(property "Reference" "TP15"
+		(property "Reference" "TP1401"
 			(at 96.774 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3187,7 +3187,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3226,7 +3226,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "TP15")
+					(reference "TP1401")
 					(unit 1)
 				)
 			)
@@ -3244,7 +3244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aedbd4b6-c53a-4dde-b711-7234873e5154")
-		(property "Reference" "J10"
+		(property "Reference" "J1405"
 			(at 171.45 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +3374,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J10")
+					(reference "J1405")
 					(unit 1)
 				)
 			)
@@ -3391,7 +3391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b85cdd1a-99f0-4355-90d9-96b9cd9a3d05")
-		(property "Reference" "TP8"
+		(property "Reference" "TP1403"
 			(at 95.504 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3413,7 +3413,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 101.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3452,7 +3452,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "TP8")
+					(reference "TP1403")
 					(unit 1)
 				)
 			)
@@ -3470,7 +3470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8c2e2a9-06dd-4e5e-9468-b3e0b8f0e896")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR01401"
 			(at 90.17 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3531,7 +3531,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR060")
+					(reference "#PWR01401")
 					(unit 1)
 				)
 			)
@@ -3549,7 +3549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0e63ac8-f25d-4031-a8b3-6863c24a86eb")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR01407"
 			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3609,7 +3609,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR032")
+					(reference "#PWR01407")
 					(unit 1)
 				)
 			)
@@ -3626,7 +3626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c87168f1-a113-4433-8bb4-6d045e8376ac")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR01402"
 			(at 91.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3686,7 +3686,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR055")
+					(reference "#PWR01402")
 					(unit 1)
 				)
 			)
@@ -3704,7 +3704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc4abf17-7377-4978-8465-fcc2736b2311")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR01404"
 			(at 156.21 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3764,7 +3764,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR056")
+					(reference "#PWR01404")
 					(unit 1)
 				)
 			)
@@ -3782,7 +3782,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7c9d240-3487-44ae-8c0a-8ce7dd057812")
-		(property "Reference" "J5"
+		(property "Reference" "J1404"
 			(at 171.45 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3912,7 +3912,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J5")
+					(reference "J1404")
 					(unit 1)
 				)
 			)
@@ -3930,7 +3930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ece10709-2f61-4e18-aa94-126c496cd056")
-		(property "Reference" "R82"
+		(property "Reference" "R1402"
 			(at 214.63 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3992,7 +3992,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "R82")
+					(reference "R1402")
 					(unit 1)
 				)
 			)
@@ -4010,7 +4010,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff0024a3-ca41-49da-8fd9-822c0d9a2226")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR01406"
 			(at 208.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4070,7 +4070,7 @@
 		(instances
 			(project "PowerManagement-v2.5"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR013")
+					(reference "#PWR01406")
 					(unit 1)
 				)
 			)

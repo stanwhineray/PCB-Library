@@ -421,13 +421,6 @@
 				(justify left)
 			)
 		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(page "15")
-				)
-			)
-		)
 	)
 	(sheet
 		(at 121.92 100.33)
@@ -515,13 +508,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(page "6")
-				)
 			)
 		)
 	)
@@ -613,13 +599,6 @@
 				(justify left)
 			)
 		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(page "9")
-				)
-			)
-		)
 	)
 	(sheet
 		(at 121.92 86.36)
@@ -648,7 +627,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "VoltageObserver.kicad_sch"
 			(at 121.92 94.5646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -687,13 +666,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(instances
-			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3b3ce54e-5d0c-466f-8987-1e7d604ff3ab"
-					(page "17")
-				)
 			)
 		)
 	)

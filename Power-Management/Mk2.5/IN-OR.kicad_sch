@@ -347,7 +347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e8d50b9-118e-4ed9-a05b-6cc48cb515e9")
-		(property "Reference" "D10"
+		(property "Reference" "D2103"
 			(at 133.096 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -408,8 +408,8 @@
 		)
 		(instances
 			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/104ac8cf-d390-4d7c-a419-53164644f4a5"
-					(reference "D10")
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f/104ac8cf-d390-4d7c-a419-53164644f4a5"
+					(reference "D2103")
 					(unit 1)
 				)
 			)
@@ -427,7 +427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6752d0e-4635-4d09-94f8-80ddb97b0262")
-		(property "Reference" "D11"
+		(property "Reference" "D2101"
 			(at 140.0175 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -488,8 +488,8 @@
 		)
 		(instances
 			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/104ac8cf-d390-4d7c-a419-53164644f4a5"
-					(reference "D11")
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f/104ac8cf-d390-4d7c-a419-53164644f4a5"
+					(reference "D2101")
 					(unit 1)
 				)
 			)
@@ -506,7 +506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fdd8e202-bcc8-4d61-b9d1-9244ed9dae68")
-		(property "Reference" "D13"
+		(property "Reference" "D2102"
 			(at 140.0175 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -567,8 +567,8 @@
 		)
 		(instances
 			(project "PowerManagement-v2.5"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/104ac8cf-d390-4d7c-a419-53164644f4a5"
-					(reference "D13")
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f/104ac8cf-d390-4d7c-a419-53164644f4a5"
+					(reference "D2102")
 					(unit 1)
 				)
 			)
