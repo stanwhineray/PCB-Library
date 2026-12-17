@@ -1,0 +1,492 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5fc51512-e8d5-49db-9325-76db6469afec")
+	(paper "A4")
+	(title_block
+		(title "Power Management Board v2.5/3 initial design")
+		(date "2026-12-04")
+		(rev "A")
+		(company "ARES Rocketry - The University of Melbourne")
+		(comment 1 "Comms: CAN, USB, RPI-SWDIO")
+	)
+	(lib_symbols)
+	(junction
+		(at 133.35 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d302c566-29bb-4a93-a6e4-a046aa3e2c6d")
+	)
+	(wire
+		(pts
+			(xy 133.35 76.2) (xy 133.35 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11e11607-9bfe-4c2b-a936-9ae659310e71")
+	)
+	(wire
+		(pts
+			(xy 31.75 68.58) (xy 39.37 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d4cf946-5f77-4c0d-9032-46ac6623e778")
+	)
+	(wire
+		(pts
+			(xy 59.69 71.12) (xy 67.31 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2da94082-7242-4678-be63-978fab29b4a9")
+	)
+	(wire
+		(pts
+			(xy 92.71 71.12) (xy 105.41 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5137d13a-37d7-4840-a786-f77d3dee3891")
+	)
+	(wire
+		(pts
+			(xy 31.75 73.66) (xy 39.37 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7885935e-34ed-4a8f-bcb6-48e8cbac51ee")
+	)
+	(wire
+		(pts
+			(xy 177.8 80.01) (xy 161.29 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "866fd7d4-2d20-4a45-a5d3-8626f120255a")
+	)
+	(wire
+		(pts
+			(xy 133.35 69.85) (xy 177.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a738803-cafa-4c51-b06e-9b599d959060")
+	)
+	(wire
+		(pts
+			(xy 31.75 71.12) (xy 39.37 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5192056-e4fa-4f57-8481-91b847f1a854")
+	)
+	(wire
+		(pts
+			(xy 161.29 76.2) (xy 177.8 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8b311f-0834-4ea5-bf2e-f37d3f1ba103")
+	)
+	(wire
+		(pts
+			(xy 133.35 76.2) (xy 135.89 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4b15da7-8a40-44f0-84cc-8f9cbce36d4e")
+	)
+	(wire
+		(pts
+			(xy 130.81 83.82) (xy 177.8 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5fadb93-4d47-4b93-a8d5-f674b1d5b2ed")
+	)
+	(wire
+		(pts
+			(xy 130.81 76.2) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbd7f48f-1004-45f8-a587-31cd4df4abb2")
+	)
+	(hierarchical_label "3V3BKP"
+		(shape input)
+		(at 177.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "05427454-ac61-472b-8e04-70e2fa927603")
+	)
+	(hierarchical_label "IN1-RAW"
+		(shape input)
+		(at 31.75 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1d432b10-e1e0-47b3-90b4-3a8819008209")
+	)
+	(hierarchical_label "5V-BKP"
+		(shape input)
+		(at 177.8 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "459d45e8-2b4e-404d-bccb-442d17a75016")
+	)
+	(hierarchical_label "USB_PWR"
+		(shape input)
+		(at 31.75 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c56cdeb-95be-45a6-b9ae-e9a38eb279f7")
+	)
+	(hierarchical_label "5VBKP-Sense"
+		(shape input)
+		(at 177.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77301aff-7764-4a11-8b83-c39cb26f634e")
+	)
+	(hierarchical_label "3V3BKP-Sense"
+		(shape input)
+		(at 177.8 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8c929203-4107-464c-bc35-aa953819fdba")
+	)
+	(hierarchical_label "IN2-RAW"
+		(shape input)
+		(at 31.75 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ecb7963a-277e-41a9-a64d-f59a64c7cf93")
+	)
+	(sheet
+		(at 39.37 66.04)
+		(size 20.32 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "104ac8cf-d390-4d7c-a419-53164644f4a5")
+		(property "Sheetname" "Input-ORing"
+			(at 39.37 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IN-OR.kicad_sch"
+			(at 39.37 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN1-RAW" input
+			(at 39.37 68.58 180)
+			(uuid "b74fbf96-839a-406d-8d5c-d447f0054fc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2-RAW" input
+			(at 39.37 71.12 180)
+			(uuid "69c87718-7370-4f8c-ae72-9d6e2971ab22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RAW-OR" input
+			(at 59.69 71.12 0)
+			(uuid "6c81ae64-9ad8-4536-9b43-166a1060b700")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_PWR" input
+			(at 39.37 73.66 180)
+			(uuid "2082ef08-129a-4d72-96e2-72ca9cdddc07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 73.66)
+		(size 25.4 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "16757bfa-8ba2-48ac-a288-e5dea8a39e0b")
+		(property "Sheetname" "3V3 Backup"
+			(at 135.89 72.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "3V3-BKP.kicad_sch"
+			(at 135.89 69.0376 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3BKP" input
+			(at 161.29 76.2 0)
+			(uuid "f4d4afaa-b919-431a-9f26-290d3f28f427")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3BKP-Sense" input
+			(at 161.29 80.01 0)
+			(uuid "75d2a273-b24b-442c-8380-9fd33995bc67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-BKP" input
+			(at 135.89 76.2 180)
+			(uuid "194c0600-72cc-4ed8-b11d-03e0ea531ea5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 66.04)
+		(size 25.4 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b3825bbd-1c6f-403e-ae30-d6517810fd0e")
+		(property "Sheetname" "5V-EFuse Backup"
+			(at 105.41 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5V-EfuseBKP.kicad_sch"
+			(at 105.918 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-BKP" input
+			(at 130.81 76.2 0)
+			(uuid "b1bd88e2-5d52-4fdb-b8c7-63258d2638f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-BKP-Reg" input
+			(at 105.41 71.12 180)
+			(uuid "f033e90c-b547-4c6e-b91c-e43d7158e955")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5VBKP-Sense" input
+			(at 130.81 83.82 0)
+			(uuid "ad6e211d-64c3-4bcf-ace8-6550519a5f0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 66.04)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b3e8d7f4-2245-45a0-9087-4998c2234eb1")
+		(property "Sheetname" "5V-BKP"
+			(at 67.31 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5V-BackupBuck.kicad_sch"
+			(at 67.31 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RAW-OR" input
+			(at 67.31 71.12 180)
+			(uuid "fa92397b-5404-4d6b-a7c6-b32d24c359ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-BKP-Reg" input
+			(at 92.71 71.12 0)
+			(uuid "d5e6f32a-c8b8-473e-8f80-778993ace88e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+)
