@@ -391,7 +391,7 @@
 			(uuid "58f78e3f-10f2-464f-a15f-8c01a6551266")
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(reference "D4")
 					(unit 1)
@@ -471,7 +471,7 @@
 			(uuid "4d014623-3c4c-4b52-b6a5-d7ef050c0855")
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(reference "D3")
 					(unit 1)
@@ -538,7 +538,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "5")
 				)
@@ -584,7 +584,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "9")
 				)
@@ -629,7 +629,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "7")
 				)
@@ -725,7 +725,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "2")
 				)
@@ -791,7 +791,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "3")
 				)
@@ -867,7 +867,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "6")
 				)
@@ -913,7 +913,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "8")
 				)
@@ -979,7 +979,7 @@
 			)
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e"
 					(page "4")
 				)

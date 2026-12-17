@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -8,12 +8,12 @@
     "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
-      "images": 1.0,
-      "pads": 0.7300000190734863,
+      "images": 0.6,
+      "pads": 1.0,
       "shapes": 1.0,
-      "tracks": 0.6299999952316284,
+      "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6899999976158142
+      "zones": 0.6
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -52,7 +52,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_55555555_ff55ffff",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -62,13 +62,11 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "PowerManagement-v2.kicad_prl",
+    "filename": "PMB_mk2.5-Trial.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
     "col_hidden": [
-      false,
-      false,
       false,
       false,
       false,
@@ -90,9 +88,7 @@
       6,
       7,
       8,
-      9,
-      10,
-      11
+      9
     ],
     "col_widths": [
       222,
@@ -103,8 +99,6 @@
       136,
       136,
       98,
-      136,
-      136,
       136,
       136
     ],

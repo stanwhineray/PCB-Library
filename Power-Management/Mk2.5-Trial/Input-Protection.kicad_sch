@@ -328,7 +328,7 @@
 			(uuid "e1516008-b3d1-4826-996e-8a291ecb3a46")
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e/6a77e04f-6d72-4f2d-93a3-05d3b7c2f7eb"
 					(reference "D4")
 					(unit 1)
@@ -408,7 +408,7 @@
 			(uuid "d8ec706c-db8e-482a-bf47-0dd9c53399ab")
 		)
 		(instances
-			(project "PMB-Mk3"
+			(project "PMB_mk2.5-Trial"
 				(path "/aab1db6e-348c-4288-b77a-4535b4ecd75e/6a77e04f-6d72-4f2d-93a3-05d3b7c2f7eb"
 					(reference "D3")
 					(unit 1)

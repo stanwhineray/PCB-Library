@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "PMB-Mk3.kicad_pro",
+    "filename": "PMB_mk2.5-Trial.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -699,7 +699,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "PMB-Mk3.kicad_sch",
+        "filename": "PMB_mk2.5-Trial.kicad_sch",
         "name": "Root",
         "uuid": "aab1db6e-348c-4288-b77a-4535b4ecd75e"
       }
