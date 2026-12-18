@@ -1261,7 +1261,7 @@
 	)
 	(text_box "~5.1A Current limit for main output converter - outputs rated to ~2A for 2 channels + Backup converter & CAN, anything over 5A is likely a short or not within normal operation"
 		(exclude_from_sim no)
-		(at 150.876 122.43 0)
+		(at 150.876 124.081 0)
 		(size 21.844 22.985)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1281,8 +1281,8 @@
 	)
 	(text_box "Reading the ILMADC resistor voltage gives a reading of the current draw through the TPS, as this is proportional to the output. "
 		(exclude_from_sim no)
-		(at 176.53 128.905 0)
-		(size 21.59 16.51)
+		(at 174.244 126.746 0)
+		(size 19.812 20.3053)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1448,7 +1448,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 118.11) (xy 203.2 119.38)
+			(xy 208.28 118.11) (xy 208.28 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1478,6 +1478,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 129.54) (xy 198.12 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32cb5d39-369e-498c-b80c-5c5f42cc3317")
+	)
+	(wire
+		(pts
 			(xy 91.44 88.9) (xy 101.6 88.9)
 		)
 		(stroke
@@ -1485,6 +1495,16 @@
 			(type default)
 		)
 		(uuid "3362bd0e-59e4-4c2c-b500-b4c8ece321bd")
+	)
+	(wire
+		(pts
+			(xy 203.2 129.54) (xy 198.12 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3892f95e-5332-43ef-9549-fc02f2ef98d9")
 	)
 	(wire
 		(pts
@@ -1498,7 +1518,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 106.68) (xy 203.2 110.49)
+			(xy 208.28 106.68) (xy 208.28 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1548,7 +1568,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 109.22) (xy 190.5 109.22)
+			(xy 187.96 109.22) (xy 198.12 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1728,13 +1748,23 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 106.68) (xy 203.2 106.68)
+			(xy 179.07 106.68) (xy 208.28 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dee036db-10ed-4bf3-81f0-b2a1ac0e0b06")
+	)
+	(wire
+		(pts
+			(xy 198.12 113.03) (xy 198.12 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ead94246-992a-4ac9-84a4-a6eefb465a85")
 	)
 	(wire
 		(pts
@@ -1769,7 +1799,7 @@
 	)
 	(hierarchical_label "5V-ILMADC"
 		(shape input)
-		(at 190.5 109.22 0)
+		(at 203.2 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1810,6 +1840,88 @@
 			(justify left)
 		)
 		(uuid "a099f447-40f9-438c-bfbb-d25562b59cdc")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 198.12 116.84 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "13db4324-4c2c-46e6-8c8f-30911fc94101")
+		(property "Reference" "R101"
+			(at 200.66 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 200.66 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+			(at 199.898 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 198.12 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea911ce4-aa18-4901-8bfb-7fbe1a68ab92")
+		)
+		(pin "2"
+			(uuid "14b34da7-b6b7-4863-a700-68de5eba9b7f")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/4f5f31ba-d004-4190-8564-913cd65a62fc"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2619,7 +2731,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 114.3 0)
+		(at 208.28 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2630,7 +2742,7 @@
 		(fields_autoplaced yes)
 		(uuid "8c3e964a-6422-4a89-a30c-9cfdffcf9268")
 		(property "Reference" "C1001"
-			(at 207.01 113.0299 0)
+			(at 212.09 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2641,7 +2753,7 @@
 			)
 		)
 		(property "Value" "2n2"
-			(at 207.01 115.5699 0)
+			(at 212.09 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2652,7 +2764,7 @@
 			)
 		)
 		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
-			(at 204.1652 118.11 0)
+			(at 209.2452 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2663,7 +2775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 114.3 0)
+			(at 208.28 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2674,7 +2786,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 203.2 114.3 0)
+			(at 208.28 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2878,7 +2990,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "650R"
+		(property "Value" "750R"
 			(at 190.5 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3211,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 119.38 0)
+		(at 208.28 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3110,7 +3222,7 @@
 		(fields_autoplaced yes)
 		(uuid "e1f14add-88c5-4131-8815-14823a04249e")
 		(property "Reference" "#PWR01007"
-			(at 203.2 125.73 0)
+			(at 208.28 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3121,7 +3233,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 203.2 124.46 0)
+			(at 208.28 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3131,7 +3243,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 119.38 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3142,7 +3254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 119.38 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3153,7 +3265,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 119.38 0)
+			(at 208.28 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

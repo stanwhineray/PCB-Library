@@ -4449,12 +4449,6 @@
 		(uuid "3ac49cf2-d06d-434e-aefe-367a8400f1a5")
 	)
 	(junction
-		(at 163.83 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e231648-1ad0-43ff-a838-360dd23e98ec")
-	)
-	(junction
 		(at 254 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4631,6 +4625,10 @@
 		(uuid "384a38d1-bc98-43be-8be8-7e0cbd128ef1")
 	)
 	(no_connect
+		(at 121.92 104.14)
+		(uuid "55e199ec-70d1-4007-8f44-45d91cd6dcf9")
+	)
+	(no_connect
 		(at 121.92 35.56)
 		(uuid "847e89bf-7682-4023-b4d9-2f26167d42f4")
 	)
@@ -4641,6 +4639,14 @@
 	(no_connect
 		(at 121.92 38.1)
 		(uuid "9fdcff55-cfde-42da-a439-365aeb7ea9ab")
+	)
+	(no_connect
+		(at 121.92 53.34)
+		(uuid "a2c27055-adc3-47e2-8b1b-a30a91f92c11")
+	)
+	(no_connect
+		(at 121.92 55.88)
+		(uuid "bb4135a8-5785-4350-8ac8-3cad3d14ea3e")
 	)
 	(no_connect
 		(at 121.92 45.72)
@@ -4799,16 +4805,6 @@
 			(type default)
 		)
 		(uuid "17a0b48b-3d46-42d9-8473-38b24c413cd8")
-	)
-	(wire
-		(pts
-			(xy 135.89 55.88) (xy 121.92 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1919122a-eed0-4173-910c-4461b3ed3365")
 	)
 	(wire
 		(pts
@@ -5842,16 +5838,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 53.34) (xy 121.92 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c3ee8e1-2da7-4231-9c33-25d9369b0989")
-	)
-	(wire
-		(pts
 			(xy 254 149.86) (xy 257.81 149.86)
 		)
 		(stroke
@@ -5929,16 +5915,6 @@
 			(type default)
 		)
 		(uuid "8bf072ef-8ccc-4b09-b2d7-59a60cf33f16")
-	)
-	(wire
-		(pts
-			(xy 127 104.14) (xy 121.92 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cabe819-e4e3-4d23-92a1-22c51a1bcbd1")
 	)
 	(wire
 		(pts
@@ -6032,16 +6008,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 176.53) (xy 163.83 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96211931-ecbb-4116-a217-5726c7b2f4ee")
-	)
-	(wire
-		(pts
 			(xy 36.83 99.06) (xy 60.96 99.06)
 		)
 		(stroke
@@ -6049,16 +6015,6 @@
 			(type default)
 		)
 		(uuid "96657f84-6514-4ff5-8e34-7a61cbc3975d")
-	)
-	(wire
-		(pts
-			(xy 165.1 176.53) (xy 163.83 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e893d0b-cea2-4fda-809e-11b8b6a2806f")
 	)
 	(wire
 		(pts
@@ -6652,7 +6608,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 176.53) (xy 160.02 176.53)
+			(xy 160.02 176.53) (xy 165.1 176.53)
 		)
 		(stroke
 			(width 0)
@@ -6889,16 +6845,6 @@
 			(justify left bottom)
 		)
 		(uuid "13215590-aad6-4927-badf-b90ee7358f41")
-	)
-	(label "USB_DP"
-		(at 135.89 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1a089013-ac4c-4e6d-9a2c-a6e1f5149663")
 	)
 	(label "RUN"
 		(at 189.23 91.44 180)
@@ -7160,16 +7106,6 @@
 		)
 		(uuid "8c0135a9-53b3-483c-8d05-44b02ee745f7")
 	)
-	(label "USB_DM"
-		(at 135.89 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8e29aee9-b39b-4743-be9e-750ca95f1ed5")
-	)
 	(label "IOVDD-4"
 		(at 52.07 104.14 0)
 		(effects
@@ -7404,17 +7340,6 @@
 		)
 		(uuid "173950f8-db12-4912-bfea-8a9dcf162dbc")
 	)
-	(hierarchical_label "USB_DM"
-		(shape input)
-		(at 135.89 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1d709686-fd91-4010-ad83-94deb18ee127")
-	)
 	(hierarchical_label "MOSI_CAN"
 		(shape input)
 		(at 34.29 53.34 180)
@@ -7503,17 +7428,6 @@
 		)
 		(uuid "520eb984-a539-46ae-9a8f-fcc6fa63ecea")
 	)
-	(hierarchical_label "VBUS-Sense"
-		(shape input)
-		(at 127 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "57f0eccb-07b0-497d-91eb-a6c0bda8b649")
-	)
 	(hierarchical_label "TCAN_STB"
 		(shape input)
 		(at 34.29 35.56 180)
@@ -7569,17 +7483,6 @@
 		)
 		(uuid "73ea99ee-71d8-4917-aacc-fb0e5d672bfd")
 	)
-	(hierarchical_label "3V3Test"
-		(shape input)
-		(at 127 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8433e08c-49fd-4af6-af6d-5f0c6687c468")
-	)
 	(hierarchical_label "5V_SCL"
 		(shape input)
 		(at 167.64 156.21 180)
@@ -7623,17 +7526,6 @@
 			(justify right)
 		)
 		(uuid "a08afb12-bf47-45df-9358-7dbe97250a79")
-	)
-	(hierarchical_label "USB_DP"
-		(shape input)
-		(at 135.89 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a0c33da7-7af0-4493-b565-5fc3b106c96a")
 	)
 	(hierarchical_label "3V3Main-Sense"
 		(shape input)
@@ -7700,6 +7592,17 @@
 			(justify right)
 		)
 		(uuid "d5096128-6c9d-4bf3-8548-a3d109a15fd5")
+	)
+	(hierarchical_label "FC-Fault"
+		(shape input)
+		(at 127 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de100faa-4e0a-4911-8574-82370011fb97")
 	)
 	(hierarchical_label "*INT1_CAN"
 		(shape input)
@@ -12492,84 +12395,6 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8d29b6e7-ea35-4d88-bc25-b7da019e91cb/d038fe55-9d6b-4c19-85b7-aea1d51bac3f"
 					(reference "#PWR0815")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 163.83 177.8 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a95f4b4c-785e-4313-9b4f-e736b397da20")
-		(property "Reference" "#FLG0801"
-			(at 163.83 179.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 163.83 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 163.83 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97e66493-05c0-4ddd-b302-6b0d6024a698")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8d29b6e7-ea35-4d88-bc25-b7da019e91cb/d038fe55-9d6b-4c19-85b7-aea1d51bac3f"
-					(reference "#FLG0801")
 					(unit 1)
 				)
 			)

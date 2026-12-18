@@ -657,121 +657,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text_box "Ideal diode & Schottky diode give different interfaces for the connection of backup and main pwr converters, ADC dividers allow the self test for both 5V and 3V3 to be verified. RAW-OR comes immediately from connectors, so not reliant on other systems. The intention is to try and remove as many SPOF as possible. MCU can operate without the main 3V3 LDO and if both main converters are down, can still power a nav computer and communicate that both are down."
 		(exclude_from_sim no)
@@ -818,22 +703,10 @@
 		(uuid "3fbc6aed-a68a-4cdd-97f6-1e5a2fddff29")
 	)
 	(junction
-		(at 160.02 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92909672-c1ad-4703-8197-318f91c2ee10")
-	)
-	(junction
 		(at 154.94 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2ba3cda-910e-491d-90bf-ed55304780b3")
-	)
-	(junction
-		(at 160.02 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db6843bb-4620-4ddd-a4ef-bf47c2292dcf")
 	)
 	(junction
 		(at 139.7 113.03)
@@ -901,7 +774,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 63.5) (xy 160.02 63.5)
+			(xy 154.94 63.5) (xy 167.64 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1011,16 +884,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 62.23) (xy 160.02 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e7de8df-2bb9-4734-82b2-6b8ec3b3fc32")
-	)
-	(wire
-		(pts
 			(xy 139.7 69.85) (xy 146.05 69.85)
 		)
 		(stroke
@@ -1091,26 +954,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 105.41) (xy 160.02 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98880292-bb99-4a3d-9f79-127628af7c55")
-	)
-	(wire
-		(pts
-			(xy 154.94 106.68) (xy 160.02 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b0a5032-a5a9-4580-a2b8-0be37ca446d6")
-	)
-	(wire
-		(pts
 			(xy 114.3 100.33) (xy 124.46 100.33)
 		)
 		(stroke
@@ -1171,23 +1014,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 106.68) (xy 167.64 106.68)
+			(xy 154.94 106.68) (xy 167.64 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e00cb444-f1fe-4daf-bb2a-32f5a3a8374d")
-	)
-	(wire
-		(pts
-			(xy 160.02 63.5) (xy 167.64 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0a382f1-8e16-4ebb-bebd-f74aedc8ee0a")
 	)
 	(hierarchical_label "5V-BKP"
 		(shape input)
@@ -1736,84 +1569,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 160.02 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd2b52fc-7763-49ff-8760-e4ba5539edd5")
-		(property "Reference" "#FLG02001"
-			(at 160.02 60.325 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 160.02 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 160.02 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ae7a292-7403-4c47-b026-7e3e989117e4")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4f8c6148-14b2-4d01-8980-6070baab2e9c"
-					(reference "#FLG02001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 154.94 114.3 0)
 		(mirror y)
@@ -2064,84 +1819,6 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4f8c6148-14b2-4d01-8980-6070baab2e9c"
 					(reference "U2001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 160.02 105.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e1a27d71-3aaa-4920-8d0b-0f6ce96d2726")
-		(property "Reference" "#FLG02002"
-			(at 160.02 103.505 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 160.02 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 160.02 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "842b25ea-c452-4fbb-ad95-b3cd556f8d84")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/4f8c6148-14b2-4d01-8980-6070baab2e9c"
-					(reference "#FLG02002")
 					(unit 1)
 				)
 			)

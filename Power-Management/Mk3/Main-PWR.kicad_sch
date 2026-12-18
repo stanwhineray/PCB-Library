@@ -30,12 +30,6 @@
 		(color 0 0 0 0)
 		(uuid "69a15ad8-8aa3-41bc-aa36-79c319d90e8a")
 	)
-	(junction
-		(at 116.84 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e01f68cc-2410-4c9b-9ae3-fcd79c6eb386")
-	)
 	(bus_entry
 		(at 234.95 86.36)
 		(size 2.54 -2.54)
@@ -107,15 +101,6 @@
 			(type default)
 		)
 		(uuid "9833d11e-63b9-40f1-80bc-6bacb296f1c9")
-	)
-	(bus_entry
-		(at 234.95 107.95)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bf15ad9-c2d1-4a70-9de4-6e75906c4f60")
 	)
 	(bus_entry
 		(at 234.95 114.3)
@@ -244,7 +229,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 86.36) (xy 120.65 86.36)
+			(xy 102.87 86.36) (xy 120.65 86.36)
 		)
 		(stroke
 			(width 0)
@@ -312,16 +297,6 @@
 		)
 		(uuid "4b1c2bad-4fc9-4d7d-a74c-ff5f7d6ec96a")
 	)
-	(wire
-		(pts
-			(xy 215.9 107.95) (xy 234.95 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51141fc7-904d-4ed9-acd5-e17689437ff5")
-	)
 	(bus
 		(pts
 			(xy 153.67 92.71) (xy 153.67 95.25)
@@ -361,16 +336,6 @@
 			(type default)
 		)
 		(uuid "5efc8f65-f38b-4e83-8d7d-9b421ecfcf75")
-	)
-	(wire
-		(pts
-			(xy 102.87 86.36) (xy 116.84 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67d29cfb-1b5b-4cce-a58e-6feda47c4b00")
 	)
 	(wire
 		(pts
@@ -574,16 +539,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 86.36) (xy 116.84 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db339bd2-f58c-4fab-acab-2d9cfb3ba4df")
-	)
-	(wire
-		(pts
 			(xy 151.13 92.71) (xy 142.24 92.71)
 		)
 		(stroke
@@ -621,16 +576,6 @@
 			(justify right bottom)
 		)
 		(uuid "155fee19-6f51-4271-a3bc-10136ac0e486")
-	)
-	(label "3V3-TEST"
-		(at 234.95 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2c352616-4a3c-406e-a136-03748fd2ce0c")
 	)
 	(label "EFuse~{FLT}"
 		(at 234.95 91.44 180)
@@ -786,17 +731,6 @@
 		)
 		(uuid "8231d86f-67f0-4e60-b67b-1e2312f46395")
 	)
-	(hierarchical_label "MuxOutput"
-		(shape input)
-		(at 116.84 88.9 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "845aaea3-acb9-419f-9b52-b69edcb49038")
-	)
 	(hierarchical_label "IN1"
 		(shape input)
 		(at 241.3 116.84 0)
@@ -918,16 +852,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(pin "3V3-TEST" input
-			(at 215.9 107.95 0)
-			(uuid "f72aebbd-a143-43de-9ce5-2cdce59d4304")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)

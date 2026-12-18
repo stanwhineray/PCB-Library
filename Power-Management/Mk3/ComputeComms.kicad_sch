@@ -55,15 +55,6 @@
 		(uuid "41e18da7-aa1c-4df2-8760-34f8050d1cfa")
 	)
 	(bus_entry
-		(at 97.79 73.66)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53ce6909-24c1-4d46-be8b-c7db4af62b3b")
-	)
-	(bus_entry
 		(at 97.79 60.96)
 		(size -2.54 -2.54)
 		(stroke
@@ -256,16 +247,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 68.58) (xy 201.93 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ec96508-9c85-47e1-8b6c-059a17ef879d")
-	)
-	(wire
-		(pts
 			(xy 116.84 107.95) (xy 96.52 107.95)
 		)
 		(stroke
@@ -303,6 +284,16 @@
 			(type default)
 		)
 		(uuid "50658a81-d52c-41b6-9731-1ea5cc8f3f3a")
+	)
+	(wire
+		(pts
+			(xy 172.72 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5796472b-0e72-474d-b7b9-362fc2cf22dc")
 	)
 	(wire
 		(pts
@@ -396,16 +387,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 66.04) (xy 172.72 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca8148a1-044c-4af2-9b7c-67d62c646813")
-	)
-	(wire
-		(pts
 			(xy 201.93 83.82) (xy 194.31 83.82)
 		)
 		(stroke
@@ -423,16 +404,6 @@
 			(type default)
 		)
 		(uuid "d59cfa39-47f5-4040-a105-11d0966bf323")
-	)
-	(wire
-		(pts
-			(xy 116.84 73.66) (xy 97.79 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7a2eed1-9a7f-4a1e-b373-52f65732fd70")
 	)
 	(bus
 		(pts
@@ -493,16 +464,6 @@
 			(type default)
 		)
 		(uuid "e44ec7da-dbf4-40c2-b346-7114ecbedb8e")
-	)
-	(wire
-		(pts
-			(xy 201.93 63.5) (xy 172.72 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eee293a0-0ca4-4e71-9b24-0888d6906692")
 	)
 	(wire
 		(pts
@@ -603,16 +564,6 @@
 			(justify left bottom)
 		)
 		(uuid "0a984691-4f54-4f4d-8102-5f2751f4196e")
-	)
-	(label "3V3-TEST"
-		(at 97.79 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36e608fa-6a7c-4112-a64b-784f43db2327")
 	)
 	(label "INT1_CAN"
 		(at 177.8 91.44 0)
@@ -794,17 +745,6 @@
 		)
 		(uuid "f7d4b4b7-60b2-402a-bf1e-a0364ca9fc52")
 	)
-	(hierarchical_label "USB-TM_DP"
-		(shape input)
-		(at 201.93 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "14be6a07-14cc-450d-a1cb-2692d328c3c0")
-	)
 	(hierarchical_label "{Main-PWR-Comms}"
 		(shape input)
 		(at 90.17 58.42 180)
@@ -860,16 +800,16 @@
 		)
 		(uuid "4387ea7c-3a3e-4b82-86c3-e28f6148038a")
 	)
-	(hierarchical_label "USB-TM_DM"
+	(hierarchical_label "FC-Fault"
 		(shape input)
-		(at 201.93 63.5 0)
+		(at 180.34 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "496a6090-21bf-4efe-904f-3fb58a62d602")
+		(uuid "4465bb85-3536-42ee-945c-e9feaed36166")
 	)
 	(hierarchical_label "5V-Redundant"
 		(shape input)
@@ -903,17 +843,6 @@
 			(justify left)
 		)
 		(uuid "b9ea3ea0-bc00-438a-8502-0393f250a143")
-	)
-	(hierarchical_label "VBUS-Sense"
-		(shape input)
-		(at 201.93 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cbca752d-91a2-4dfd-bee7-5de115a7defc")
 	)
 	(hierarchical_label "5VBKP-Sense"
 		(shape input)
@@ -1354,49 +1283,9 @@
 				(justify left)
 			)
 		)
-		(pin "USB_DM" input
-			(at 172.72 63.5 0)
-			(uuid "0f4c71e1-18cb-4da5-987b-1f05b451a2b3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "USB_DP" input
-			(at 172.72 66.04 0)
-			(uuid "ec3ba20b-e7ae-4037-b71d-b9997ee23f44")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VBUS-Sense" input
-			(at 172.72 68.58 0)
-			(uuid "d1ae7e4b-0314-4549-b8e9-9b993ad74fcf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "3V3Main-Sense" input
 			(at 116.84 71.12 180)
 			(uuid "61bfd389-992a-4001-951e-d62c5f1358d9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "3V3Test" input
-			(at 116.84 73.66 180)
-			(uuid "4ec4cd4e-2392-4c28-96c9-8c8afd793a41")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1452,6 +1341,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "FC-Fault" input
+			(at 172.72 66.04 0)
+			(uuid "031c2829-2869-4210-8d8f-8bd0b084d137")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

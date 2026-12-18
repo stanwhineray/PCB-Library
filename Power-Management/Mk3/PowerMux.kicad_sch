@@ -1642,6 +1642,12 @@
 		(uuid "d870205e-0406-4d5a-bcfe-b173f5431285")
 	)
 	(junction
+		(at 200.66 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e63e82b5-6b37-4479-bddb-801b87f4f0e0")
+	)
+	(junction
 		(at 172.72 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1804,6 +1810,16 @@
 			(type default)
 		)
 		(uuid "2a10a3a9-f807-472b-8552-5d410e7f1703")
+	)
+	(wire
+		(pts
+			(xy 200.66 62.23) (xy 200.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bcbdef8-7000-4ecf-a3f1-9f234f3a7288")
 	)
 	(wire
 		(pts
@@ -2037,7 +2053,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 63.5) (xy 208.28 63.5)
+			(xy 193.04 63.5) (xy 200.66 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2214,6 +2230,16 @@
 			(type default)
 		)
 		(uuid "a8fa9444-db1e-4c7e-b4d4-5242759f0d0f")
+	)
+	(wire
+		(pts
+			(xy 200.66 63.5) (xy 208.28 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abe45dd2-6158-4ead-bd0f-db9c0475f8dd")
 	)
 	(wire
 		(pts
@@ -4930,6 +4956,84 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
 					(reference "C505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 200.66 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfa70d8b-f22f-4595-a876-59c923c959d0")
+		(property "Reference" "#FLG0104"
+			(at 200.66 60.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 200.66 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 200.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cf60c80-1561-42c7-98e7-d662d62d3011")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/4ea41116-44a4-40dc-aab8-66b6c7ae17e6"
+					(reference "#FLG0104")
 					(unit 1)
 				)
 			)

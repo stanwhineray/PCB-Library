@@ -64,16 +64,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.205 93.98) (xy 131.445 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08493008-7200-48be-87e9-45a6ca69ac28")
-	)
-	(wire
-		(pts
 			(xy 165.1 90.17) (xy 158.75 90.17)
 		)
 		(stroke
@@ -81,16 +71,6 @@
 			(type default)
 		)
 		(uuid "0a24304d-a62e-45bf-a518-70243a8efb63")
-	)
-	(wire
-		(pts
-			(xy 125.73 133.35) (xy 131.445 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "179da292-b637-4e8c-a14f-56e2e4167d31")
 	)
 	(wire
 		(pts
@@ -144,16 +124,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 113.03) (xy 131.445 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bf1c68a-9a48-48e2-83a0-65b8ed6f2274")
-	)
-	(wire
-		(pts
 			(xy 167.005 110.49) (xy 158.75 110.49)
 		)
 		(stroke
@@ -174,23 +144,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 128.27) (xy 131.445 128.27)
+			(xy 160.02 71.12) (xy 167.64 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d693ea08-a199-4da0-b748-23b7a3b6df4b")
-	)
-	(wire
-		(pts
-			(xy 173.99 130.81) (xy 158.75 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de85a5e3-55d6-4b26-8f9d-6f7083e238e1")
+		(uuid "ee8928ae-6ed9-4a88-a6ae-e49f5cf1fc0b")
 	)
 	(wire
 		(pts
@@ -202,58 +162,6 @@
 		)
 		(uuid "f56faa95-4cd4-4993-97df-e6e9b5a8c5a4")
 	)
-	(label "FET_EN"
-		(at 116.205 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4360d4ed-7115-4316-964f-50ecd4cdbe13")
-	)
-	(label "FET_EN"
-		(at 115.57 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "448c99db-b5a9-40d0-aed7-23671c527546")
-	)
-	(label "FET_EN"
-		(at 173.99 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f650365b-5905-4667-a1d7-dab24c23685b")
-	)
-	(hierarchical_label "5V-Redundant"
-		(shape input)
-		(at 125.73 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0681c140-3709-4254-b535-e8b4e24db65a")
-	)
-	(hierarchical_label "MUX_Output"
-		(shape input)
-		(at 125.73 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1a7df0f0-2e2e-4d97-a115-de2bb38edce1")
-	)
 	(hierarchical_label "5V-FCONLY"
 		(shape input)
 		(at 167.64 68.58 0)
@@ -264,6 +172,17 @@
 			(justify left)
 		)
 		(uuid "232ef5fb-5185-4c37-a51a-c5e789e70b07")
+	)
+	(hierarchical_label "FC-Fault"
+		(shape input)
+		(at 167.64 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d39b300-1b8f-435f-8f2c-8149cc74dd69")
 	)
 	(hierarchical_label "5V-Fault2"
 		(shape input)
@@ -421,6 +340,16 @@
 				(justify left)
 			)
 		)
+		(pin "FC-Fault" input
+			(at 160.02 71.12 0)
+			(uuid "ac1c2d39-03f1-4adb-971e-1a53c0122873")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d"
@@ -497,16 +426,6 @@
 				(justify right)
 			)
 		)
-		(pin "FET_EN" input
-			(at 131.445 113.03 180)
-			(uuid "28833b6a-e408-4ae8-8e86-201e55cd150f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "5V_BUS" input
 			(at 131.445 107.95 180)
 			(uuid "03f76128-aa0a-4108-9494-956a273e0108")
@@ -521,82 +440,6 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d"
 					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 131.445 125.095)
-		(size 27.305 10.795)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8ff7d538-c921-4cae-99d7-f77732194a85")
-		(property "Sheetname" "Voltage-Observer"
-			(at 131.445 124.3834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "VoltageObserver.kicad_sch"
-			(at 131.445 136.4746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "5V-Redundant" input
-			(at 131.445 133.35 180)
-			(uuid "4238d451-2b09-4151-b8a9-b0fd6360332f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "FET_EN" input
-			(at 158.75 130.81 0)
-			(uuid "ee7a8eb0-5391-4a77-bb04-67f477725093")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "MUX_Output" input
-			(at 131.445 128.27 180)
-			(uuid "69832a0d-44a3-4687-9c65-352eda5b40b7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d"
-					(page "7")
 				)
 			)
 		)
@@ -667,16 +510,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "FET_EN" input
-			(at 131.445 93.98 180)
-			(uuid "59301067-cd2c-47a9-9303-6293395962e9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "5V_BUS" input

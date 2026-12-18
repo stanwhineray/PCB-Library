@@ -60,16 +60,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 73.66) (xy 39.37 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7885935e-34ed-4a8f-bcb6-48e8cbac51ee")
-	)
-	(wire
-		(pts
 			(xy 177.8 80.01) (xy 161.29 80.01)
 		)
 		(stroke
@@ -171,17 +161,6 @@
 		)
 		(uuid "459d45e8-2b4e-404d-bccb-442d17a75016")
 	)
-	(hierarchical_label "USB_PWR"
-		(shape input)
-		(at 31.75 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6c56cdeb-95be-45a6-b9ae-e9a38eb279f7")
-	)
 	(hierarchical_label "5VBKP-Sense"
 		(shape input)
 		(at 177.8 83.82 0)
@@ -281,16 +260,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "USB_PWR" input
-			(at 39.37 73.66 180)
-			(uuid "2082ef08-129a-4d72-96e2-72ca9cdddc07")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
