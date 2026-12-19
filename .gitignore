@@ -4,3 +4,8 @@
 *.zip
 *.log
 ~*.lck
+.history/
+~*.lck
+*-backups/
+fp-info-cache
+_autosave-*
