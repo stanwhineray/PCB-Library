@@ -167,6 +167,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1022,27 +1164,7 @@
 	)
 	(text_box "Sense+ (Schottky Polarity protected inputs) Need to software compensate for voltage drop"
 		(exclude_from_sim no)
-		(at 80.01 87.376 0)
-		(size 27.686 10.3993)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "4c683a7f-c53f-4bf0-ac79-9d461f154b67")
-	)
-	(text_box "Sense+ (Schottky Polarity protected inputs) Need to software compensate for voltage drop"
-		(exclude_from_sim no)
-		(at 80.01 54.1167 0)
+		(at 81.534 48.0207 0)
 		(size 27.686 10.3993)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1081,16 +1203,16 @@
 		(uuid "e645b94f-6d35-48c4-9fa9-c23b2640d865")
 	)
 	(junction
-		(at 110.49 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "07434612-19fd-446f-994b-52ac05d6f2ef")
-	)
-	(junction
 		(at 182.88 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0af38e62-3cfa-4cc0-b1f4-055ba801bef0")
+	)
+	(junction
+		(at 120.65 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47c4e8af-b8e2-4d68-b0ae-ea2668a7a846")
 	)
 	(junction
 		(at 187.96 90.17)
@@ -1099,16 +1221,22 @@
 		(uuid "48ab702f-fd27-4554-84a6-d855b42a6554")
 	)
 	(junction
+		(at 106.68 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a629417-efd4-44c3-8007-e8321c58f553")
+	)
+	(junction
 		(at 147.32 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7104ad04-7a6c-449d-a079-6dde9eee9368")
 	)
 	(junction
-		(at 125.73 86.36)
+		(at 106.68 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9e7ca1e3-24d0-4050-97ed-698e3498db02")
+		(uuid "96b8c77c-0b54-42d4-93a6-86a404c2864f")
 	)
 	(junction
 		(at 147.32 107.95)
@@ -1117,16 +1245,10 @@
 		(uuid "ab5fbda5-635c-4c36-aa96-908bd77eedf6")
 	)
 	(junction
-		(at 125.73 76.2)
+		(at 120.65 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b598e738-e2f6-44d1-bdad-d25f7bf37a10")
-	)
-	(junction
-		(at 110.49 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c99c019e-3b0d-4e6a-b7f8-22d7daeb0cb6")
+		(uuid "b2aa4716-4249-4495-b21f-a8c2c8c1c722")
 	)
 	(wire
 		(pts
@@ -1160,7 +1282,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 68.58) (xy 110.49 69.85)
+			(xy 106.68 64.77) (xy 106.68 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1177,16 +1299,6 @@
 			(type default)
 		)
 		(uuid "1543db04-3886-4fa8-ad8c-111b4f5965c3")
-	)
-	(wire
-		(pts
-			(xy 125.73 76.2) (xy 125.73 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1852e216-954a-4530-93fe-6a0b53c82b5c")
 	)
 	(wire
 		(pts
@@ -1220,7 +1332,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 78.74) (xy 110.49 77.47)
+			(xy 106.68 77.47) (xy 106.68 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1260,6 +1372,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 86.36) (xy 120.65 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3835198f-3e43-4697-a41c-b7932fafe171")
+	)
+	(wire
+		(pts
 			(xy 147.32 59.69) (xy 147.32 64.77)
 		)
 		(stroke
@@ -1267,6 +1389,16 @@
 			(type default)
 		)
 		(uuid "38d267bb-32cf-4b49-be83-63a0598f1ea3")
+	)
+	(wire
+		(pts
+			(xy 106.68 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d3861f8-3a7b-4826-a8c3-811b469e8081")
 	)
 	(wire
 		(pts
@@ -1280,6 +1412,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 76.2) (xy 130.81 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "427bc67a-c609-4592-8995-decfb57b7ce4")
+	)
+	(wire
+		(pts
 			(xy 147.32 107.95) (xy 149.86 107.95)
 		)
 		(stroke
@@ -1290,13 +1432,23 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 86.36) (xy 130.81 86.36)
+			(xy 101.6 86.36) (xy 106.68 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "47f49694-de5b-48cf-ad91-1959144c2522")
+		(uuid "46071fa7-97c1-40ed-8088-b6cf0fb38889")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 120.65 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4833c2b4-39bb-4a45-9b00-401077c09865")
 	)
 	(wire
 		(pts
@@ -1330,33 +1482,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 64.77) (xy 125.73 76.2)
+			(xy 120.65 62.23) (xy 120.65 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6e9e2b9b-d8c8-427f-8f14-3674fd4cbbb9")
-	)
-	(wire
-		(pts
-			(xy 116.84 78.74) (xy 110.49 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70f06e8f-4d18-4ed7-b228-7b7c366158a0")
-	)
-	(wire
-		(pts
-			(xy 125.73 86.36) (xy 125.73 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71434b6d-ef58-4590-a668-f1772abc0ab7")
 	)
 	(wire
 		(pts
@@ -1390,6 +1522,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 68.58) (xy 106.68 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869c6b9e-87a4-49e6-9401-e944b3607fb9")
+	)
+	(wire
+		(pts
 			(xy 182.88 85.09) (xy 193.04 85.09)
 		)
 		(stroke
@@ -1397,6 +1539,16 @@
 			(type default)
 		)
 		(uuid "8a987857-4369-4020-9f2b-32745edd13ac")
+	)
+	(wire
+		(pts
+			(xy 106.68 68.58) (xy 109.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed92a7a-2d6b-48ad-9598-b02a6017638d")
 	)
 	(wire
 		(pts
@@ -1410,6 +1562,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 76.2) (xy 123.19 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91cc1d9b-c5d9-4766-9733-179ba03bdfca")
+	)
+	(wire
+		(pts
 			(xy 134.62 72.39) (xy 116.84 72.39)
 		)
 		(stroke
@@ -1417,6 +1579,16 @@
 			(type default)
 		)
 		(uuid "93652e3b-a95f-443c-b59c-2a516ec62892")
+	)
+	(wire
+		(pts
+			(xy 120.65 76.2) (xy 120.65 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94626d54-dbf9-457a-af1e-cfc24a0c752d")
 	)
 	(wire
 		(pts
@@ -1430,13 +1602,23 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 76.2) (xy 125.73 76.2)
+			(xy 116.84 68.58) (xy 114.3 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af8158e0-c7a9-49f6-90f9-c3c6ae320670")
+		(uuid "a6e8ce5d-1d3a-4464-a754-ab85a36ba322")
+	)
+	(wire
+		(pts
+			(xy 101.6 64.77) (xy 106.68 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b172dad8-78e0-4b58-b65b-f872a3ed0d02")
 	)
 	(wire
 		(pts
@@ -1460,6 +1642,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 86.36) (xy 123.19 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a01347-fa71-449c-8d34-5799f543e3cd")
+	)
+	(wire
+		(pts
 			(xy 187.96 82.55) (xy 187.96 90.17)
 		)
 		(stroke
@@ -1470,27 +1662,37 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 64.77) (xy 110.49 68.58)
+			(xy 116.84 78.74) (xy 114.3 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ceb16b2e-d956-4899-a783-8bdc7cce2be2")
+		(uuid "bf55006b-c130-4915-a8e1-63b861809af6")
 	)
 	(wire
 		(pts
-			(xy 110.49 78.74) (xy 110.49 93.98)
+			(xy 128.27 86.36) (xy 130.81 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "da147024-f42c-4c8b-b5f0-c108484da60a")
+		(uuid "c36a871f-62e9-4726-b23e-67c4b06c8ec9")
 	)
 	(wire
 		(pts
-			(xy 125.73 85.09) (xy 125.73 86.36)
+			(xy 101.6 62.23) (xy 120.65 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d00f25fe-c5e6-4c50-bdc2-b3e60d7d427f")
+	)
+	(wire
+		(pts
+			(xy 120.65 85.09) (xy 120.65 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1530,6 +1732,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 78.74) (xy 106.68 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5b3e22d-27a0-411f-9a35-e6949ed733d0")
+	)
+	(wire
+		(pts
 			(xy 160.02 85.09) (xy 182.88 85.09)
 		)
 		(stroke
@@ -1548,24 +1760,14 @@
 		)
 		(uuid "f16d56bb-48a2-481e-830b-b5a03a71d662")
 	)
-	(wire
-		(pts
-			(xy 116.84 68.58) (xy 110.49 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdd61631-cd8b-4516-8625-7050ef992655")
-	)
-	(hierarchical_label "IN1-SAFE"
+	(hierarchical_label "IN1-Main"
 		(shape input)
-		(at 125.73 64.77 90)
+		(at 101.6 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1ab85948-33d1-4a2e-8931-6a07cca354f4")
 	)
@@ -1602,6 +1804,17 @@
 		)
 		(uuid "397356ca-205e-47f9-984e-c725335220a1")
 	)
+	(hierarchical_label "IN2-Mux"
+		(shape input)
+		(at 101.6 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46aa23ee-660d-4052-a868-bf1cc950f832")
+	)
 	(hierarchical_label "SLOW-SoC"
 		(shape input)
 		(at 193.04 87.63 0)
@@ -1612,28 +1825,6 @@
 			(justify left)
 		)
 		(uuid "4a11a7ad-ab0f-4ebc-92d7-cd9c551e564b")
-	)
-	(hierarchical_label "IN1"
-		(shape output)
-		(at 125.73 93.98 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9550199d-0cbb-4642-b934-5bf81a70524a")
-	)
-	(hierarchical_label "IN2"
-		(shape output)
-		(at 110.49 93.98 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9677201c-22fa-4dd4-b499-f841f50fdf12")
 	)
 	(hierarchical_label "SCL-SoC"
 		(shape input)
@@ -1646,16 +1837,107 @@
 		)
 		(uuid "a5c75001-93f5-4c82-ac6b-87e0c2604c6b")
 	)
-	(hierarchical_label "IN2-SAFE"
+	(hierarchical_label "IN1-Mux"
 		(shape input)
-		(at 110.49 64.77 90)
+		(at 101.6 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
+		)
+		(uuid "ce775393-9b80-4456-89d1-8d509bcf88b5")
+	)
+	(hierarchical_label "IN2-Main"
+		(shape input)
+		(at 101.6 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
 		(uuid "f092f895-2ddd-4e4d-910a-dc9b1e2ec1fa")
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 125.73 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44fcd284-5972-41ce-9140-005329fa7cc5")
+		(property "Reference" "NT1201"
+			(at 125.73 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 125.73 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:NetTie-0.25mm"
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 125.73 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "adf458c8-e689-4dea-935a-4046f96f3d59")
+		)
+		(pin "2"
+			(uuid "8bd9dcb5-019f-45be-898b-fc00cd9b3605")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/406cbcd1-bf48-4309-a0a1-8260cebffb11"
+					(reference "NT1201")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -1862,6 +2144,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 125.73 86.36 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63bbe6b6-d670-4c78-aa62-e34cffe1c713")
+		(property "Reference" "NT101"
+			(at 125.73 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 125.73 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:NetTie-0.25mm"
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 125.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebf54f7b-f632-40c7-ab46-2abf3438d45c")
+		)
+		(pin "2"
+			(uuid "778582b3-3809-42dc-b508-17b86dff032c")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/406cbcd1-bf48-4309-a0a1-8260cebffb11"
+					(reference "NT101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 162.56 64.77 0)
 		(unit 1)
@@ -1976,7 +2338,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.052 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -2025,6 +2387,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 111.76 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "679b5a41-38e0-4fe7-96f3-c8a2644511dc")
+		(property "Reference" "NT103"
+			(at 111.76 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 111.76 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:NetTie-0.25mm"
+			(at 111.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 111.76 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64f29dad-f968-4ebb-83bf-0abd3a931768")
+		)
+		(pin "2"
+			(uuid "7ef469de-7eb2-4900-a88f-850805721a30")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/406cbcd1-bf48-4309-a0a1-8260cebffb11"
+					(reference "NT103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 182.88 78.74 0)
 		(unit 1)
@@ -2057,7 +2498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.102 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -2341,8 +2782,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 110.49 73.66 0)
-		(mirror x)
+		(at 106.68 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2352,7 +2792,7 @@
 		(dnp no)
 		(uuid "a62c60c0-54cc-4a23-9c8c-0b2d8ca21f1e")
 		(property "Reference" "R401"
-			(at 107.95 72.3899 0)
+			(at 109.22 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2363,7 +2803,7 @@
 			)
 		)
 		(property "Value" "10m"
-			(at 107.95 74.9299 0)
+			(at 109.22 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2373,8 +2813,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 108.712 73.66 90)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 108.458 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2385,7 +2825,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 73.66 0)
+			(at 106.68 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2396,7 +2836,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 110.49 73.66 0)
+			(at 106.68 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2500,8 +2940,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 125.73 81.28 0)
-		(mirror x)
+		(at 120.65 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2511,7 +2950,7 @@
 		(dnp no)
 		(uuid "c2d4ac14-cd16-4d3c-b5e2-cbfbb4033f67")
 		(property "Reference" "R402"
-			(at 123.19 80.0099 0)
+			(at 122.174 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2522,7 +2961,7 @@
 			)
 		)
 		(property "Value" "10m"
-			(at 122.936 82.55 0)
+			(at 123.698 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2532,8 +2971,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 123.952 81.28 90)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 122.428 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2544,7 +2983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 81.28 0)
+			(at 120.65 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2555,7 +2994,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 125.73 81.28 0)
+			(at 120.65 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,6 +3014,86 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/406cbcd1-bf48-4309-a0a1-8260cebffb11"
 					(reference "R402")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 111.76 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d51649b6-4d3e-4286-8676-9453a7732b1e")
+		(property "Reference" "NT102"
+			(at 111.76 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 111.76 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:NetTie-0.25mm"
+			(at 111.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 111.76 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a968cbe-bf32-44e5-925b-bbe6456bc4db")
+		)
+		(pin "2"
+			(uuid "ac9ed77c-8702-4cc3-90e4-b59f49370c01")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/94b42882-b897-4c94-b9d4-e591db1a950f/406cbcd1-bf48-4309-a0a1-8260cebffb11"
+					(reference "NT102")
 					(unit 1)
 				)
 			)
@@ -2692,7 +3211,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 186.182 78.74 90)
 			(hide yes)
 			(show_name no)

@@ -1161,7 +1161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 156.5148 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1638,7 +1638,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1872,7 +1872,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 115.8748 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1952,7 +1952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:P208_SOT-23-5"
+		(property "Footprint" "ARES_FOOTPRINTS:P208_SOT-23-5"
 			(at 159.258 102.489 0)
 			(hide yes)
 			(show_name no)

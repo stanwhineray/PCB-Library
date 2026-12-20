@@ -925,7 +925,7 @@
 		)
 		(uuid "b95473b4-0aa7-4b4b-af10-818ed7d897f5")
 	)
-	(text "Backup 5V Efuse - Over voltage threshold ~5.5-5.7V, current limit ~550mA"
+	(text "Backup 5V Efuse - Over voltage threshold ~5.5-5.7V, current limit ~1.25A"
 		(exclude_from_sim no)
 		(at 148.59 69.85 0)
 		(effects
@@ -938,9 +938,9 @@
 		)
 		(uuid "f4efd8c6-d71f-4bfc-bab0-0b4a9d5520d3")
 	)
-	(text_box "~550mA Current limit for backup converter - backup 5V only rated to 600mA so protects against over current draw"
+	(text_box "~1.25A Current limit for backup converter - backup 5V only rated to 1.5A so protects against over current draw"
 		(exclude_from_sim no)
-		(at 78.74 106.9739 0)
+		(at 78.74 106.934 0)
 		(size 30.48 12.7)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1475,7 +1475,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS259470LRPWR"
+		(property "Value" "TPS259470ARPWR"
 			(at 156.21 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1485,7 +1485,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:IC_TPS259470LRPWR"
+		(property "Footprint" "ARES_FOOTPRINTS:IC_TPS259470LRPWR"
 			(at 156.21 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1690,7 +1690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 211.328 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -1933,7 +1933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 114.808 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -2083,7 +2083,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "2k67"
 			(at 185.42 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2094,7 +2094,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 184.658 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -2176,7 +2176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 120.142 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -2335,7 +2335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 191.77 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2414,7 +2414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 120.142 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -2496,7 +2496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 111.252 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -2657,7 +2657,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 211.328 86.36 90)
 			(hide yes)
 			(show_name no)

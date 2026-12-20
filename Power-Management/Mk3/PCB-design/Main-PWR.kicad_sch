@@ -159,7 +159,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 92.71) (xy 106.68 92.71)
+			(xy 105.41 92.71) (xy 106.68 92.71)
 		)
 		(stroke
 			(width 0)
@@ -209,13 +209,13 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 87.63) (xy 52.07 87.63)
+			(xy 44.45 88.9) (xy 52.07 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f371209-b85d-4b7f-bccd-979a0586078a")
+		(uuid "0ef55197-1942-4188-99db-098b16873cd9")
 	)
 	(wire
 		(pts
@@ -229,7 +229,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 86.36) (xy 120.65 86.36)
+			(xy 105.41 86.36) (xy 120.65 86.36)
 		)
 		(stroke
 			(width 0)
@@ -246,6 +246,16 @@
 			(type default)
 		)
 		(uuid "302283b3-d476-4639-9dfe-d8fb71fc37fa")
+	)
+	(wire
+		(pts
+			(xy 44.45 86.36) (xy 52.07 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c72d8fd-63cc-4ddb-8002-928e7201f114")
 	)
 	(bus
 		(pts
@@ -379,16 +389,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 90.17) (xy 52.07 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83f22fdf-ac6f-471c-b3d3-89699d9f5348")
-	)
-	(wire
-		(pts
 			(xy 186.69 96.52) (xy 241.3 96.52)
 		)
 		(stroke
@@ -399,7 +399,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 88.9) (xy 85.09 88.9)
+			(xy 76.2 88.9) (xy 82.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -489,7 +489,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 86.36) (xy 85.09 86.36)
+			(xy 78.74 86.36) (xy 82.55 86.36)
 		)
 		(stroke
 			(width 0)
@@ -499,7 +499,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 90.17) (xy 110.49 90.17)
+			(xy 105.41 90.17) (xy 110.49 90.17)
 		)
 		(stroke
 			(width 0)
@@ -698,16 +698,38 @@
 		)
 		(uuid "0cca2ee4-3bff-4c8a-942f-7ec152992379")
 	)
-	(hierarchical_label "IN2-SAFE"
+	(hierarchical_label "IN1-Mux"
 		(shape input)
-		(at 43.18 90.17 180)
+		(at 241.3 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37c7c80d-328d-46c2-8d69-733cb2300acf")
+	)
+	(hierarchical_label "IN2-Mux"
+		(shape input)
+		(at 241.3 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43c0eef8-eb24-485a-9559-19afc5649330")
+	)
+	(hierarchical_label "IN1-Main"
+		(shape input)
+		(at 44.45 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "5c74adef-3498-4a50-a5b0-5dd6206a05cb")
+		(uuid "540d41f4-b682-4bef-b0f1-da7e82af7957")
 	)
 	(hierarchical_label "{Main-PWR-Comms}"
 		(shape input)
@@ -720,38 +742,16 @@
 		)
 		(uuid "74579d2b-b504-4a53-94a3-5e6129ccb7bd")
 	)
-	(hierarchical_label "IN1-SAFE"
+	(hierarchical_label "IN2-Main"
 		(shape input)
-		(at 43.18 87.63 180)
+		(at 44.45 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8231d86f-67f0-4e60-b67b-1e2312f46395")
-	)
-	(hierarchical_label "IN1"
-		(shape input)
-		(at 241.3 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9aa63db2-546e-45c9-ab05-cdbe92e73a8c")
-	)
-	(hierarchical_label "IN2"
-		(shape input)
-		(at 241.3 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aafb9b3e-a535-4d5c-9ec1-5b436127b24c")
+		(uuid "8ea1af47-b702-4973-bc91-5c889bbc7990")
 	)
 	(hierarchical_label "5V-BUS"
 		(shape input)
@@ -893,26 +893,6 @@
 				(justify left top)
 			)
 		)
-		(pin "IN1" output
-			(at 73.66 86.36 0)
-			(uuid "24951bd2-be58-475e-b0dd-5d0f0ec875f1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IN2" output
-			(at 73.66 88.9 0)
-			(uuid "cd71f3c9-478f-4b2e-9c89-4795468f8de5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "GPIO-SoC" input
 			(at 73.66 121.92 0)
 			(uuid "b44a5128-cde5-450c-94ba-e62973220f97")
@@ -963,9 +943,9 @@
 				(justify right)
 			)
 		)
-		(pin "IN1-SAFE" input
-			(at 52.07 87.63 180)
-			(uuid "a1706952-9f01-4712-b979-03aeb6c40309")
+		(pin "IN1-Main" input
+			(at 52.07 86.36 180)
+			(uuid "6ac7dda1-5b15-460a-864b-97224e7f749f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -973,20 +953,40 @@
 				(justify left)
 			)
 		)
-		(pin "IN2-SAFE" input
-			(at 52.07 90.17 180)
-			(uuid "76b0c90b-da9e-4fe7-9dc4-477b403b1295")
+		(pin "IN1-Mux" input
+			(at 73.66 86.36 0)
+			(uuid "9912e238-4fdb-41e6-8e54-45a6f464668d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN2-Main" input
+			(at 52.07 88.9 180)
+			(uuid "43a5e52b-a67c-4a9c-993f-77fb812b94d2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "IN2-Mux" input
+			(at 73.66 88.9 0)
+			(uuid "c85d1f56-e6b7-4fab-adc0-83f7911f95de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
 	(sheet
-		(at 85.09 83.82)
-		(size 17.78 10.795)
+		(at 82.55 83.82)
+		(size 22.86 10.795)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1000,7 +1000,7 @@
 		)
 		(uuid "4ea41116-44a4-40dc-aab8-66b6c7ae17e6")
 		(property "Sheetname" "Multiplexer"
-			(at 85.09 83.1084 0)
+			(at 82.55 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1011,7 +1011,7 @@
 			)
 		)
 		(property "Sheetfile" "PowerMux.kicad_sch"
-			(at 81.28 95.758 0)
+			(at 81.026 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1022,7 +1022,7 @@
 			)
 		)
 		(pin "MuxOutput" input
-			(at 102.87 86.36 0)
+			(at 105.41 86.36 0)
 			(uuid "5c270169-3279-4741-9034-c35a4ef8442e")
 			(effects
 				(font
@@ -1032,7 +1032,7 @@
 			)
 		)
 		(pin "Mux_Select" input
-			(at 102.87 92.71 0)
+			(at 105.41 92.71 0)
 			(uuid "c6fd026a-7530-4cb9-9862-b20f73440cc3")
 			(effects
 				(font
@@ -1042,7 +1042,7 @@
 			)
 		)
 		(pin "Mux_State" input
-			(at 102.87 90.17 0)
+			(at 105.41 90.17 0)
 			(uuid "8a9c012f-ea2a-412f-afff-33db010cac59")
 			(effects
 				(font
@@ -1051,9 +1051,9 @@
 				(justify right)
 			)
 		)
-		(pin "IN1" input
-			(at 85.09 86.36 180)
-			(uuid "b643fa36-309d-4fd9-a89b-0e41c9bfa607")
+		(pin "IN1-Mux" input
+			(at 82.55 86.36 180)
+			(uuid "f273b8a3-a4ce-4c27-8e5a-95172b02fa6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1061,9 +1061,9 @@
 				(justify left)
 			)
 		)
-		(pin "IN2" input
-			(at 85.09 88.9 180)
-			(uuid "3aa5822d-16c2-417a-9b77-d9387480453b")
+		(pin "IN2-Mux" input
+			(at 82.55 88.9 180)
+			(uuid "d4e4d13a-d807-4fc0-b324-d457d8be6155")
 			(effects
 				(font
 					(size 1.27 1.27)

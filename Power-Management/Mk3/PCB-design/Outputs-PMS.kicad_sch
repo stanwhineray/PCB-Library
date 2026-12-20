@@ -1382,8 +1382,8 @@
 		)
 	)
 	(rectangle
-		(start 201.422 58.928)
-		(end 254.508 105.918)
+		(start 193.802 60.198)
+		(end 257.81 107.188)
 		(stroke
 			(width 0)
 			(type default)
@@ -1394,8 +1394,8 @@
 		(uuid "45d63c33-3a51-435c-b816-8707ff3de9a7")
 	)
 	(rectangle
-		(start 138.684 59.69)
-		(end 196.342 146.812)
+		(start 135.89 59.69)
+		(end 190.5 146.812)
 		(stroke
 			(width 0)
 			(type default)
@@ -1419,7 +1419,7 @@
 	)
 	(rectangle
 		(start 41.402 59.69)
-		(end 133.604 116.586)
+		(end 133.604 107.95)
 		(stroke
 			(width 0)
 			(type default)
@@ -1477,7 +1477,7 @@
 	)
 	(text "CAN connector (I/O)"
 		(exclude_from_sim no)
-		(at 232.156 101.346 0)
+		(at 224.536 102.616 0)
 		(effects
 			(font
 				(face "Consolas")
@@ -1528,7 +1528,7 @@
 		(uuid "635bce48-7297-440c-8868-3c67c4428bb2")
 	)
 	(junction
-		(at 96.52 102.87)
+		(at 96.52 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68d44366-d75f-41b6-939f-3e77d16a673d")
@@ -1544,6 +1544,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cb58672-c7d7-4e1b-a276-5c13352990df")
+	)
+	(junction
+		(at 148.59 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80418bbd-b1c4-4795-b928-9ab40bb304cb")
 	)
 	(junction
 		(at 162.56 96.52)
@@ -1574,12 +1580,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce348828-0dad-40d3-9f72-97d8d7247b76")
-	)
-	(junction
-		(at 148.59 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d533e90c-54a6-41fe-a549-1962ebc64a81")
 	)
 	(junction
 		(at 95.25 133.35)
@@ -1619,7 +1619,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 64.77) (xy 233.68 64.77)
+			(xy 219.71 66.04) (xy 226.06 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1639,7 +1639,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 69.85) (xy 233.68 69.85)
+			(xy 210.82 71.12) (xy 226.06 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1669,7 +1669,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 102.87) (xy 96.52 102.87)
+			(xy 60.96 96.52) (xy 96.52 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1779,17 +1779,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 91.44) (xy 210.82 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c1e3756-ec1b-49e4-8561-ff7ed77c254f")
-	)
-	(wire
-		(pts
-			(xy 227.33 67.31) (xy 233.68 67.31)
+			(xy 219.71 68.58) (xy 226.06 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1799,23 +1789,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 105.41) (xy 91.44 105.41)
+			(xy 99.06 99.06) (xy 91.44 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "67018640-7444-4ecf-94fe-af424aa3df7f")
-	)
-	(wire
-		(pts
-			(xy 227.33 86.36) (xy 233.68 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a0162dc-f03b-49d7-9501-4398db97d35f")
 	)
 	(wire
 		(pts
@@ -1879,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 101.6) (xy 96.52 102.87)
+			(xy 96.52 95.25) (xy 96.52 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1899,6 +1879,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 120.65) (xy 217.17 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a52c6885-40d8-436c-b641-5a0be7f35a24")
+	)
+	(wire
+		(pts
 			(xy 151.13 87.63) (xy 151.13 88.9)
 		)
 		(stroke
@@ -1906,16 +1896,6 @@
 			(type default)
 		)
 		(uuid "a5f8a025-1b36-4e30-a57f-0cb788b2bbb5")
-	)
-	(wire
-		(pts
-			(xy 218.44 91.44) (xy 233.68 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a66f48e4-01fa-45e3-9f69-afc17a66470e")
 	)
 	(wire
 		(pts
@@ -1939,16 +1919,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 88.9) (xy 233.68 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af76f2f5-e3c9-4c7b-97e7-ffb2eeec4d56")
-	)
-	(wire
-		(pts
 			(xy 165.1 91.44) (xy 167.64 91.44)
 		)
 		(stroke
@@ -1959,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 88.9) (xy 148.59 88.9)
+			(xy 146.05 88.9) (xy 148.59 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2029,7 +1999,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 105.41) (xy 91.44 107.95)
+			(xy 91.44 99.06) (xy 91.44 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2046,16 +2016,6 @@
 			(type default)
 		)
 		(uuid "cc2f2b74-defe-4a3f-90da-e34d069d8df5")
-	)
-	(wire
-		(pts
-			(xy 208.28 97.79) (xy 208.28 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd6bee4a-75c5-45e6-87e9-11e614759da5")
 	)
 	(wire
 		(pts
@@ -2079,7 +2039,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 69.85) (xy 210.82 69.85)
+			(xy 200.66 71.12) (xy 203.2 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2109,7 +2069,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 76.2) (xy 208.28 69.85)
+			(xy 200.66 77.47) (xy 200.66 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2139,7 +2099,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 102.87) (xy 99.06 102.87)
+			(xy 207.01 121.92) (xy 207.01 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5c33ce1-2c87-47ff-892f-56b0b3bf47b7")
+	)
+	(wire
+		(pts
+			(xy 96.52 96.52) (xy 99.06 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2147,20 +2117,9 @@
 		)
 		(uuid "f8df93b5-8103-4963-b599-57bedf1ed703")
 	)
-	(hierarchical_label "CANL"
-		(shape input)
-		(at 227.33 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "02930bda-723f-45d6-b886-97e852751d72")
-	)
 	(hierarchical_label "5V-Output2"
 		(shape input)
-		(at 60.96 102.87 180)
+		(at 60.96 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2169,20 +2128,9 @@
 		)
 		(uuid "1ce990d7-9250-4d90-81f1-1af2c962fd7e")
 	)
-	(hierarchical_label "IN2"
-		(shape input)
-		(at 146.05 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2aad3aab-d2b6-4f96-bfe4-63af5f2a73a6")
-	)
 	(hierarchical_label "CANL"
 		(shape input)
-		(at 227.33 67.31 180)
+		(at 219.71 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2191,16 +2139,16 @@
 		)
 		(uuid "318a9967-b340-427c-98af-a869aed788d1")
 	)
-	(hierarchical_label "CANH"
+	(hierarchical_label "IN1-Mux"
 		(shape input)
-		(at 227.33 86.36 180)
+		(at 146.05 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "642fde75-2b27-4bb0-af06-53db69499628")
+		(uuid "6b912f24-4dd0-4825-a7ce-44e1f58971c7")
 	)
 	(hierarchical_label "5V-Output1"
 		(shape input)
@@ -2224,20 +2172,9 @@
 		)
 		(uuid "bcc2c5f9-25d2-42f1-ae04-f9b5fc8daa84")
 	)
-	(hierarchical_label "IN1"
-		(shape input)
-		(at 144.78 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c1d564ac-c04f-433a-98c8-e24b27781d36")
-	)
 	(hierarchical_label "CANH"
 		(shape input)
-		(at 227.33 64.77 180)
+		(at 219.71 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2245,6 +2182,95 @@
 			(justify right)
 		)
 		(uuid "ebbe7424-c3ae-40bf-b174-6556a1e2b21a")
+	)
+	(hierarchical_label "IN2-Mux"
+		(shape input)
+		(at 146.05 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f8542726-6793-4f8a-8bb9-d69a96a18628")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 207.01 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06218dae-8a17-41d2-a914-cf06408a43bf")
+		(property "Reference" "#PWR01408"
+			(at 207.01 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.01 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 207.01 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c1e2957-adcf-4496-80b9-2147c01398fc")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "#PWR01408")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -2280,7 +2306,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 148.59 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2327,7 +2353,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 214.63 69.85 90)
+		(at 207.01 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2338,7 +2364,7 @@
 		(fields_autoplaced yes)
 		(uuid "15bb1d46-08de-4996-8b09-e59c66ef53cd")
 		(property "Reference" "R1401"
-			(at 214.63 63.5 90)
+			(at 207.01 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2348,7 +2374,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 214.63 66.04 90)
+			(at 207.01 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2358,7 +2384,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 214.63 71.628 90)
+			(at 207.01 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2369,7 +2395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 69.85 0)
+			(at 207.01 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2380,7 +2406,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 214.63 69.85 0)
+			(at 207.01 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2407,7 +2433,7 @@
 	)
 	(symbol
 		(lib_id "Kicad-Components:2200980271")
-		(at 99.06 102.87 0)
+		(at 99.06 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2418,7 +2444,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d6f5a23-daa9-4702-9b41-303ca1869e46")
 		(property "Reference" "J1403"
-			(at 113.03 102.8699 0)
+			(at 113.03 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2429,7 +2455,7 @@
 			)
 		)
 		(property "Value" "2200980271"
-			(at 113.03 105.4099 0)
+			(at 113.03 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2439,8 +2465,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:CONN_2200980000-SD_02P_MOL"
-			(at 99.06 102.87 0)
+		(property "Footprint" "ARES_FOOTPRINTS:CONN_2200980000-SD_02P_MOL"
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2452,7 +2478,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/2200980271_Molex.pdf"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2464,7 +2490,7 @@
 			)
 		)
 		(property "Description" "1.25mm Pitch, Micro-Lock Plus PCB Header, Single Row, Right-Angle, Through Hole, Tin-Bismuth Plating, Positive Lock, 2 Circuits, Black"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2476,7 +2502,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/2200980271_Molex.pdf"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2488,7 +2514,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Molex"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2500,7 +2526,7 @@
 			)
 		)
 		(property "MFR_NAME" "Molex"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2512,7 +2538,7 @@
 			)
 		)
 		(property "MPN" "2200980271"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2524,7 +2550,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980271/Molex/view-part/"
-			(at 99.06 102.87 0)
+			(at 99.06 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2552,7 +2578,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 107.95 0)
+		(at 91.44 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2563,7 +2589,7 @@
 		(fields_autoplaced yes)
 		(uuid "1eb4ce06-42ae-4443-9e90-397c38b541fd")
 		(property "Reference" "#PWR01403"
-			(at 91.44 114.3 0)
+			(at 91.44 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +2600,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 113.03 0)
+			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2585,7 +2611,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 107.95 0)
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2596,7 +2622,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 107.95 0)
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2607,7 +2633,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 107.95 0)
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,8 +2814,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 217.17 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "534563e2-5422-413e-84f5-bd0ccc8b50d4")
+		(property "Reference" "TP1407"
+			(at 222.25 119.3799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 222.25 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:TestPoint_Keystone_5000-5004_Miniature"
+			(at 217.17 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 217.17 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67c72733-716d-40f6-b796-dfda22ec0236")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
+					(reference "TP1407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Kicad-Components:2200980371")
-		(at 233.68 64.77 0)
+		(at 226.06 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2800,7 +2905,7 @@
 		(fields_autoplaced yes)
 		(uuid "699524bc-5040-4f7b-92a0-898756488afa")
 		(property "Reference" "J1406"
-			(at 247.65 66.0399 0)
+			(at 240.03 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2811,7 +2916,7 @@
 			)
 		)
 		(property "Value" "2200980371"
-			(at 247.65 68.5799 0)
+			(at 240.03 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2821,8 +2926,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:CONN_2200980000-SD_03_MOL"
-			(at 233.68 64.77 0)
+		(property "Footprint" "ARES_FOOTPRINTS:CONN_2200980000-SD_03_MOL"
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2834,7 +2939,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/2200980371?display=pdf"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2846,7 +2951,7 @@
 			)
 		)
 		(property "Description" "1.25mm Pitch, Micro-Lock Plus PCB Header, Single Row, Right-Angle, Through Hole, Tin-Bismuth Plating, Positive Lock, 3 Circuits, Black"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2858,7 +2963,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://www.molex.com/en-us/products/part-detail-pdf/2200980371?display=pdf"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2870,7 +2975,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Molex"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2882,7 +2987,7 @@
 			)
 		)
 		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +2999,7 @@
 			)
 		)
 		(property "MPN" "2200980371"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2906,7 +3011,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980371/Molex/view-part/"
-			(at 233.68 64.77 0)
+			(at 226.06 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +3074,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:CONN_2200980000-SD_02P_MOL"
+		(property "Footprint" "ARES_FOOTPRINTS:CONN_2200980000-SD_02P_MOL"
 			(at 97.79 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3081,154 +3186,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Kicad-Components:2200980371")
-		(at 233.68 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73201e84-431e-4078-bfc1-9a1d2aa27493")
-		(property "Reference" "J1407"
-			(at 247.65 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2200980371"
-			(at 247.65 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ARES_footprints:CONN_2200980000-SD_03_MOL"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/2200980371?display=pdf"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "1.25mm Pitch, Micro-Lock Plus PCB Header, Single Row, Right-Angle, Through Hole, Tin-Bismuth Plating, Positive Lock, 3 Circuits, Black"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://www.molex.com/en-us/products/part-detail-pdf/2200980371?display=pdf"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980371"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980371/Molex/view-part/"
-			(at 233.68 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "5f1cb8dc-11f7-4d0a-88f3-e47597ffcdaf")
-		)
-		(pin "3"
-			(uuid "944b45b6-7009-4b24-87ed-ee715bb19dd0")
-		)
-		(pin "1"
-			(uuid "1db3e75b-473b-4528-8a36-5fef53f4e1d9")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "J1407")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 151.13 87.63 0)
 		(mirror y)
@@ -3262,7 +3219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3340,7 +3297,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 101.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3419,7 +3376,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:CONN_2200980000-SD_02P_MOL"
+		(property "Footprint" "ARES_FOOTPRINTS:CONN_2200980000-SD_02P_MOL"
 			(at 99.06 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3563,7 +3520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
 			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3720,7 +3677,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:2200980471"
+		(property "Footprint" "ARES_FOOTPRINTS:2200980471"
 			(at 186.69 37.16 0)
 			(hide yes)
 			(show_name no)
@@ -3838,7 +3795,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 96.52 101.6 0)
+		(at 96.52 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3848,7 +3805,7 @@
 		(dnp no)
 		(uuid "b85cdd1a-99f0-4355-90d9-96b9cd9a3d05")
 		(property "Reference" "TP1403"
-			(at 95.504 94.996 0)
+			(at 95.504 88.646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3859,7 +3816,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 98.044 99.06 0)
+			(at 98.044 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3869,8 +3826,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
-			(at 101.6 101.6 0)
+		(property "Footprint" "ARES_FOOTPRINTS:S2751-46R"
+			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +3838,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 101.6 0)
+			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +3849,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 96.52 101.6 0)
+			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3988,84 +3945,6 @@
 			(project "PMB-Mk3"
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
 					(reference "#PWR01401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 208.28 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0e63ac8-f25d-4031-a8b3-6863c24a86eb")
-		(property "Reference" "#PWR01407"
-			(at 208.28 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "435e14e4-1677-49db-af26-bcc746279161")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "#PWR01407")
 					(unit 1)
 				)
 			)
@@ -4258,7 +4137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:2200980471"
+		(property "Footprint" "ARES_FOOTPRINTS:2200980471"
 			(at 184.15 1.6 0)
 			(hide yes)
 			(show_name no)
@@ -4375,88 +4254,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 214.63 91.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ece10709-2f61-4e18-aa94-126c496cd056")
-		(property "Reference" "R1402"
-			(at 214.63 85.09 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 214.63 87.63 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 214.63 93.218 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 214.63 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5432778-93fb-4fb8-8d1c-331d9ab5385a")
-		)
-		(pin "2"
-			(uuid "bfe3b760-001a-48d9-b04a-45d6562e77b3")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9"
-					(reference "R1402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 208.28 76.2 0)
+		(at 200.66 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4467,7 +4266,7 @@
 		(fields_autoplaced yes)
 		(uuid "ff0024a3-ca41-49da-8fd9-822c0d9a2226")
 		(property "Reference" "#PWR01406"
-			(at 208.28 82.55 0)
+			(at 200.66 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4277,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 81.28 0)
+			(at 200.66 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4488,7 +4287,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 76.2 0)
+			(at 200.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4499,7 +4298,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 76.2 0)
+			(at 200.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4510,7 +4309,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 76.2 0)
+			(at 200.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

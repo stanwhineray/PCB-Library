@@ -11,12 +11,195 @@
 		(company "ARES Rocketry - The University of Melbourne")
 		(comment 1 "Comms: CAN, USB, RPI-SWDIO")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 64.77 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "667c0220-e702-4e0a-9c55-e297bdafb99b")
+	)
 	(junction
 		(at 133.35 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d302c566-29bb-4a93-a6e4-a046aa3e2c6d")
+	)
+	(wire
+		(pts
+			(xy 60.96 68.58) (xy 64.77 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d2b3cf5-c732-4076-91a5-518de64d3313")
 	)
 	(wire
 		(pts
@@ -30,7 +213,27 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 68.58) (xy 39.37 68.58)
+			(xy 64.77 71.12) (xy 64.77 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1370ac52-e5ba-4f32-a157-cea3372ff4df")
+	)
+	(wire
+		(pts
+			(xy 64.77 71.12) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19b93c0d-946f-40d0-9f5d-7920926da41b")
+	)
+	(wire
+		(pts
+			(xy 50.8 68.58) (xy 53.34 68.58)
 		)
 		(stroke
 			(width 0)
@@ -40,17 +243,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 71.12) (xy 67.31 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2da94082-7242-4678-be63-978fab29b4a9")
-	)
-	(wire
-		(pts
-			(xy 92.71 71.12) (xy 105.41 71.12)
+			(xy 100.33 71.12) (xy 105.41 71.12)
 		)
 		(stroke
 			(width 0)
@@ -80,13 +273,33 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 71.12) (xy 39.37 71.12)
+			(xy 50.8 73.66) (xy 53.34 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5192056-e4fa-4f57-8481-91b847f1a854")
+	)
+	(wire
+		(pts
+			(xy 60.96 73.66) (xy 64.77 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aab656e7-ebd3-4ae2-aa30-c640e403435a")
+	)
+	(wire
+		(pts
+			(xy 64.77 68.58) (xy 64.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b98d29a1-c90c-4203-a9e0-b7399645fd2c")
 	)
 	(wire
 		(pts
@@ -139,9 +352,9 @@
 		)
 		(uuid "05427454-ac61-472b-8e04-70e2fa927603")
 	)
-	(hierarchical_label "IN1-RAW"
+	(hierarchical_label "IN1-Raw"
 		(shape input)
-		(at 31.75 68.58 180)
+		(at 50.8 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -183,9 +396,9 @@
 		)
 		(uuid "8c929203-4107-464c-bc35-aa953819fdba")
 	)
-	(hierarchical_label "IN2-RAW"
+	(hierarchical_label "IN2-Raw"
 		(shape input)
-		(at 31.75 71.12 180)
+		(at 50.8 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -194,72 +407,162 @@
 		)
 		(uuid "ecb7963a-277e-41a9-a64d-f59a64c7cf93")
 	)
-	(sheet
-		(at 39.37 66.04)
-		(size 20.32 10.16)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 57.15 73.66 180)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "104ac8cf-d390-4d7c-a419-53164644f4a5")
-		(property "Sheetname" "Input-ORing"
-			(at 39.37 65.3284 0)
+		(uuid "3581dbeb-af29-4f51-b136-16147f981d4e")
+		(property "Reference" "D2202"
+			(at 57.4675 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "IN-OR.kicad_sch"
-			(at 39.37 76.7846 0)
+		(property "Value" "PMEG4030ER"
+			(at 57.4675 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(pin "IN1-RAW" input
-			(at 39.37 68.58 180)
-			(uuid "b74fbf96-839a-406d-8d5c-d447f0054fc0")
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+			(at 57.15 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "IN2-RAW" input
-			(at 39.37 71.12 180)
-			(uuid "69c87718-7370-4f8c-ae72-9d6e2971ab22")
+		(property "Datasheet" ""
+			(at 57.15 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "RAW-OR" input
-			(at 59.69 71.12 0)
-			(uuid "6c81ae64-9ad8-4536-9b43-166a1060b700")
+		(property "Description" "Schottky diode"
+			(at 57.15 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+			)
+		)
+		(pin "1"
+			(uuid "e1bfc328-46cb-4896-99ff-edb728f07676")
+		)
+		(pin "2"
+			(uuid "9ed9b849-9c5e-408f-94ec-ab79d2af40b0")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(reference "D2202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 57.15 68.58 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d79bd1c-14f6-4eac-bded-8313b778a428")
+		(property "Reference" "D2201"
+			(at 57.4675 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PMEG4030ER"
+			(at 57.4675 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ed4350e-7078-4e3d-bfd5-8de84d88d362")
+		)
+		(pin "2"
+			(uuid "3f749c9f-2982-4c68-9154-1f53c5cafb6a")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(reference "D2201")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -401,7 +704,7 @@
 		)
 	)
 	(sheet
-		(at 67.31 66.04)
+		(at 74.93 66.04)
 		(size 25.4 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -416,7 +719,7 @@
 		)
 		(uuid "b3e8d7f4-2245-45a0-9087-4998c2234eb1")
 		(property "Sheetname" "5V-BKP"
-			(at 67.31 65.3284 0)
+			(at 74.93 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -427,7 +730,7 @@
 			)
 		)
 		(property "Sheetfile" "5V-BackupBuck.kicad_sch"
-			(at 67.31 77.47 0)
+			(at 74.93 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -438,7 +741,7 @@
 			)
 		)
 		(pin "RAW-OR" input
-			(at 67.31 71.12 180)
+			(at 74.93 71.12 180)
 			(uuid "fa92397b-5404-4d6b-a7c6-b32d24c359ab")
 			(effects
 				(font
@@ -448,7 +751,7 @@
 			)
 		)
 		(pin "5V-BKP-Reg" input
-			(at 92.71 71.12 0)
+			(at 100.33 71.12 0)
 			(uuid "d5e6f32a-c8b8-473e-8f80-778993ace88e")
 			(effects
 				(font

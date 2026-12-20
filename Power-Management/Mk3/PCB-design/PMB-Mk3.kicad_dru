@@ -19,3 +19,6 @@
 (rule "MCU fanout width"
   (condition "A.intersectsArea('MCU_FANOUT')")
   (constraint track_width (min 0.127mm) (opt 0.15mm) (max 0.5mm)))
+(rule "Pads inside one part"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent")
+ (constraint clearance (min 0.09mm)))

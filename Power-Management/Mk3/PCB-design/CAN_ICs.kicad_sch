@@ -3207,7 +3207,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:SOIC8_D_TEX"
+		(property "Footprint" "ARES_FOOTPRINTS:SOIC8_D_TEX"
 			(at 168.91 120.65 0)
 			(hide yes)
 			(show_name no)

@@ -12,7 +12,7 @@
 		(comment 1 "Comms: CAN, USB, RPI-SWDIO")
 	)
 	(lib_symbols
-		(symbol "AP22653AW6-7:AP22653W6-7"
+		(symbol "ARES_SYMBOLS:AP22653W6-7"
 			(pin_names
 				(offset 1.016)
 			)
@@ -43,7 +43,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "AP22653AW6-7:SOT95P280X145-6N"
+			(property "Footprint" "ARES_FOOTPRINTS:SOT95P280X145-6N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1629,26 +1629,6 @@
 		)
 		(uuid "1a0d2349-2859-4d0e-85c9-9aa3f524b585")
 	)
-	(text_box "turns on from voltage supervisor allowing 2A current limit on output when output of multiplexer is > 6V meaning the buck boost converter is able to source high current given its power envelope"
-		(exclude_from_sim no)
-		(at 208.534 101.854 0)
-		(size 20.828 26.416)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "3f7ebf48-be4b-46f1-92ef-c5acda7f68d1")
-	)
 	(text_box "Enable on 5V ensures that if MCU dies and shorts 3V3 to gnd then 5V output doesnt get disabled from the enable pin being on that shorted net"
 		(exclude_from_sim no)
 		(at 187.452 105.41 0)
@@ -1671,7 +1651,7 @@
 		)
 		(uuid "cd993ee1-2f20-4951-8017-ed8e13acd92a")
 	)
-	(text_box "R-ILM = 12k sets minimum output limit at 2A (allowing for tolerance of device)"
+	(text_box "R-ILM = 15k sets minimum output limit at 1.75A"
 		(exclude_from_sim no)
 		(at 68.58 121.0071 0)
 		(size 44.45 5.9929)
@@ -1690,6 +1670,12 @@
 			(justify left top)
 		)
 		(uuid "fe43cfcb-3e4c-4791-b9eb-21eb518238e7")
+	)
+	(junction
+		(at 87.63 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "103bd34c-a03f-46b3-aa05-288db8dc5652")
 	)
 	(junction
 		(at 101.6 76.2)
@@ -1716,22 +1702,10 @@
 		(uuid "2d953652-83dc-44a5-96bd-3fa5e7bdbcfd")
 	)
 	(junction
-		(at 85.09 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "36e11bd4-a9a0-434e-a128-f98dac86b2b3")
-	)
-	(junction
 		(at 170.18 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c963ecd-a447-4b34-9fe6-47b0fff0e4b5")
-	)
-	(junction
-		(at 76.2 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba904a30-7d79-4ef5-a9f0-7792a4a807e0")
 	)
 	(junction
 		(at 134.62 107.95)
@@ -1789,7 +1763,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 88.9) (xy 76.2 86.36)
+			(xy 87.63 88.9) (xy 87.63 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1809,16 +1783,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 76.2) (xy 85.09 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c87923f-e70b-4486-bf2c-c3ab29765f88")
-	)
-	(wire
-		(pts
 			(xy 204.47 93.98) (xy 204.47 96.52)
 		)
 		(stroke
@@ -1826,16 +1790,6 @@
 			(type default)
 		)
 		(uuid "30764e25-764c-4d43-ae86-1ad3722c5b08")
-	)
-	(wire
-		(pts
-			(xy 85.09 78.74) (xy 85.09 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "431d219f-de51-4e87-80b7-ce1ba0fc30b7")
 	)
 	(wire
 		(pts
@@ -1909,16 +1863,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 88.9) (xy 85.09 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56fa27eb-8e88-4c7d-aa94-9eac57e26b9e")
-	)
-	(wire
-		(pts
 			(xy 134.62 107.95) (xy 134.62 110.49)
 		)
 		(stroke
@@ -1926,16 +1870,6 @@
 			(type default)
 		)
 		(uuid "5b656e22-6aab-4584-9c0e-0237b729caf3")
-	)
-	(wire
-		(pts
-			(xy 85.09 76.2) (xy 101.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64a833b4-f562-4e10-8ec3-4924d72e31ef")
 	)
 	(wire
 		(pts
@@ -1979,7 +1913,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 78.74) (xy 76.2 76.2)
+			(xy 87.63 78.74) (xy 87.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2039,7 +1973,17 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 76.2) (xy 76.2 76.2)
+			(xy 87.63 76.2) (xy 101.6 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9757ccd4-d06b-43a6-a2e8-e0ed2f7305a6")
+	)
+	(wire
+		(pts
+			(xy 74.93 76.2) (xy 87.63 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2417,7 +2361,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12k"
+		(property "Value" "15k"
 			(at 166.37 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2428,7 +2372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.052 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -2665,7 +2609,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 76.2 82.55 0)
+		(at 87.63 82.55 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2676,7 +2620,7 @@
 		(dnp no)
 		(uuid "2114a984-3e3a-4296-bce5-d1791ebd1f0c")
 		(property "Reference" "C102"
-			(at 73.406 81.28 0)
+			(at 84.836 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2687,7 +2631,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 72.39 83.8199 0)
+			(at 83.82 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2698,7 +2642,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 75.2348 86.36 0)
+			(at 86.6648 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2709,7 +2653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 82.55 0)
+			(at 87.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2720,7 +2664,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 76.2 82.55 0)
+			(at 87.63 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2865,7 +2809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 180.6448 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3010,6 +2954,296 @@
 		)
 	)
 	(symbol
+		(lib_id "ARES_SYMBOLS:AP22653W6-7")
+		(at 123.19 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "449da6e6-281a-4db0-9c23-7ad12f1b4a46")
+		(property "Reference" "IC501"
+			(at 139.7 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP22653W6-7"
+			(at 139.7 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ARES_FOOTPRINTS:SOT95P280X145-6N"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power Switch ICs - Power Distribution Load Switch SOT26 T&R 3K"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER_NAME" "Diodes Inc."
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Diodes Incorporated"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MOUSER_PRICE-STOCK" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP22653AW6-7?qs=W%2FMpXkg%252BdQ5mCqaIFfvByg%3D%3D"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MOUSER_TESTING_PRICE-STOCK" ""
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" "621-AP22653AW6-7"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SOT-23-6 Diodes Inc."
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/AP22653AW6-7/Diodes+Inc./view-part/?ref=eda"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "HEIGHT" "1.45mm"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "AP22653AW6-7"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/AP22653AW6-7/Diodes+Inc./view-part/?ref=snap"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "ARROW_PRICE-STOCK" ""
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "ARROW_PART_NUMBER" ""
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MOUSER_TESTING_PART_NUMBER" ""
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "AP22653AW6-7"
+			(at 123.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "4"
+			(uuid "37e1c787-80bd-4b1f-aa60-aa7ca8bf0765")
+		)
+		(pin "2"
+			(uuid "58bd4903-8ca0-4bd2-8e82-58a340bed067")
+		)
+		(pin "1"
+			(uuid "306e0f5a-a044-4e84-b7db-991db9193f8b")
+		)
+		(pin "3"
+			(uuid "78c372b7-558a-4e9d-9a90-3c04f8727d63")
+		)
+		(pin "5"
+			(uuid "31686077-0649-4c4d-948b-0feddeaf3bae")
+		)
+		(pin "6"
+			(uuid "b6fd4fef-4281-4d05-a347-30f8daa96397")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/501f6d1b-d8a8-4c12-a955-60b9dba4135a"
+					(reference "IC601")
+					(unit 1)
+				)
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
+					(reference "IC501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 101.6 88.9 0)
 		(unit 1)
@@ -3093,7 +3327,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 88.9 0)
+		(at 87.63 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3104,7 +3338,7 @@
 		(fields_autoplaced yes)
 		(uuid "63fdba85-35c4-43ce-8216-5532e9daeace")
 		(property "Reference" "#PWR0103"
-			(at 76.2 95.25 0)
+			(at 87.63 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +3349,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 93.98 0)
+			(at 87.63 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3125,7 +3359,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 88.9 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3136,7 +3370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 88.9 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3147,7 +3381,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 88.9 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3168,92 +3402,6 @@
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
 					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 85.09 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "71a1615a-cab2-4c9e-b0bd-2fda34a9d440")
-		(property "Reference" "C103"
-			(at 88.9 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4u7"
-			(at 88.9 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ARES_footprints:C_0603_1608Metric"
-			(at 86.0552 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 85.09 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "686f7c81-e3d8-420b-9b18-331365d28625")
-		)
-		(pin "1"
-			(uuid "36800a6a-757c-46fb-9d21-a76b1adb0ae7")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/501f6d1b-d8a8-4c12-a955-60b9dba4135a"
-					(reference "C104")
-					(unit 1)
-				)
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
-					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -3339,88 +3487,6 @@
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
 					(reference "R109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 85.09 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "74ca22da-67cd-457f-9bb7-3b56bb075714")
-		(property "Reference" "#PWR0104"
-			(at 85.09 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 85.09 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8cfd3480-5437-44aa-988c-10c23c3f18e1")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/501f6d1b-d8a8-4c12-a955-60b9dba4135a"
-					(reference "#PWR0105")
-					(unit 1)
-				)
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
-					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -3544,7 +3610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ARES_footprints:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 91.948 90)
 			(hide yes)
 			(show_name no)
@@ -4252,296 +4318,6 @@
 				)
 				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
 					(reference "#FLG0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "AP22653AW6-7:AP22653W6-7")
-		(at 123.19 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d55c7fc8-36f8-4cbf-986d-408a9bdadfe7")
-		(property "Reference" "IC102"
-			(at 139.7 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP22653W6-7"
-			(at 139.7 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "SOT95P280X145-6Nfootprints:SOT95P280X145-6N"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power Switch ICs - Power Distribution Load Switch SOT26 T&R 3K"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER_NAME" "Diodes Inc."
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MF" "Diodes Incorporated"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MOUSER_PRICE-STOCK" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP22653AW6-7?qs=W%2FMpXkg%252BdQ5mCqaIFfvByg%3D%3D"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MOUSER_TESTING_PRICE-STOCK" ""
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MOUSER_PART_NUMBER" "621-AP22653AW6-7"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-23-6 Diodes Inc."
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/AP22653AW6-7/Diodes+Inc./view-part/?ref=eda"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "HEIGHT" "1.45mm"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "AP22653AW6-7"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/AP22653AW6-7/Diodes+Inc./view-part/?ref=snap"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "ARROW_PRICE-STOCK" ""
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "ARROW_PART_NUMBER" ""
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MOUSER_TESTING_PART_NUMBER" ""
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "AP22653AW6-7"
-			(at 123.19 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "c2926ad6-5c84-4246-b0b9-be95ee63d117")
-		)
-		(pin "6"
-			(uuid "e09666a8-611b-4fd3-aebb-4d3f318016e9")
-		)
-		(pin "1"
-			(uuid "ced8c5aa-99e3-4613-bced-8df8d904461b")
-		)
-		(pin "3"
-			(uuid "6051911e-af55-4140-9f40-4ba380420c3c")
-		)
-		(pin "5"
-			(uuid "b6307f32-7369-4a37-b08c-c46731642e6d")
-		)
-		(pin "4"
-			(uuid "9c256f34-000b-403c-a8e5-ef0e9699a4a6")
-		)
-		(instances
-			(project "PMB-Mk3"
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/501f6d1b-d8a8-4c12-a955-60b9dba4135a"
-					(reference "IC101")
-					(unit 1)
-				)
-				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/b523ff49-1453-49d1-8a60-7a72f00a277d/ab245390-1756-415f-8a18-033b232191cd"
-					(reference "IC102")
 					(unit 1)
 				)
 			)

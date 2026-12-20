@@ -255,6 +255,28 @@
 		)
 		(uuid "ef3d58d3-a173-4617-9291-d205bf706c31")
 	)
+	(hierarchical_label "IN2-Raw"
+		(shape input)
+		(at 128.27 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2bbd2efe-d1fc-4989-a521-209b6835abfb")
+	)
+	(hierarchical_label "IN1-Raw"
+		(shape input)
+		(at 129.54 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34b96109-2885-4f0e-92e5-7cb3cac73cd6")
+	)
 	(hierarchical_label "RAW-OR"
 		(shape input)
 		(at 161.29 87.63 0)
@@ -265,28 +287,6 @@
 			(justify left)
 		)
 		(uuid "8fdf87bc-0fdd-4e79-b7e0-ec1eb7573e08")
-	)
-	(hierarchical_label "IN1-RAW"
-		(shape input)
-		(at 129.54 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b14c8d3a-67ba-4cbc-9b45-6bad2bce73cb")
-	)
-	(hierarchical_label "IN2-RAW"
-		(shape input)
-		(at 129.54 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e9c897ae-f74b-42b3-a977-238b5b5ce06c")
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
