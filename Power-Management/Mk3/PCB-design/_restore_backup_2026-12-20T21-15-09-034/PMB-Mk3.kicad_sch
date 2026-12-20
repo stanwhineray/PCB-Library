@@ -1,0 +1,1782 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "68d45205-144d-4fd2-aa08-40ed5fc80a75")
+	(paper "A4")
+	(title_block
+		(title "Power Management Board v2.5/3 initial design")
+		(date "2026-12-04")
+		(rev "A")
+		(company "ARES Rocketry - The University of Melbourne")
+		(comment 1 "Comms: CAN, USB, RPI-SWDIO")
+		(comment 3 "I/O: Two inputs - Battery + Groundstation.")
+	)
+	(lib_symbols
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Failure driven design\nx2 2.1A 5.5V Max OV protected switchable 5V outputs\nx1 250mA redundant 5V output (Buck Boost & LDO)\nCAN communications Capabilities (& CANFD)\nSelf test & validation capability (checking 3V3 & 5V backup status)\nDual input (IN1 & IN2) supply with two channel pyro outputs\n"
+		(exclude_from_sim no)
+		(at 15.748 33.02 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 2.032 2.032)
+				(thickness 0.254)
+			)
+			(justify left)
+		)
+		(uuid "a4599ce2-18bd-4c57-b28c-c5c7c6f09bec")
+	)
+	(text "Power Management Board Architecture"
+		(exclude_from_sim no)
+		(at 83.82 19.05 0)
+		(effects
+			(font
+				(face "Consolas")
+				(size 5.08 5.08)
+				(bold yes)
+			)
+		)
+		(uuid "da14fb19-d88d-4373-8c25-b2d8d26710d3")
+	)
+	(junction
+		(at 125.73 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "425a7252-8a69-42da-bd20-0b489d9f6163")
+	)
+	(wire
+		(pts
+			(xy 226.06 101.6) (xy 232.41 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0272affc-82b5-486b-bb0b-bda654ea2ade")
+	)
+	(wire
+		(pts
+			(xy 102.87 66.04) (xy 232.41 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a81777-f585-4aec-9f6e-5e36a08f5987")
+	)
+	(bus
+		(pts
+			(xy 127 143.51) (xy 129.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09f63e26-053e-45ea-9b01-e8f0e7b857a4")
+	)
+	(wire
+		(pts
+			(xy 226.06 99.06) (xy 232.41 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1464a6bb-2862-477a-8d04-c743f151b2c4")
+	)
+	(wire
+		(pts
+			(xy 203.2 125.73) (xy 187.96 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd9059c-ed04-4637-89e4-739284deed35")
+	)
+	(wire
+		(pts
+			(xy 119.38 107.95) (xy 102.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2228b7bd-fc46-4327-bb66-c56dfd6fea58")
+	)
+	(wire
+		(pts
+			(xy 110.49 127) (xy 129.54 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d7cf3b8-89d4-4b25-86f5-cec437680c5c")
+	)
+	(wire
+		(pts
+			(xy 203.2 95.25) (xy 217.17 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e2b5aa-cedd-471c-a9df-7437cd02cfe0")
+	)
+	(wire
+		(pts
+			(xy 110.49 134.62) (xy 129.54 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "421f4b01-b259-44a2-8a52-f931b8eb9a92")
+	)
+	(wire
+		(pts
+			(xy 55.88 66.04) (xy 72.39 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aea8130-00c1-4fac-ad07-d362db06b02e")
+	)
+	(wire
+		(pts
+			(xy 55.88 93.98) (xy 72.39 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0d9ef5-453e-4da7-a9e5-830b4c068627")
+	)
+	(wire
+		(pts
+			(xy 203.2 73.66) (xy 232.41 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51097460-f18f-4f82-9b2c-8b571857d360")
+	)
+	(wire
+		(pts
+			(xy 110.49 124.46) (xy 129.54 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a8691a-609a-4927-a51b-e41717e5e8a2")
+	)
+	(wire
+		(pts
+			(xy 119.38 105.41) (xy 102.87 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5774f2e8-029c-420c-9b8c-a0595ed56e46")
+	)
+	(wire
+		(pts
+			(xy 187.96 133.35) (xy 203.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5956ff8d-3d99-4cf4-9ce9-2924d9bc1d38")
+	)
+	(wire
+		(pts
+			(xy 125.73 71.12) (xy 175.26 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5963f1d5-fa14-4334-896b-6ad10e5ac221")
+	)
+	(wire
+		(pts
+			(xy 102.87 63.5) (xy 232.41 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2cdb48-ebe0-431a-b298-f5fe55eed2fd")
+	)
+	(wire
+		(pts
+			(xy 187.96 146.05) (xy 203.2 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63e9e9a0-05f4-42b6-b872-7fff7e6f819b")
+	)
+	(wire
+		(pts
+			(xy 102.87 77.47) (xy 125.73 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d83e797-4674-47a6-ae79-2f9ece5424f6")
+	)
+	(bus
+		(pts
+			(xy 124.46 73.66) (xy 102.87 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7953bc16-4256-47f3-80a8-2ef3d08fbabb")
+	)
+	(wire
+		(pts
+			(xy 125.73 77.47) (xy 125.73 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90a1fb65-c225-41c3-a43b-01c485edee37")
+	)
+	(wire
+		(pts
+			(xy 203.2 90.17) (xy 217.17 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d72130d-e6f1-42e0-92a5-c9b3ec47a162")
+	)
+	(wire
+		(pts
+			(xy 102.87 93.98) (xy 129.54 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dd39e49-2db8-4828-9b59-a15a35b91fcf")
+	)
+	(wire
+		(pts
+			(xy 55.88 63.5) (xy 72.39 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ffcca75-18c8-4036-a478-8744b2b1f7fb")
+	)
+	(wire
+		(pts
+			(xy 161.29 90.17) (xy 161.29 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a722a6c7-e6bf-4b04-bc68-0eafc7228cdb")
+	)
+	(wire
+		(pts
+			(xy 158.75 82.55) (xy 175.26 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2115b6a-b537-41c0-9a9c-71597cb99c1b")
+	)
+	(wire
+		(pts
+			(xy 102.87 80.01) (xy 129.54 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3db6f3f-19ea-404f-954d-13f2a0bb23bd")
+	)
+	(wire
+		(pts
+			(xy 203.2 100.33) (xy 217.17 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4d2c2cd-4f95-4181-9f63-be26d0d6b83b")
+	)
+	(bus
+		(pts
+			(xy 124.46 71.12) (xy 102.87 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba93445d-611c-4c08-95f3-5e4bcef6968c")
+	)
+	(wire
+		(pts
+			(xy 187.96 140.97) (xy 203.2 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb4537ca-4100-48ca-a776-da5fab203717")
+	)
+	(wire
+		(pts
+			(xy 55.88 96.52) (xy 72.39 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb586f44-724f-4d6f-bab3-94ab8c424e7c")
+	)
+	(wire
+		(pts
+			(xy 102.87 96.52) (xy 129.54 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1613af9-15a5-4831-af00-11a985955e7c")
+	)
+	(wire
+		(pts
+			(xy 203.2 78.74) (xy 232.41 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc02fe5a-6713-4e94-b826-40ba607bfcef")
+	)
+	(wire
+		(pts
+			(xy 203.2 128.27) (xy 187.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0c4bb94-2510-4fed-8756-da45abced755")
+	)
+	(wire
+		(pts
+			(xy 203.2 97.79) (xy 217.17 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d325a9db-4218-41a2-a83c-2defea3b2337")
+	)
+	(bus
+		(pts
+			(xy 127 146.05) (xy 129.54 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5fffd09-0a72-471d-9b28-9e95e92b0842")
+	)
+	(wire
+		(pts
+			(xy 203.2 68.58) (xy 232.41 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d60657a4-03b5-4341-8f81-b10d7aef112c")
+	)
+	(wire
+		(pts
+			(xy 187.96 143.51) (xy 203.2 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d76ac885-3bb3-45ee-ad11-dafd799f880d")
+	)
+	(wire
+		(pts
+			(xy 203.2 92.71) (xy 217.17 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f52bf8-3dc4-4ba8-be11-d69acdda76e7")
+	)
+	(wire
+		(pts
+			(xy 125.73 77.47) (xy 129.54 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3210b38-920e-4a75-b035-90e88f822d7e")
+	)
+	(wire
+		(pts
+			(xy 187.96 138.43) (xy 203.2 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa5a6419-da7d-46bd-863e-32bbe256ece8")
+	)
+	(wire
+		(pts
+			(xy 158.75 90.17) (xy 161.29 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdddb59a-2e51-471e-b3d2-e249f3f00085")
+	)
+	(label "5V-Fault1"
+		(at 217.17 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a71db35-1332-44bf-b015-be7719e87dfe")
+	)
+	(label "CANL"
+		(at 203.2 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e68ae4b-e9c3-43d2-a43b-d9834a4e7fc9")
+	)
+	(label "{SoC-Comms}"
+		(at 127 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "253dfa6b-c1ba-4817-ae8f-af2027a3c731")
+	)
+	(label "{SoC-Comms}"
+		(at 124.46 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "33e0d085-73c9-4bcf-803a-a819fb28388c")
+	)
+	(label "{Main-PWR-Comms}"
+		(at 124.46 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "36fff0c4-1b85-4365-889c-032c0127d942")
+	)
+	(label "CANH"
+		(at 226.06 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3da46e62-5fb4-44da-8b63-44c7d536ba90")
+	)
+	(label "5V-Fault2"
+		(at 203.2 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42d4fec8-233b-4f1a-8555-9ce1f7bcbeb1")
+	)
+	(label "{Main-PWR-Comms}"
+		(at 127 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a8e73ff-6eec-4699-874b-d1088ac93d43")
+	)
+	(label "3V3BKP-Sense"
+		(at 119.38 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ab34a8e-cddb-48e9-be05-bacb5dc04130")
+	)
+	(label "3V3BKP-Sense"
+		(at 110.49 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4eb8f74e-faa8-4fe1-af33-36fb82568d3b")
+	)
+	(label "5V-Enable1"
+		(at 203.2 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "537b37ec-67dd-4006-9ad0-aceabbfc6806")
+	)
+	(label "5V-Redundant"
+		(at 160.02 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "662ea7bf-0d6a-478c-a59b-5da1484fd97e")
+	)
+	(label "CANL"
+		(at 226.06 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79aa3096-79b6-443e-82ec-a3a1cd6f9c64")
+	)
+	(label "5VBKP-Sense"
+		(at 119.38 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7b2328ca-78b0-456a-bc74-23e8f34e19d5")
+	)
+	(label "5V-Enable2"
+		(at 203.2 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a70b73c-2ecb-4768-91aa-c429fc33553d")
+	)
+	(label "CANH"
+		(at 203.2 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "97d906a4-6b2b-4908-9253-f3d1e956a5d7")
+	)
+	(label "FC-Fault"
+		(at 110.49 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a18a1632-a251-42a6-a0fe-68b8ef2c4b15")
+	)
+	(label "FC-Fault"
+		(at 217.17 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8c37a3a-3023-44ac-8dbd-fed3074c6c5a")
+	)
+	(label "5VBKP-Sense"
+		(at 110.49 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4413898-2dac-4a82-b427-a51de8283dbb")
+	)
+	(label "5V-Enable1"
+		(at 217.17 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c471dcb5-cd88-47fd-80d3-dc64b95a1afa")
+	)
+	(label "5V-Enable2"
+		(at 217.17 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce9ef0ac-6a49-4561-9a91-79df50a1c981")
+	)
+	(label "5V-Fault2"
+		(at 217.17 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e228a17b-d311-43a8-b193-7c535b41695a")
+	)
+	(label "5V-Redundant"
+		(at 203.2 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e26768a7-8dc0-4224-87f9-ad2ed334a73e")
+	)
+	(label "5V-Fault1"
+		(at 203.2 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f655bad1-4818-4090-924b-94bb5b49e408")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 161.29 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f200b282-74d7-4d57-8d81-b4597333701e")
+		(property "Reference" "#PWR0101"
+			(at 161.29 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 161.798 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 161.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1bf39051-59e6-4bf6-a952-a204d8c78d1d")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39.37 61.595)
+		(size 16.51 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1467bd39-1367-460e-9eda-89e5da8c80eb")
+		(property "Sheetname" "Inputs"
+			(at 39.37 60.8834 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Inputs-PMS.kicad_sch"
+			(at 39.37 111.7096 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IN1-Raw" input
+			(at 55.88 93.98 0)
+			(uuid "11e5fc2f-f30c-41f2-899a-e721f283b9f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN2-Raw" input
+			(at 55.88 96.52 0)
+			(uuid "fc711947-ff1d-4c87-82da-7c9d5d67184c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN1-Main" input
+			(at 55.88 63.5 0)
+			(uuid "0bd4fbcf-ec13-4371-81e0-d81a71832e24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN2-Main" input
+			(at 55.88 66.04 0)
+			(uuid "ce28a938-1e55-4bbc-b3fe-9655f528f3ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 91.44)
+		(size 30.48 19.685)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3401bc78-2910-47c9-94af-067dabebbc5f")
+		(property "Sheetname" "Backup-PWR"
+			(at 72.39 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Backup-PWR.kicad_sch"
+			(at 72.39 111.7096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3BKP" input
+			(at 102.87 96.52 0)
+			(uuid "c0945c26-7c0e-45d0-8f5f-ed6b48988bf7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3BKP-Sense" input
+			(at 102.87 105.41 0)
+			(uuid "ce9c0cc3-dac9-4121-9523-7907e7d8da9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-BKP" input
+			(at 102.87 93.98 0)
+			(uuid "d8e1e93c-1d68-4ab5-b5b9-7ebbde26610b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5VBKP-Sense" input
+			(at 102.87 107.95 0)
+			(uuid "8caf070d-a99f-4538-8664-f359fa344d8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN1-Raw" input
+			(at 72.39 93.98 180)
+			(uuid "62853987-a5e0-4106-9351-8fea79d7f366")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2-Raw" input
+			(at 72.39 96.52 180)
+			(uuid "a2ae2acb-1fc9-482e-92ba-fa52609a5d9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129.54 74.93)
+		(size 29.21 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f8c6148-14b2-4d01-8980-6070baab2e9c")
+		(property "Sheetname" "Supply ORing"
+			(at 129.54 74.2184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ORing.kicad_sch"
+			(at 129.54 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3-BKP" input
+			(at 129.54 96.52 180)
+			(uuid "e7c343d6-4431-47b5-9fb3-ff41f7aacb1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3-Main" input
+			(at 129.54 80.01 180)
+			(uuid "c1e27916-5e3e-4f98-9f8d-ed15239c3735")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-BKP" input
+			(at 129.54 93.98 180)
+			(uuid "dc56dfa7-6313-4e94-9b57-001ec66bdd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-BUS" input
+			(at 129.54 77.47 180)
+			(uuid "9459c881-164e-45ac-b20a-442d9be8b6c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-Redundant" input
+			(at 158.75 82.55 0)
+			(uuid "641419c0-7f37-4255-9654-2f0957ed09e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3-Redundant" input
+			(at 158.75 90.17 0)
+			(uuid "635dea21-b2ba-4a1b-835e-0e957666d5f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 129.54 121.92)
+		(size 58.42 28.575)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d29b6e7-ea35-4d88-bc25-b7da019e91cb")
+		(property "Sheetname" "Compute & Comms"
+			(at 129.54 121.2084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ComputeComms.kicad_sch"
+			(at 129.54 151.0796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-Enable1" input
+			(at 187.96 138.43 0)
+			(uuid "da38b9c7-cdbc-446a-84e5-e5519db84c60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Enable2" input
+			(at 187.96 140.97 0)
+			(uuid "6c9dd2d4-15a0-47ef-ad19-2e5e6eb6c589")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault1" input
+			(at 187.96 143.51 0)
+			(uuid "5766198f-11d1-4101-86ae-c36b3ed80d7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault2" input
+			(at 187.96 146.05 0)
+			(uuid "d2401640-415c-42cc-8582-b5122871b67e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SoC-Comms}" input
+			(at 129.54 143.51 180)
+			(uuid "70eab921-660a-42cb-ac4c-8b23b268fbd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{Main-PWR-Comms}" input
+			(at 129.54 146.05 180)
+			(uuid "884e5987-b8fb-46e1-8cf1-1ecca9d787b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3BKP-Sense" input
+			(at 129.54 124.46 180)
+			(uuid "78c48c69-657f-4fcf-aa58-f20ef292388e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-Redundant" input
+			(at 187.96 133.35 0)
+			(uuid "c2d2e00f-1332-45b5-9cab-16ffb2bc1733")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5VBKP-Sense" input
+			(at 129.54 127 180)
+			(uuid "45f80dd3-e57d-4201-be5e-e13dcf8a9ae8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANH" input
+			(at 187.96 125.73 0)
+			(uuid "954f04d3-8331-4c49-88a3-6fe9bfc43578")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CANL" input
+			(at 187.96 128.27 0)
+			(uuid "8f811887-47e0-47e8-90c4-520c68b5d9be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FC-Fault" input
+			(at 129.54 134.62 180)
+			(uuid "6ae6646d-3e81-4b6c-8b34-cb8f81f58574")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 232.41 61.595)
+		(size 19.05 48.895)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9")
+		(property "Sheetname" "Outputs"
+			(at 232.41 60.8834 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Outputs-PMS.kicad_sch"
+			(at 232.41 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-Output1" input
+			(at 232.41 73.66 180)
+			(uuid "2a1b4833-7a63-4937-9f41-cbffd36d45f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-Output2" input
+			(at 232.41 78.74 180)
+			(uuid "49086a21-0bbc-40fd-9bcd-843a8059126a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V-FC-ONLY" input
+			(at 232.41 68.58 180)
+			(uuid "70f5f010-98c4-4e36-80da-45fe3b417d4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANH" input
+			(at 232.41 99.06 180)
+			(uuid "6a9242ec-d56f-42d9-bf56-6a12a1fae8c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANL" input
+			(at 232.41 101.6 180)
+			(uuid "c56673a2-e687-4858-b55f-b9df7780cd8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN1-Mux" input
+			(at 232.41 63.5 180)
+			(uuid "bd3587f8-58b7-40e2-8952-26f038bea297")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2-Mux" input
+			(at 232.41 66.04 180)
+			(uuid "fb61b8a4-15d9-443c-a89c-9c0d18b98356")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 61.595)
+		(size 30.48 20.955)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "94b42882-b897-4c94-b9d4-e591db1a950f")
+		(property "Sheetname" "Main-PWR"
+			(at 72.39 60.8834 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Main-PWR.kicad_sch"
+			(at 72.39 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "3V3-Main" input
+			(at 102.87 80.01 0)
+			(uuid "f922d9e6-f893-4db3-9fef-3ecbb634d561")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-BUS" input
+			(at 102.87 77.47 0)
+			(uuid "cce2ba0e-ae6c-436e-acd2-e10ba661550a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{Main-PWR-Comms}" input
+			(at 102.87 71.12 0)
+			(uuid "36abac31-b1cb-4a7d-a50e-a05df629eaaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SoC-Comms}" input
+			(at 102.87 73.66 0)
+			(uuid "65d21bf7-7f0b-4095-a160-f9fcd2e47037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN1-Main" input
+			(at 72.39 63.5 180)
+			(uuid "1b069809-03c1-4e24-a025-cf6ded4211ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN1-Mux" input
+			(at 102.87 63.5 0)
+			(uuid "5d5b1617-42f5-4d0b-bbe8-f21fc02a0eb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IN2-Main" input
+			(at 72.39 66.04 180)
+			(uuid "01463737-6081-4b23-9bc8-e3d6f5928853")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IN2-Mux" input
+			(at 102.87 66.04 0)
+			(uuid "776fd1c1-d1cf-4444-b4de-64682bc69487")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 175.26 66.675)
+		(size 27.94 37.465)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b523ff49-1453-49d1-8a60-7a72f00a277d")
+		(property "Sheetname" "Output-Control"
+			(at 175.26 62.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Out-CTRL.kicad_sch"
+			(at 175.26 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V-Enable1" input
+			(at 203.2 97.79 0)
+			(uuid "cf4ef09e-0440-4c6b-9013-9c543c2557b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Enable2" input
+			(at 203.2 95.25 0)
+			(uuid "1725e243-881b-48a1-bcce-b3ca50f59b53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault1" input
+			(at 203.2 92.71 0)
+			(uuid "7187c33f-7ee5-4ddf-a22f-f815641d2da0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Fault2" input
+			(at 203.2 90.17 0)
+			(uuid "b0eb067d-6f13-4250-bea0-8679619b9849")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-FCONLY" input
+			(at 203.2 68.58 0)
+			(uuid "146eee6a-bc4b-466c-a767-fe2063cf86fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Output1" input
+			(at 203.2 73.66 0)
+			(uuid "6df3eab6-a37a-4fa3-b3f8-5c2c4323cc30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Output2" input
+			(at 203.2 78.74 0)
+			(uuid "d6e820f9-0b1b-4cb7-8b48-2da52194035f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5V-Redundant" input
+			(at 175.26 82.55 180)
+			(uuid "141bd014-926d-48bf-9227-5d852958e671")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_BUS" input
+			(at 175.26 71.12 180)
+			(uuid "5f144756-73f9-4b8b-9035-1c4dd30b1a2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FC-Fault" input
+			(at 203.2 100.33 0)
+			(uuid "c5c2c904-8297-460c-bb3a-5aab54d144c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
