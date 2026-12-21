@@ -2262,7 +2262,8 @@
 	)
 	(symbol
 		(lib_id "Kicad-Components:220098-0471")
-		(at 105.41 80.01 180)
+		(at 105.41 72.39 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2272,7 +2273,7 @@
 		(dnp no)
 		(uuid "5b7bee3b-0e92-4539-8408-570393d70c5c")
 		(property "Reference" "J1301"
-			(at 96.52 68.072 0)
+			(at 96.52 84.328 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2282,7 +2283,7 @@
 			)
 		)
 		(property "Value" "220098-0471"
-			(at 92.456 65.786 0)
+			(at 92.456 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2292,7 +2293,7 @@
 			)
 		)
 		(property "Footprint" "ARES_FOOTPRINTS:2200980471"
-			(at 88.9 -14.91 0)
+			(at 88.9 167.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2304,7 +2305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 -114.91 0)
+			(at 88.9 267.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2316,7 +2317,7 @@
 			)
 		)
 		(property "Description" "Headers & Wire Housings 1.25MM HDR 01X04P RA W/LCK"
-			(at 105.41 80.01 0)
+			(at 105.41 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2327,7 +2328,7 @@
 			)
 		)
 		(property "Height" "4.05"
-			(at 88.9 -314.91 0)
+			(at 88.9 467.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2339,7 +2340,7 @@
 			)
 		)
 		(property "Mouser Part Number" "538-220098-0471"
-			(at 88.9 -414.91 0)
+			(at 88.9 567.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2351,7 +2352,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/220098-0471?qs=mELouGlnn3e9SwRg27kO9Q%3D%3D"
-			(at 88.9 -514.91 0)
+			(at 88.9 667.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,7 +2364,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Molex"
-			(at 88.9 -614.91 0)
+			(at 88.9 767.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2375,7 +2376,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "220098-0471"
-			(at 88.9 -714.91 0)
+			(at 88.9 867.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2565,8 @@
 	)
 	(symbol
 		(lib_id "Kicad-Components:220098-0471")
-		(at 107.95 139.7 180)
+		(at 107.95 132.08 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2574,7 +2576,7 @@
 		(dnp no)
 		(uuid "7b73efea-03a9-4ae7-a501-43cdaa645fa1")
 		(property "Reference" "J1303"
-			(at 99.06 127.762 0)
+			(at 99.06 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2584,7 +2586,7 @@
 			)
 		)
 		(property "Value" "220098-0471"
-			(at 94.996 125.476 0)
+			(at 94.996 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2594,7 +2596,7 @@
 			)
 		)
 		(property "Footprint" "ARES_FOOTPRINTS:2200980471"
-			(at 91.44 44.78 0)
+			(at 91.44 227 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2606,7 +2608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 -55.22 0)
+			(at 91.44 327 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2618,7 +2620,7 @@
 			)
 		)
 		(property "Description" "Headers & Wire Housings 1.25MM HDR 01X04P RA W/LCK"
-			(at 107.95 139.7 0)
+			(at 107.95 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +2631,7 @@
 			)
 		)
 		(property "Height" "4.05"
-			(at 91.44 -255.22 0)
+			(at 91.44 527 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2641,7 +2643,7 @@
 			)
 		)
 		(property "Mouser Part Number" "538-220098-0471"
-			(at 91.44 -355.22 0)
+			(at 91.44 627 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2653,7 +2655,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/220098-0471?qs=mELouGlnn3e9SwRg27kO9Q%3D%3D"
-			(at 91.44 -455.22 0)
+			(at 91.44 727 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2665,7 +2667,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Molex"
-			(at 91.44 -555.22 0)
+			(at 91.44 827 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,7 +2679,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "220098-0471"
-			(at 91.44 -655.22 0)
+			(at 91.44 927 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

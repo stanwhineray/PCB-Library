@@ -525,74 +525,6 @@
         "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
-      },
-      {
-        "clearance": 0.2,
-        "name": "ADC-Analog",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
-        "schematic_color": "rgb(0, 255, 0)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.2,
-        "name": "High-Speed",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgb(194, 0, 194)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "name": "Low-Speed",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgb(0, 0, 194)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.3,
-        "name": "PWR-HIGH-CURRENT",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
-        "schematic_color": "rgb(194, 0, 0)",
-        "track_width": 1.0,
-        "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4
-      },
-      {
-        "clearance": 0.25,
-        "name": "PWR-LOW-CURRENT",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
-        "schematic_color": "rgb(255, 153, 0)",
-        "track_width": 0.5,
-        "tuning_profile": "",
-        "via_diameter": 0.45,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.3,
-        "name": "PWR-SWITCHING",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.5,
-        "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4
       }
     ],
     "meta": {
@@ -602,303 +534,299 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/USB_D(M|P)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/MUX_input"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/MUX_Input"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/3V3 Buck/Mux_Output"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V Buck Boost/MuxOutput"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/Reg-Out"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/C(AN protocol/MISO_CAN|AN protocol/MOSI_CAN|AN protocol/SCK_CAN|harge Monitoring/MISO_SoC|harge Monitoring/MOSI_SoC|harge Monitoring/SCK_SoC)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/Charge Monitoring/IN1|/Charge Monitoring/IN2|/IN1-RAW|/IN2-RAW"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/5V Buck Boost/5V_SCL|/5V Buck Boost/5V_SDA|/Charge Monitoring/SCL-SoC|/Charge Monitoring/SDA-SoC"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/IN(1-CONN|2-CONN)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V Buck Boost/Reg-Out"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Outputs/CAN(H|L)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/Outputs/(5V-FC-ONLY|5V-Output1|5V-Output2|IN1|IN2)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/IN(1|2)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/CAN protocol/CAN(H|L)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/USB_PWR"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/IN(1-SAFE|2-SAFE)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/IN(1-RAW|1-SAFE|2-RAW|2-SAFE)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
-        "pattern": "/USB_PWR"
-      },
-      {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Inputs/BDM|/Inputs/BDP|/RP2354A/USB_DM|/RP2354A/USB_DP"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "GND"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Charge Monitoring/(GPIO-SoC|SLOW-SoC|~{PWRDWN}-SoC)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "+3V3"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Multiplexer/Mux_State"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Multiplexer/Mux_Select"
       },
       {
-        "netclass": "ADC-Analog",
+        "netclass": "Default",
         "pattern": "/Inputs/VBUS-Sense"
       },
       {
-        "netclass": "ADC-Analog",
+        "netclass": "Default",
         "pattern": "/RP2354A/5V-ILMADC"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/EFuseRST"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/EFuse~{FLT}"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/3V3-Main/5V_BUS"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/5V Buck Boost/5V_S(CL|DA)"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/Redundant Supplies/RAW-OR"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/Redundant Supplies/3V3BKP"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/Redundant Supplies/5V-BKP"
       },
       {
-        "netclass": "ADC-Analog",
+        "netclass": "Default",
         "pattern": "/RP2354A/(3V3BKP-Sense|5VBKP-Sense)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/3V3-Main/3V3-TEST"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/3V3-Main/3V3-Main"
       },
       {
-        "netclass": "ADC-Analog",
+        "netclass": "Default",
         "pattern": "/3V3-Main/3V3Main-Sense"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V-Switching/5V-FCONLY"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V-Switching/5V-Output(1|2)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/5V_~{(EN}_1|EN}_2|FAULT}_1|FAULT}_2)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V-Switching/5V-FC-CurrentSW/EN"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/CAN protocol/(CSn_CAN|MISO_CAN|MOSI_CAN|SCK_CAN)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/CAN protocol/(.*INT1_CAN|TCAN_STB|XSTB_CAN)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/CAN protocol/(OSC1|OSC2|RXD|TXD)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/CAN protocol/*INT_CAN"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/RUN"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/(SWCLK|SWDIO|XIN|XOUT)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "+1V1|/RP2354A/ADC_AVDD|/RP2354A/VREG_LX"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/RP2354A/WATCHDOG"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "+1V1"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": ".*/IN[12](-RAW|-SAFE)?$"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": ".*/(MuxOutput|Reg_Out|5V_BUS|5V-Output[12])$"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": ".*/(5V-Redundant|5V-BKP|5V-FC-ONLY|RAW-OR|3V3BKP|3V3-Main|USB_PWR)$"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "^\\+3V3$"
       },
       {
-        "netclass": "PWR-SWITCHING",
+        "netclass": "Default",
         "pattern": ".*SW[12]_BB$"
       },
       {
-        "netclass": "ADC-Analog",
+        "netclass": "Default",
         "pattern": ".*(Sense|ILM).*"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": ".*/(SCK|MISO|MOSI|CSn)_CAN$, .*/USB_D[MP]$, .*CAN_?[HL]$"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Inputs/USB_D(M|P)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V-Switching and current limiting/5V-FCONLY"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/5V-Switching and current limiting/5V-FC-CurrentSW/EN"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/3V3Test"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/Output-Control/5V-FCONLY"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Output-Control/(5V-Enable1|5V-Enable2|5V-Fault1|5V-Fault2|FET_EN)"
       },
       {
-        "netclass": "PWR-LOW-CURRENT",
+        "netclass": "Default",
         "pattern": "/Output-Control/5V-FC-CurrentSW/EN"
       },
       {
-        "netclass": "PWR-HIGH-CURRENT",
+        "netclass": "Default",
         "pattern": "/Main-PWR/5V-BUS"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/5V-(Enable1|Enable2|Fault1|Fault2)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/CAN(H|L)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/(MISO_CAN|MOSI_CAN|SCK_CAN)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/(CSn_CAN|INT1_CAN|INT_CAN|TCAN_STB|XSTB_CAN)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/3V3-TEST"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/RP2354A/USB_D(M|P)"
       },
       {
-        "netclass": "Low-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/(5V-Enable1|5V-Enable2|5V-Fault1|5V-Fault2|EFuseRST|EFuse~{FLT}|Mux_Select|Mux_State)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/Compute & Comms/5V_S(CL|DA)"
       },
       {
-        "netclass": "High-Speed",
+        "netclass": "Default",
         "pattern": "/USB-TM_D(M|P)"
       }
     ]
@@ -1331,26 +1259,6 @@
       "5V-Output-Switch1"
     ],
     [
-      "94b42882-b897-4c94-b9d4-e591db1a950f",
-      "Main-PWR"
-    ],
-    [
-      "1467bd39-1367-460e-9eda-89e5da8c80eb",
-      "Inputs"
-    ],
-    [
-      "8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9",
-      "Outputs"
-    ],
-    [
-      "4f8c6148-14b2-4d01-8980-6070baab2e9c",
-      "Supply ORing"
-    ],
-    [
-      "3401bc78-2910-47c9-94af-067dabebbc5f",
-      "Backup-PWR"
-    ],
-    [
       "406cbcd1-bf48-4309-a0a1-8260cebffb11",
       "Charge Monitoring"
     ],
@@ -1371,6 +1279,18 @@
       "3V3-Main"
     ],
     [
+      "94b42882-b897-4c94-b9d4-e591db1a950f",
+      "Main-PWR"
+    ],
+    [
+      "1467bd39-1367-460e-9eda-89e5da8c80eb",
+      "Inputs"
+    ],
+    [
+      "8f0a97e3-d9fc-4fd9-a5de-6d583f57c6d9",
+      "Outputs"
+    ],
+    [
       "b3e8d7f4-2245-45a0-9087-4998c2234eb1",
       "5V-BKP"
     ],
@@ -1389,6 +1309,14 @@
     [
       "9957e148-d6bb-4570-8c2b-7cedf8d7d7f5",
       "CAN protocol"
+    ],
+    [
+      "4f8c6148-14b2-4d01-8980-6070baab2e9c",
+      "Supply ORing"
+    ],
+    [
+      "3401bc78-2910-47c9-94af-067dabebbc5f",
+      "Backup-PWR"
     ]
   ],
   "text_variables": {},

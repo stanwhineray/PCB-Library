@@ -293,6 +293,13 @@
 				(justify left)
 			)
 		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(page "16")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 135.89 73.66)
@@ -360,6 +367,13 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(page "19")
+				)
 			)
 		)
 	)
@@ -430,6 +444,13 @@
 				(justify right)
 			)
 		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(page "18")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 67.31 66.04)
@@ -486,6 +507,13 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(instances
+			(project "PowerManagement-v2.5"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(page "17")
+				)
 			)
 		)
 	)
