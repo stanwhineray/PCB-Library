@@ -4,13 +4,7 @@
   (condition "A.NetClass == 'ADC-Analog' && B.NetClass == 'PWR-SWITCHING'")
   (constraint clearance (min 1.0mm)))
 
-(rule "High-current minimum width"
-  (condition "A.NetClass == 'PWR-HIGH-CURRENT'")
-  (constraint track_width (min 1.0mm)))
 
-(rule "High-current vias"
-  (condition "A.Type == 'Via' && A.NetClass == 'PWR-HIGH-CURRENT'")
-  (constraint hole_size (min 0.4mm)))
 
 (rule "MCU fanout clearance"
   (condition "A.intersectsArea('MCU_FANOUT') || B.intersectsArea('MCU_FANOUT')")
@@ -22,3 +16,8 @@
 (rule "Pads inside one part"
  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent")
  (constraint clearance (min 0.09mm)))
+
+(rule "RP2354 Regulator Tight Zone Clearance"
+  (condition "A.intersectsArea('RP2354_Reg') && B.intersectsArea('RP2354_Reg')")
+  (constraint clearance (min 0.127mm)))
+

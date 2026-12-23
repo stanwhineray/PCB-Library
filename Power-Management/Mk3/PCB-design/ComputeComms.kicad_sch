@@ -207,16 +207,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 91.44) (xy 198.12 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23e0a4da-4480-4ce4-8bcb-460865dfaeab")
-	)
-	(wire
-		(pts
 			(xy 194.31 88.9) (xy 198.12 88.9)
 		)
 		(stroke
@@ -267,16 +257,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 96.52) (xy 198.12 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4faad7bb-cfec-4bc8-aaa6-43e10ebeff76")
-	)
-	(wire
-		(pts
 			(xy 97.79 83.82) (xy 116.84 83.82)
 		)
 		(stroke
@@ -284,6 +264,16 @@
 			(type default)
 		)
 		(uuid "50658a81-d52c-41b6-9731-1ea5cc8f3f3a")
+	)
+	(wire
+		(pts
+			(xy 172.72 114.3) (xy 176.53 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551b4cfa-fb5c-486d-93e6-ebf59c80708e")
 	)
 	(wire
 		(pts
@@ -437,6 +427,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 116.84) (xy 176.53 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab9a94c-052b-4255-a116-9f32f7b9ee24")
+	)
+	(wire
+		(pts
 			(xy 201.93 81.28) (xy 172.72 81.28)
 		)
 		(stroke
@@ -565,16 +565,6 @@
 		)
 		(uuid "0a984691-4f54-4f4d-8102-5f2751f4196e")
 	)
-	(label "INT1_CAN"
-		(at 177.8 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "414aca15-3a41-4b5c-af19-19e71782175d")
-	)
 	(label "SCK_CAN"
 		(at 177.8 109.22 0)
 		(effects
@@ -624,16 +614,6 @@
 			(justify left bottom)
 		)
 		(uuid "7e4aaff4-7ba6-4896-a6eb-88bd07dc68cb")
-	)
-	(label "XSTB_CAN"
-		(at 177.8 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8832ce68-5422-498a-822d-24dd736b1396")
 	)
 	(label "Mux_Select"
 		(at 97.79 80.01 0)
@@ -767,7 +747,7 @@
 		)
 		(uuid "3cdc2e5d-e948-4718-b498-36ab7d8fc9f8")
 	)
-	(hierarchical_label "CANL"
+	(hierarchical_label "CAN-N"
 		(shape input)
 		(at 223.52 100.33 0)
 		(effects
@@ -822,6 +802,28 @@
 		)
 		(uuid "4ab88ad2-4bd4-4bca-bca9-690cff47028e")
 	)
+	(hierarchical_label "PG-5VBKP"
+		(shape input)
+		(at 176.53 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4e02bff6-8fb0-47b0-b2d6-5650292387d5")
+	)
+	(hierarchical_label "~{FLT}-BKPeFuse"
+		(shape input)
+		(at 176.53 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d3e67f5-070a-40fa-9d48-c7aa92c355e3")
+	)
 	(hierarchical_label "5V-Enable2"
 		(shape input)
 		(at 96.52 110.49 180)
@@ -833,7 +835,7 @@
 		)
 		(uuid "865fd0e8-c754-4773-b10c-fdca791abb14")
 	)
-	(hierarchical_label "CANH"
+	(hierarchical_label "CAN-P"
 		(shape input)
 		(at 223.52 97.79 0)
 		(effects
@@ -915,16 +917,6 @@
 				(justify left top)
 			)
 		)
-		(pin "*INT1_CAN" input
-			(at 198.12 91.44 180)
-			(uuid "91bde80a-0bbe-4391-9958-79d114f82431")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "*INT_CAN" input
 			(at 198.12 93.98 180)
 			(uuid "0837aeb3-6ec1-4d13-8973-0317b6879412")
@@ -975,16 +967,6 @@
 				(justify left)
 			)
 		)
-		(pin "XSTB_CAN" input
-			(at 198.12 96.52 180)
-			(uuid "876100ab-6b98-4816-a77c-0d5e9ee704e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "TCAN_STB" input
 			(at 198.12 99.06 180)
 			(uuid "d944add3-cd38-4b1c-84ff-fbe71166da49")
@@ -1005,9 +987,9 @@
 				(justify left)
 			)
 		)
-		(pin "CANH" input
-			(at 217.17 97.79 0)
-			(uuid "9a682881-4319-450e-9366-b5f3eb9c172e")
+		(pin "CAN-N" input
+			(at 217.17 100.33 0)
+			(uuid "8e6d3e0f-fe82-4350-848c-2a8fefa9fbf8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1015,9 +997,9 @@
 				(justify right)
 			)
 		)
-		(pin "CANL" input
-			(at 217.17 100.33 0)
-			(uuid "b19bf478-9f32-47e5-b588-ece5db54c659")
+		(pin "CAN-P" input
+			(at 217.17 97.79 0)
+			(uuid "8df7721f-5dc1-45d7-b0db-7d3f212a11a6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1070,16 +1052,6 @@
 				(justify left top)
 			)
 		)
-		(pin "*INT1_CAN" input
-			(at 172.72 91.44 0)
-			(uuid "e599dcf1-df9f-4b03-b527-d5b414bbdca7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "CSn_CAN" input
 			(at 172.72 101.6 0)
 			(uuid "3a0bcffc-35d3-4310-a833-af78703052a9")
@@ -1113,16 +1085,6 @@
 		(pin "SCK_CAN" input
 			(at 172.72 109.22 0)
 			(uuid "e9b8abb0-74a3-4a09-b6e3-d25eafc25c73")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "XSTB_CAN" input
-			(at 172.72 96.52 0)
-			(uuid "889dd221-c969-4ea2-8c89-007feae70015")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1353,6 +1315,26 @@
 		(pin "FC-Fault" input
 			(at 172.72 66.04 0)
 			(uuid "031c2829-2869-4210-8d8f-8bd0b084d137")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PG-5VBKP" input
+			(at 172.72 114.3 0)
+			(uuid "80b04693-f5e6-456a-934e-e8f0efabc693")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FLT}-BKPeFuse" input
+			(at 172.72 116.84 0)
+			(uuid "7fed1f86-a691-4f2d-b76e-7ca32d2a343c")
 			(effects
 				(font
 					(size 1.27 1.27)

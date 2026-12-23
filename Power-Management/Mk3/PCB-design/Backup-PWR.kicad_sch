@@ -178,12 +178,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "fuse 2A 1206\n"
+		(exclude_from_sim no)
+		(at 72.644 57.404 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ccb2047b-fc40-4cd0-b0b0-57d3e76f8432")
 	)
 	(junction
-		(at 64.77 71.12)
+		(at 62.23 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "667c0220-e702-4e0a-9c55-e297bdafb99b")
+		(uuid "95cee8b7-6189-4f13-9fb9-a51dff389f61")
 	)
 	(junction
 		(at 133.35 76.2)
@@ -193,7 +355,17 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 68.58) (xy 64.77 68.58)
+			(xy 73.66 71.12) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03f2e21e-733e-42cb-887b-7a268cea29cf")
+	)
+	(wire
+		(pts
+			(xy 60.96 62.23) (xy 62.23 62.23)
 		)
 		(stroke
 			(width 0)
@@ -213,33 +385,43 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 71.12) (xy 64.77 73.66)
+			(xy 130.81 86.36) (xy 177.8 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1370ac52-e5ba-4f32-a157-cea3372ff4df")
+		(uuid "209cd8aa-0e7a-42e7-a97d-40fb5cfe01a8")
 	)
 	(wire
 		(pts
-			(xy 64.77 71.12) (xy 74.93 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19b93c0d-946f-40d0-9f5d-7920926da41b")
-	)
-	(wire
-		(pts
-			(xy 50.8 68.58) (xy 53.34 68.58)
+			(xy 50.8 62.23) (xy 53.34 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2d4cf946-5f77-4c0d-9032-46ac6623e778")
+	)
+	(wire
+		(pts
+			(xy 100.33 73.66) (xy 102.87 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "300a63af-e32f-4e15-be3c-405a05f7e745")
+	)
+	(wire
+		(pts
+			(xy 102.87 93.98) (xy 177.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33365caf-e8ec-4468-ab83-aa511c3e2c38")
 	)
 	(wire
 		(pts
@@ -263,6 +445,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 71.12) (xy 62.23 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94e188b3-4f9b-4f9e-98d6-549acae06ff8")
+	)
+	(wire
+		(pts
 			(xy 133.35 69.85) (xy 177.8 69.85)
 		)
 		(stroke
@@ -273,7 +465,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 73.66) (xy 53.34 73.66)
+			(xy 50.8 80.01) (xy 53.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -283,7 +475,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 73.66) (xy 64.77 73.66)
+			(xy 60.96 80.01) (xy 62.23 80.01)
 		)
 		(stroke
 			(width 0)
@@ -293,7 +485,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 68.58) (xy 64.77 71.12)
+			(xy 62.23 62.23) (xy 62.23 71.12)
 		)
 		(stroke
 			(width 0)
@@ -310,6 +502,16 @@
 			(type default)
 		)
 		(uuid "da8b311f-0834-4ea5-bf2e-f37d3f1ba103")
+	)
+	(wire
+		(pts
+			(xy 102.87 73.66) (xy 102.87 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1128fd3-2c16-486a-94da-9c88867b7c66")
 	)
 	(wire
 		(pts
@@ -333,6 +535,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 71.12) (xy 66.04 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8da9777-0d51-4a4f-bfdd-d53cc1604186")
+	)
+	(wire
+		(pts
 			(xy 130.81 76.2) (xy 133.35 76.2)
 		)
 		(stroke
@@ -352,9 +564,31 @@
 		)
 		(uuid "05427454-ac61-472b-8e04-70e2fa927603")
 	)
+	(hierarchical_label "~{FLT}-BKPeFuse"
+		(shape input)
+		(at 177.8 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "063ca50a-d1cf-4d6c-baf5-92d4ef93f382")
+	)
+	(hierarchical_label "PG-5VBKP"
+		(shape input)
+		(at 177.8 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ca8ab46-88ce-4435-aa90-ebabe54acc7a")
+	)
 	(hierarchical_label "IN1-Raw"
 		(shape input)
-		(at 50.8 68.58 180)
+		(at 50.8 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -398,7 +632,7 @@
 	)
 	(hierarchical_label "IN2-Raw"
 		(shape input)
-		(at 50.8 73.66 180)
+		(at 50.8 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -408,8 +642,8 @@
 		(uuid "ecb7963a-277e-41a9-a64d-f59a64c7cf93")
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
-		(at 57.15 73.66 180)
+		(lib_id "Device:Fuse")
+		(at 69.85 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -417,9 +651,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3581dbeb-af29-4f51-b136-16147f981d4e")
-		(property "Reference" "D2202"
-			(at 57.4675 80.01 0)
+		(fields_autoplaced yes)
+		(uuid "01ec528b-f556-4699-a8a1-55ff799ecf37")
+		(property "Reference" "F2201"
+			(at 69.85 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -428,8 +663,8 @@
 				)
 			)
 		)
-		(property "Value" "PMEG4030ER"
-			(at 57.4675 77.47 0)
+		(property "Value" "CC06H2A-TR"
+			(at 69.85 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -438,8 +673,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
-			(at 57.15 73.66 0)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+			(at 69.85 72.898 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -450,7 +685,97 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 73.66 0)
+			(at 69.85 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 69.85 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CC06H2A-TR"
+			(at 69.85 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c251bea1-4868-4000-96f1-f6fa47ebb4d3")
+		)
+		(pin "2"
+			(uuid "72c4ae4e-1364-455b-98da-53d3472beea3")
+		)
+		(instances
+			(project "PMB-Mk3"
+				(path "/68d45205-144d-4fd2-aa08-40ed5fc80a75/3401bc78-2910-47c9-94af-067dabebbc5f"
+					(reference "F2201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 57.15 80.01 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3581dbeb-af29-4f51-b136-16147f981d4e")
+		(property "Reference" "D2202"
+			(at 57.4675 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PMEG4030ER"
+			(at 57.4675 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+			(at 57.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -461,7 +786,18 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 57.15 73.66 0)
+			(at 57.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "PMEG4030ER"
+			(at 57.15 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -488,7 +824,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 57.15 68.58 0)
+		(at 57.15 62.23 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -499,7 +835,7 @@
 		(dnp no)
 		(uuid "7d79bd1c-14f6-4eac-bded-8313b778a428")
 		(property "Reference" "D2201"
-			(at 57.4675 62.23 0)
+			(at 57.4675 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -509,7 +845,7 @@
 			)
 		)
 		(property "Value" "PMEG4030ER"
-			(at 57.4675 64.77 0)
+			(at 57.4675 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -519,7 +855,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
-			(at 57.15 68.58 0)
+			(at 57.15 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -530,7 +866,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 68.58 0)
+			(at 57.15 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -541,7 +877,18 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 57.15 68.58 0)
+			(at 57.15 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "PMEG4030ER"
+			(at 57.15 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -644,7 +991,7 @@
 	)
 	(sheet
 		(at 105.41 66.04)
-		(size 25.4 20.32)
+		(size 25.4 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -669,7 +1016,7 @@
 			)
 		)
 		(property "Sheetfile" "5V-EfuseBKP.kicad_sch"
-			(at 105.918 88.138 0)
+			(at 105.41 91.694 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -702,6 +1049,16 @@
 		(pin "5VBKP-Sense" input
 			(at 130.81 83.82 0)
 			(uuid "ad6e211d-64c3-4bcf-ace8-6550519a5f0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FLT}-BKPeFuse" input
+			(at 130.81 86.36 0)
+			(uuid "0eb2c15a-9f10-4939-912a-4843c84e4934")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -744,7 +1101,7 @@
 			)
 		)
 		(property "Sheetfile" "5V-BackupBuck.kicad_sch"
-			(at 74.93 77.47 0)
+			(at 71.882 77.978 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -767,6 +1124,16 @@
 		(pin "5V-BKP-Reg" input
 			(at 100.33 71.12 0)
 			(uuid "d5e6f32a-c8b8-473e-8f80-778993ace88e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PG-5VBKP" input
+			(at 100.33 73.66 0)
+			(uuid "0d85db3e-73bd-47af-912b-6fd7bc0380c6")
 			(effects
 				(font
 					(size 1.27 1.27)
