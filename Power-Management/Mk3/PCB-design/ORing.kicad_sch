@@ -1639,6 +1639,17 @@
 				)
 			)
 		)
+		(property "Part Number" "LM66100DCKR"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "56566719-ed4d-4af9-907a-20dce3873ae4")
 		)
@@ -2195,6 +2206,17 @@
 				)
 			)
 		)
+		(property "Part Number" "LM66100DCKR"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "374ec87e-cb16-4646-9371-4a2add2ff222")
 		)
@@ -2278,6 +2300,17 @@
 		)
 		(property "Description" "Ideal Diode With Input Polarity Protection 1.5 - 5.5V  Input Voltage, 1.5A Output Current, Ron 141 mOhm, SC-70-6"
 			(at 128.27 63.754 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "LM66100DCKR"
+			(at 128.27 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2989,6 +3022,17 @@
 				)
 			)
 		)
+		(property "Part Number" "LM66100DCKR"
+			(at 128.27 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "bea06441-36b8-40cb-b2fb-175fec6f7b44")
 		)
@@ -3321,10 +3365,23 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 			)
 		)
 		(property "Description" "test point"
+			(at 163.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S2751-46R"
 			(at 163.83 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3404,6 +3461,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 160.02 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S2751-46R"
 			(at 160.02 62.23 0)
 			(hide yes)
 			(show_name no)

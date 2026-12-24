@@ -3056,7 +3056,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/2200980571_Molex.pdf"
+		(property "Part Number" "2200980571"
 			(at 241.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3065,55 +3065,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 241.3 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 241.3 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980571"
-			(at 241.3 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980571/Molex/view-part/"
-			(at 241.3 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "2"
@@ -3275,6 +3226,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 153.67 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S2751-46R"
 			(at 153.67 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3476,7 +3438,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/2200980271_Molex.pdf"
+		(property "Part Number" "2200980271"
 			(at 99.06 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3485,55 +3447,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 99.06 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex"
-			(at 99.06 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980271"
-			(at 99.06 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980271/Molex/view-part/"
-			(at 99.06 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -3773,7 +3686,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CC12H5A-TR "
+		(property "Part Number" "CC12H5A-TR"
 			(at 162.56 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -4037,7 +3950,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://www.molex.com/en-us/products/part-detail-pdf/2200980671?display=pdf"
+		(property "Part Number" "2200980671"
 			(at 175.26 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4046,55 +3959,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 175.26 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 175.26 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980671"
-			(at 175.26 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980671/Molex/view-part/"
-			(at 175.26 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "2"
@@ -4191,6 +4055,17 @@
 				)
 			)
 		)
+		(property "Part Number" "S2751-46R"
+			(at 151.13 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0418d57-7001-4869-aa2a-69f5f06894a9")
 		)
@@ -4259,6 +4134,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 96.52 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S2751-46R"
 			(at 96.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4351,7 +4237,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/2200980271_Molex.pdf"
+		(property "Part Number" "2200980271"
 			(at 99.06 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4360,55 +4246,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 99.06 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex"
-			(at 99.06 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980271"
-			(at 99.06 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980271/Molex/view-part/"
-			(at 99.06 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -4660,6 +4497,17 @@
 				)
 			)
 		)
+		(property "Part Number" "S2751-46R"
+			(at 238.76 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68ab9637-7135-4746-9357-ea800a9ddaaf")
 		)
@@ -4737,7 +4585,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CC12H5A-TR "
+		(property "Part Number" "CC12H5A-TR"
 			(at 160.02 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -4819,6 +4667,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 96.52 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S2751-46R"
 			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4990,7 +4849,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://www.molex.com/en-us/products/part-detail-pdf/2200980371?display=pdf"
+		(property "Part Number" "2200980371"
 			(at 241.3 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4999,55 +4858,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 241.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 241.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980371"
-			(at 241.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980371/Molex/view-part/"
-			(at 241.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "2"
@@ -5293,7 +5103,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://www.molex.com/en-us/products/part-detail-pdf/2200980671?display=pdf"
+		(property "Part Number" "2200980671"
 			(at 173.99 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5302,55 +5112,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Molex"
-			(at 173.99 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MFR_NAME" "Molex Connector Corporation"
-			(at 173.99 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "2200980671"
-			(at 173.99 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/2200980671/Molex/view-part/"
-			(at 173.99 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "2"

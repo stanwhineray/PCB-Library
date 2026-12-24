@@ -1294,7 +1294,7 @@
 		(at 175.26 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "53e51a2f-a102-44a6-aec5-e2441145bce0")
+		(uuid "61498cb0-5102-4c7e-b515-97e4cda21857")
 	)
 	(junction
 		(at 113.03 113.03)
@@ -2044,6 +2044,17 @@
 				)
 			)
 		)
+		(property "Part Number" "V10P45HM3_A/I"
+			(at 149.86 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fd107612-860e-4157-a7db-84fa3fbde695")
 		)
@@ -2293,6 +2304,17 @@
 				)
 			)
 		)
+		(property "Part Number" "V10P45HM3_A/I"
+			(at 149.86 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f5a6919a-8bb9-4e7c-9d2d-aa88c59cc101")
 		)
@@ -2378,8 +2400,8 @@
 				)
 			)
 		)
-		(property "Height" "4.05"
-			(at 92.71 455.88 0)
+		(property "Part Number" "220098-0471"
+			(at 109.22 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2387,55 +2409,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "538-220098-0471"
-			(at 92.71 555.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/220098-0471?qs=mELouGlnn3e9SwRg27kO9Q%3D%3D"
-			(at 92.71 655.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Molex"
-			(at 92.71 755.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "220098-0471"
-			(at 92.71 855.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
 			)
 		)
 		(pin "3"
@@ -2681,8 +2654,8 @@
 				)
 			)
 		)
-		(property "Height" "4.05"
-			(at 93.98 507.95 0)
+		(property "Part Number" "220098-0471"
+			(at 110.49 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,55 +2663,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "538-220098-0471"
-			(at 93.98 607.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/220098-0471?qs=mELouGlnn3e9SwRg27kO9Q%3D%3D"
-			(at 93.98 707.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Molex"
-			(at 93.98 807.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "220098-0471"
-			(at 93.98 907.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
 			)
 		)
 		(pin "3"
@@ -3151,6 +3075,17 @@
 				)
 			)
 		)
+		(property "Part Number" "TVS1800DRVR"
+			(at 175.26 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "609bc4ad-f2e7-421a-b9f6-52d732ba792f")
 		)
@@ -3316,6 +3251,17 @@
 			)
 		)
 		(property "Description" "Flat-Clamp Surge Protection Device. 18Vrwm, WSON-6"
+			(at 175.26 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "TVS1800DRVR"
 			(at 175.26 73.66 0)
 			(hide yes)
 			(show_name no)

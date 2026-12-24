@@ -3471,6 +3471,17 @@
 				)
 			)
 		)
+		(property "Part Number" "S2751-46R"
+			(at 267.97 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "83ef5cec-5733-4587-ba5d-04c81e45bc1f")
 		)
@@ -3540,6 +3551,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 135.89 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "TPS55285VALR"
 			(at 135.89 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5371,7 +5393,7 @@
 				)
 			)
 		)
-		(property "Part Number" "SRP7028A4R7M"
+		(property "Part Number" "SRP7028A-4R7M"
 			(at 203.2 55.88 90)
 			(hide yes)
 			(show_name no)

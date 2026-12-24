@@ -2327,6 +2327,17 @@
 				)
 			)
 		)
+		(property "Part Number" "PAC1952T-1E/4MX"
+			(at 147.32 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "b9405f77-8182-41ca-9246-ddb5a3804d0d")
 		)

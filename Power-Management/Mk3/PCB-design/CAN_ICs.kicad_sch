@@ -2453,6 +2453,17 @@
 				(justify bottom)
 			)
 		)
+		(property "Part Number" "XRCGB40M000F5A00R0"
+			(at 245.11 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "37c9a0cf-0f18-46d4-85e4-aaa23c298d48")
 		)
@@ -3124,6 +3135,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 168.91 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "TCAN1462VDRQ1"
 			(at 168.91 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4578,6 +4600,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 72.39 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "MCP2518FDT-E/SL"
 			(at 72.39 71.12 0)
 			(hide yes)
 			(show_name no)

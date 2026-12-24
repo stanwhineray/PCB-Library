@@ -2640,6 +2640,17 @@
 				)
 			)
 		)
+		(property "Part Number" "TPS2121RUXR"
+			(at 151.13 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "58b7354f-0984-48b9-8759-5d3c223a5a92")
 		)
@@ -3360,7 +3371,7 @@
 				)
 			)
 		)
-		(property "Field5" "5000"
+		(property "Part Number" "5000"
 			(at 203.2 121.92 90)
 			(hide yes)
 			(show_name no)

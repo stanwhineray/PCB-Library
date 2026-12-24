@@ -3129,6 +3129,17 @@
 				)
 			)
 		)
+		(property "Part Number" "PMEG4030ER"
+			(at 250.19 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d9db6166-5194-456d-83f3-ae97fb2b6775")
 		)
@@ -4542,7 +4553,7 @@
 				(justify bottom)
 			)
 		)
-		(property "UNIT" "mm"
+		(property "Part Number" "TPS259470LRPWR"
 			(at 161.29 101.6 0)
 			(hide yes)
 			(show_name no)

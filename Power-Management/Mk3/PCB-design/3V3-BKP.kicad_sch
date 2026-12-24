@@ -1735,6 +1735,17 @@
 				)
 			)
 		)
+		(property "Part Number" "S2751-46R"
+			(at 151.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7831864-eef7-41e4-a724-0af80e9eed51")
 		)
@@ -2083,6 +2094,17 @@
 			)
 		)
 		(property "Description" "Voltage Regulator With Enable Function SOT-23-5"
+			(at 139.7 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "LDI54-3.3EN"
 			(at 139.7 95.25 0)
 			(hide yes)
 			(show_name no)

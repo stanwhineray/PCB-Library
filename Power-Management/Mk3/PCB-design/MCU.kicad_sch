@@ -8646,7 +8646,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x01"
+		(property "Value" "PH1-02-UA"
 			(at 175.26 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8679,6 +8679,17 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 176.53 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "PH1-02-UA"
 			(at 176.53 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9238,6 +9249,17 @@
 				)
 			)
 		)
+		(property "Part Number" "TPS3430WDRCR"
+			(at 241.3 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "9"
 			(uuid "5132f227-f4d0-498a-a508-33c59ff20eda")
 		)
@@ -9379,7 +9401,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x01"
+		(property "Value" "PH1-02-UA"
 			(at 139.7 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,6 +9434,17 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes., script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 138.43 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "PH1-02-UA"
 			(at 138.43 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9746,6 +9779,17 @@
 			)
 		)
 		(property "Description" "Dual Cortex-M33 or Hazard3 Microcontroller, 150MHz, 30 GPIO, 60-QFN (7x7)"
+			(at 60.96 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RP2354A"
 			(at 60.96 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10098,6 +10142,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Part Number" "AOTA-B201610S3R3-101-T"
+			(at 220.98 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -13032,6 +13087,17 @@
 				)
 			)
 		)
+		(property "Part Number" "LM4040CIM3-3.0/NOPB"
+			(at 224.79 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "773a3183-a314-46fc-b871-c271c479529f")
 		)
@@ -14940,6 +15006,17 @@
 				)
 			)
 		)
+		(property "Part Number" "S2751-46R"
+			(at 142.24 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "efa3c5cb-b6cb-4989-9e33-19f875fc2b08")
 		)
@@ -16413,6 +16490,17 @@
 				)
 			)
 		)
+		(property "Part Number" "SM03B-SRSS-TB(LF)(SN)"
+			(at 177.8 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "434ca309-1795-4a16-b9fd-d3c7155397eb")
 		)
@@ -16883,6 +16971,17 @@
 		)
 		(property "Description" ""
 			(at 173.99 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "ABM8-272-T3"
+			(at 173.99 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
